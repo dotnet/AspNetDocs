@@ -18,7 +18,7 @@ by [Rick Anderson](https://twitter.com/RickAndMSFT)
 >
 > - [Visual Studio Web Developer Express SP1 prerequisites](https://my.visualstudio.com/Downloads?q=visual%20studio%202010%20service%20pack%201)
 > - [WPI installer for ASP.NET MVC 4](https://go.microsoft.com/fwlink/?LinkId=243392)
-> - [LocalDB](/sql/database-engine/configure-windows/sql-server-express-localdb?view=sql-server-ver16#install-localdb)
+> - [LocalDB](/sql/database-engine/configure-windows/sql-server-express-localdb#install-localdb)
 > - [SSDT](/archive/blogs/rickandy/installing-and-using-sql-server-data-tools-ssdt-on-visual-studio-2010-and-vwd)
 >
 > If you're using Visual Studio 2010 instead of Visual Web Developer 2010, install the [WPI installer for ASP.NET MVC 4](https://go.microsoft.com/fwlink/?LinkId=243392) and the: [Visual Studio 2010 prerequisites](https://www.microsoft.com/web/gallery/install.aspx?appsxml=&amp;appid=VS2010SP1Pack)

@@ -165,7 +165,7 @@ Microsoft's approach to fixing the problem is to help you implement browser dete
 authentication cookies can reach the mobile browser limit very quickly, causing app failures that are hard to diagnose and fix. Furthermore as a framework there is a large
 ecosystem of third party code and components that may not be updated to use a double cookie approach.
 
-The browser detection code used in the sample projects in [this GitHub repository]() is contained in two files
+The browser detection code used in the sample projects is contained in two files:
 
 * [C# SameSiteSupport.cs](https://github.com/blowdart/AspNetSameSiteSamples/blob/master/SameSiteSupport.cs)
 * [VB SameSiteSupport.vb](https://github.com/blowdart/AspNetSameSiteSamples/blob/master/SameSiteSupport.vb)

@@ -10,21 +10,18 @@ msc.type: authoredcontent
 ---
 # What's New in ASP.NET MVC 5.1
 
-by [Microsoft](https://github.com/microsoft)
-
-This topic describes what's new for ASP.NET Web MVC 5.1.
+This article describes what's new for ASP.NET Web MVC 5.1.
 
 - [Software Requirements](#SoftwareRequirements)
 - [Download](#download)
 - [Documentation](#documentation)
 - [New Features in ASP.NET MVC 5.1](#new-features)
-
-    - [Attribute routing improvements](#AttributeRouting)
-    - [Bootstrap support for editor templates](#Bootstrap)
-    - [Enum support in views](#Enum)
-    - [Unobtrusive validation for MinLength/MaxLength Attributes](#Unobtrusive)
-    - [Supporting the ‘this' context in Unobtrusive Ajax](#thisContext)
-- [Known Issues and Breaking Changes](#KnownBreakingChanges)- [Bug Fixes]()
+  - [Attribute routing improvements](#AttributeRouting)
+  - [Bootstrap support for editor templates](#Bootstrap)
+  - [Enum support in views](#Enum)
+  - [Unobtrusive validation for MinLength/MaxLength Attributes](#Unobtrusive)
+  - [Supporting the ‘this' context in Unobtrusive Ajax](#thisContext)
+- [Known Issues and Breaking Changes](#KnownBreakingChanges)
 
 <a id="SoftwareRequirements"></a>
 ## Software Requirements

@@ -10,19 +10,14 @@ msc.type: authoredcontent
 ---
 # What’s New in ASP.NET MVC 5.2
 
-by [Microsoft](https://github.com/microsoft)
-
-This topic describes what's new for ASP.NET MVC 5.2, [Microsoft.AspNet.MVC 5.2.2]() and [ASP.NET MVC 5.2.3 Beta]()
+This article describes what's new for ASP.NET MVC 5.2, Microsoft.AspNet.MVC 5.2.2, and ASP.NET MVC 5.2.3 Beta.
 
 - [Software Requirements](#softRequire)
 - [Download](#download)
 - [Documentation](#documentation)
 - [New Features in ASP.NET MVC 5.2](#new-features)
-
-    - [Attribute routing improvements](#attributerouting)
+  - [Attribute routing improvements](#attributerouting)
 - [Known Issues and Breaking Changes](#knownbreakingchanges)
-- [Bug Fixes]()
-- [Microsoft.AspNet.MVC 5.2.2]()
 
 <a id="softRequire"></a>
 ## Software Requirements
