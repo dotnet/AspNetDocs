@@ -3,7 +3,6 @@ uid: web-pages/overview/ui-layouts-and-themes/10-working-with-video
 title: "Displaying Video in an ASP.NET Web Pages (Razor) Site | Microsoft Docs"
 author: Rick-Anderson
 description: "This chapter explains how to display video in an ASP.NET Web Pages with Razor syntax page."
-ms.author: wpickett
 ms.date: 02/20/2014
 ms.assetid: 332fb3da-e2a5-460d-bb90-dd911e1e2c95
 msc.legacyurl: /web-pages/overview/ui-layouts-and-themes/10-working-with-video
@@ -14,25 +13,25 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article explains how to use a video (media) player in an ASP.NET Web Pages (Razor) website to let users view videos that are stored on the site. ASP.NET Web Pages with Razor syntax lets you play Flash (*.swf*), Media Player (*.wmv*), and Silverlight (*.xap*) videos.
-> 
+>
 > What you'll learn:
-> 
+>
 > - How to choose a video player.
 > - How to add video to a web page.
 > - How to set video player attributes.
-> 
+>
 > These are the ASP.NET Razor pages features introduced in the article:
-> 
+>
 > - The `Video` helper.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 2
 > - WebMatrix 2
->   
-> 
+>
+>
 > This tutorial also works with WebMatrix 3.
 
 ## Introduction
@@ -83,13 +82,13 @@ The `Silverlight` player of the `Video` helper lets you play Windows Media Video
 
 The `Silverlight` video player uses both the settings that you provide for the player and the settings that are provided in the *.xap* file.
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > <a id="SB_MimeTypes"></a>
 > ### MIME Types
-> 
+>
 > When a browser downloads a file, the browser makes sure that the file type matches the MIME type that's specified for the document that's being rendered. The MIME type is the content type or media type of a file. The `Video` helper uses the following MIME types:
-> 
+>
 > - `application/x-shockwave-flash`
 > - `application/x-mplayer2`
 > - `application/x-silverlight-2`
@@ -101,10 +100,10 @@ This procedure shows you how to play a Flash video named *sample.swf*. The proce
 
 1. Add the ASP.NET Web Helpers Library to your website as described in [Installing Helpers in an ASP.NET Web Pages Site](https://go.microsoft.com/fwlink/?LinkId=252372), if you haven't already added it.
 2. In the website, add a page and name it *FlashVideo.cshtml*.
-3. Add the following markup to the page: 
+3. Add the following markup to the page:
 
     [!code-cshtml[Main](10-working-with-video/samples/sample2.cshtml)]
-4. Run the page in a browser. (Make sure the page is selected in the **Files** workspace before you run it.) The page is displayed and the video plays automatically. 
+4. Run the page in a browser. (Make sure the page is selected in the **Files** workspace before you run it.) The page is displayed and the video plays automatically.
 
     ![[Screenshot shows the video playing automatically.]](10-working-with-video/_static/image1.jpg "ch08_video-1.jpg")
 
@@ -131,10 +130,10 @@ The following procedure shows you how to play a Window Media video named *sample
 
 1. Add the ASP.NET Web Helpers Library to your website as described in [Installing Helpers in an ASP.NET Web Pages Site](https://go.microsoft.com/fwlink/?LinkId=252372), if you haven't already.
 2. Create a new page named *MediaPlayerVideo.cshtml*.
-3. Add the following markup to the page: 
+3. Add the following markup to the page:
 
     [!code-cshtml[Main](10-working-with-video/samples/sample5.cshtml)]
-4. Run the page in a browser. The video loads and plays automatically. 
+4. Run the page in a browser. The video loads and plays automatically.
 
     ![[Screenshot shows the video playing automatically when the page is run in a browser.]](10-working-with-video/_static/image2.jpg "ch08_video-2.jpg")
 
@@ -161,10 +160,10 @@ This procedure shows you how to play video contained in a Silverlight *.xap* pag
 
 1. Add the ASP.NET Web Helpers Library to your website as described in [Installing Helpers in an ASP.NET Web Pages Site](https://go.microsoft.com/fwlink/?LinkId=252372), if you haven't already .
 2. Create a new page named *SilverlightVideo.cshtml*.
-3. Add the following markup to the page: 
+3. Add the following markup to the page:
 
     [!code-cshtml[Main](10-working-with-video/samples/sample10.cshtml)]
-4. Run the page in a browser. 
+4. Run the page in a browser.
 
     ![[Screenshot shows the page run in a browser.]](10-working-with-video/_static/image3.jpg "ch08_video-3.jpg")
 
@@ -176,4 +175,3 @@ This procedure shows you how to play video contained in a Silverlight *.xap* pag
 [Flash OBJECT and EMBED tag attributes](http://kb2.adobe.com/cps/127/tn_12701.html)
 
 [Windows Media Player 11 SDK PARAM Tags](https://msdn.microsoft.com/library/aa392321(VS.85).aspx)
-

@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/nerddinner/enable-automated-unit-testing
 title: "Enable Automated Unit Testing | Microsoft Docs"
 author: rick-anderson
 description: "Step 12 shows how to develop a suite of automated unit tests that verify our NerdDinner functionality, and which will give us the confidence to make changes..."
-ms.author: tdykstra
 ms.date: 07/27/2010
 ms.assetid: a19ff2ce-3f7e-4358-9a51-a1403da9c63e
 msc.legacyurl: /mvc/overview/older-versions-1/nerddinner/enable-automated-unit-testing
@@ -16,9 +15,9 @@ by [Microsoft](https://github.com/microsoft)
 [Download PDF](http://aspnetmvcbook.s3.amazonaws.com/aspnetmvc-nerdinner_v1.pdf)
 
 > This is step 12 of a free ["NerdDinner" application tutorial](introducing-the-nerddinner-tutorial.md) that walks-through how to build a small, but complete, web application using ASP.NET MVC 1.
-> 
+>
 > Step 12 shows how to develop a suite of automated unit tests that verify our NerdDinner functionality, and which will give us the confidence to make changes and improvements to the application in the future.
-> 
+>
 > If you are using ASP.NET MVC 3, we recommend you follow the [Getting Started With MVC 3](../../older-versions/getting-started-with-aspnet-mvc3/cs/intro-to-aspnet-mvc-3.md) or [MVC Music Store](../../older-versions/mvc-music-store/mvc-music-store-part-1.md) tutorials.
 
 ## NerdDinner Step 12: Unit Testing
@@ -277,4 +276,3 @@ Some final wrap up comments.
 > [!div class="step-by-step"]
 > [Previous](use-ajax-to-implement-mapping-scenarios.md)
 > [Next](nerddinner-wrap-up.md)
-

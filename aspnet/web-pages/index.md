@@ -3,7 +3,6 @@ uid: web-pages/index
 title: ASP.NET Web Pages | Microsoft Docs
 author: rick-anderson
 description: Download WebMatrix & learn how to quickly build web pages in a lightweight way to combine server code with HTML.
-ms.author: wpickett
 ms.date: 05/18/2012
 ms.assetid: 5418ba96-ff49-4a43-9cbb-09dea4949d23
 msc.legacyurl: /web-pages
@@ -11,7 +10,7 @@ msc.type: categoryindex
 ---
 # ASP.NET Web Resource List
 
-> [!NOTE] 
+> [!NOTE]
 > WebMatrix is no longer recommended as an integrated development environment for ASP.NET Web Pages. Use [Visual Studio](xref:web-pages/overview/getting-started/program-asp-net-web-pages-in-visual-studio) or [Visual Studio Code](https://code.visualstudio.com/).
 
 - [Guidance](overview/index.md)
@@ -121,4 +120,3 @@ msc.type: categoryindex
     - [WebMatrix Readme](readme/overview.md)
     - [Web Matrix and ASP.NET Web Pages (Razor) Beta 3 Release Readme](readme/beta3.md)
 - [WebMatrix Content Guide](content-guide.md)
-

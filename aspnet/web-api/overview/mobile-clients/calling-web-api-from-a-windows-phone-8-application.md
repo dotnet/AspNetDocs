@@ -3,7 +3,6 @@ uid: web-api/overview/mobile-clients/calling-web-api-from-a-windows-phone-8-appl
 title: "Calling Web API from a Windows Phone 8 Application (C#) - ASP.NET 4.x"
 author: rmcmurray
 description: "Tutorial with code: Create an ASP.NET Web API application in ASP.NET 4.x that provides a catalog of books to a Windows Phone 8 application."
-ms.author: tdykstra
 ms.date: 10/09/2013
 ms.assetid: b9775f41-352a-4f82-baa6-23e95b342e20
 msc.legacyurl: /web-api/overview/mobile-clients/calling-web-api-from-a-windows-phone-8-application
@@ -64,7 +63,7 @@ The first step of this end-to-end tutorial is to create a Web API project that s
    1. Right-click the **App\_Data** folder in the solution explorer, then click **Add**, and then click **New Item**.
    2. When the **Add New Item** dialog box is displayed, highlight the **XML File** template.
    3. Name the file **Books.xml**, and then click **Add**.
-   4. When the **Books.xml** file is opened, replace the code in the file with the XML from the sample **books.xml** file on MSDN: 
+   4. When the **Books.xml** file is opened, replace the code in the file with the XML from the sample **books.xml** file on MSDN:
 
        [!code-xml[Main](calling-web-api-from-a-windows-phone-8-application/samples/sample1.xml)]
    5. Save and close the XML file.
@@ -73,7 +72,7 @@ The first step of this end-to-end tutorial is to create a Web API project that s
 
    1. Right-click the **Models** folder in the solution explorer, then click **Add**, and then click **Class**.
    2. When the **Add New Item** dialog box is displayed, name the class file **BookDetails.cs**, and then click **Add**.
-   3. When the **BookDetails.cs** file is opened, replace the code in the file with the following: 
+   3. When the **BookDetails.cs** file is opened, replace the code in the file with the following:
 
        [!code-csharp[Main](calling-web-api-from-a-windows-phone-8-application/samples/sample2.cs)]
    4. Save and close the **BookDetails.cs** file.
@@ -83,7 +82,7 @@ The first step of this end-to-end tutorial is to create a Web API project that s
    1. Right-click the **Controllers** folder in the solution explorer, then click **Add**, and then click **Controller**.
    2. When the **Add Scaffold** dialog box is displayed, highlight **Web API 2 Controller - Empty**, and then click **Add**.
    3. When the **Add Controller** dialog box is displayed, name the controller **BooksController**, and then click **Add**.
-   4. When the **BooksController.cs** file is opened, replace the code in the file with the following: 
+   4. When the **BooksController.cs** file is opened, replace the code in the file with the following:
 
        [!code-csharp[Main](calling-web-api-from-a-windows-phone-8-application/samples/sample3.cs)]
    5. Save and close the **BooksController.cs** file.
@@ -111,7 +110,7 @@ The next step of this end-to-end scenario is to create the catalog application f
    2. Name the new folder **Models**.
    3. Right-click the **Models** folder in the solution explorer, then click **Add**, and then click **Class**.
    4. When the **Add New Item** dialog box is displayed, name the class file **BookDetails.cs**, and then click **Add**.
-   5. When the **BookDetails.cs** file is opened, replace the code in the file with the following: 
+   5. When the **BookDetails.cs** file is opened, replace the code in the file with the following:
 
        [!code-csharp[Main](calling-web-api-from-a-windows-phone-8-application/samples/sample4.cs)]
    6. Save and close the **BookDetails.cs** file.
@@ -119,7 +118,7 @@ The next step of this end-to-end scenario is to create the catalog application f
 6. Update the **MainViewModel.cs** class to include the functionality to communicate with the BookStore Web API application:
 
    1. Expand the **ViewModels** folder in the solution explorer, and then double-click the **MainViewModel.cs** file.
-   2. When the **MainViewModel.cs** file is opened, replace the code in the file with the following; note that you will need to update the value of the `apiUrl` constant with the actual URL of your Web API: 
+   2. When the **MainViewModel.cs** file is opened, replace the code in the file with the following; note that you will need to update the value of the `apiUrl` constant with the actual URL of your Web API:
 
        [!code-csharp[Main](calling-web-api-from-a-windows-phone-8-application/samples/sample5.cs)]
    3. Save and close the **MainViewModel.cs** file.
@@ -127,10 +126,10 @@ The next step of this end-to-end scenario is to create the catalog application f
 7. Update the **MainPage.xaml** file to customize the application name:
 
    1. Double-click the **MainPage.xaml** file in the solution explorer.
-   2. When the **MainPage.xaml** file is opened, locate the following lines of code: 
+   2. When the **MainPage.xaml** file is opened, locate the following lines of code:
 
        [!code-xml[Main](calling-web-api-from-a-windows-phone-8-application/samples/sample6.xml)]
-   3. Replace those lines with the following: 
+   3. Replace those lines with the following:
 
        [!code-xml[Main](calling-web-api-from-a-windows-phone-8-application/samples/sample7.xml)]
    4. Save and close the **MainPage.xaml** file.
@@ -138,10 +137,10 @@ The next step of this end-to-end scenario is to create the catalog application f
 8. Update the **DetailsPage.xaml** file to customize the displayed items:
 
    1. Double-click the **DetailsPage.xaml** file in the solution explorer.
-   2. When the **DetailsPage.xaml** file is opened, locate the following lines of code: 
+   2. When the **DetailsPage.xaml** file is opened, locate the following lines of code:
 
        [!code-xml[Main](calling-web-api-from-a-windows-phone-8-application/samples/sample8.xml)]
-   3. Replace those lines with the following: 
+   3. Replace those lines with the following:
 
        [!code-xml[Main](calling-web-api-from-a-windows-phone-8-application/samples/sample9.xml)]
    4. Save and close the **DetailsPage.xaml** file.
@@ -187,4 +186,3 @@ If you tap on the error message, any additional details about the error will be 
 | [![Screenshot of the phone emulator, over the solution explorer dialog box, showing 'An Error Occurred' followed by details of the error.](calling-web-api-from-a-windows-phone-8-application/_static/image16.png)](calling-web-api-from-a-windows-phone-8-application/_static/image15.png) |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
 |                                                                 Click image to expand                                                                 |
-

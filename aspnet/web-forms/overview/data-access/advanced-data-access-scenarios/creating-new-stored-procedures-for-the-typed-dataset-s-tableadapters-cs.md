@@ -3,7 +3,6 @@ uid: web-forms/overview/data-access/advanced-data-access-scenarios/creating-new-
 title: "Creating New Stored Procedures for the Typed DataSet's TableAdapters (C#) | Microsoft Docs"
 author: rick-anderson
 description: "In earlier tutorials we have created SQL statements in our code and passed the statements to the database to be executed. An alternative approach is to use s... (C#)"
-ms.author: tdykstra
 ms.date: 07/18/2007
 ms.assetid: 751282ca-5870-4d66-84e4-6cefae23eb4a
 msc.legacyurl: /web-forms/overview/data-access/advanced-data-access-scenarios/creating-new-stored-procedures-for-the-typed-dataset-s-tableadapters-cs
@@ -323,4 +322,3 @@ This tutorial series was reviewed by many helpful reviewers. Lead reviewer for t
 
 > [!div class="step-by-step"]
 > [Next](using-existing-stored-procedures-for-the-typed-dataset-s-tableadapters-cs.md)
-

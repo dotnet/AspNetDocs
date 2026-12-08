@@ -3,7 +3,6 @@ uid: whitepapers/mvc3-release-notes
 title: "ASP.NET MVC 3 Release Notes"
 author: rick-anderson
 description: "Release notes for ASP.NET MVC 3 RTM for Visual Studio 2010. ASP.NET MVC is a framework for developing Web applications that uses the Model-View-Controller (MVC) pattern."
-ms.author: wpickett
 ms.date: 10/06/2010
 ms.assetid: f44c166e-7e91-48a0-a6f8-d9285f3594e5
 msc.legacyurl: /whitepapers/mvc3-release-notes
@@ -118,7 +117,7 @@ ASP.NET MVC 3 can be installed and can run side-by-side with ASP.NET MVC 2.
 
 The ASP.NET MVC 3 run-time components require the following software:
 
-- .NET Framework version 4. 
+- .NET Framework version 4.
 
     ASP.NET MVC 3 Visual Studio 2010 tools require the following software:
 - Visual Studio 2010 or Visual Web Developer 2010 Express.
@@ -151,7 +150,7 @@ ASP.NET MVC 3 can be installed side by side with ASP.NET MVC 2 on the same compu
 To manually upgrade an existing ASP.NET MVC 2 application to version 3, do the following:
 
 1. Create a new empty ASP.NET MVC 3 project on your computer. This project will contain some files that are required for the upgrade.
-2. Copy the following files from the ASP.NET MVC 3 project into the corresponding location of your ASP.NET MVC 2 project. You'll need to update any references to the jQuery library to account for the new filename ( jQuery-1.5.1.js): 
+2. Copy the following files from the ASP.NET MVC 3 project into the corresponding location of your ASP.NET MVC 2 project. You'll need to update any references to the jQuery library to account for the new filename ( jQuery-1.5.1.js):
 
     - /Views/Web.config
     - /packages.config
@@ -159,7 +158,7 @@ To manually upgrade an existing ASP.NET MVC 2 application to version 3, do the f
     - /Content/themes/\*.\*
 3. Copy the *packages* folder in the root of the empty ASP.NET MVC 3 project solution into the root of your solution, which is in the directory where the solution's .sln file is located.
 4. If your ASP.NET MVC 2 project contains any areas, copy the /Views/Web.config file to the *Views* folder of each area.
-5. In both Web.config files in the ASP.NET MVC 2 project, globally search and replace the ASP.NET MVC version. Find the following: 
+5. In both Web.config files in the ASP.NET MVC 2 project, globally search and replace the ASP.NET MVC version. Find the following:
 
     [!code-console[Main](mvc3-release-notes/samples/sample1.cmd)]
 
@@ -167,17 +166,17 @@ To manually upgrade an existing ASP.NET MVC 2 application to version 3, do the f
 
     [!code-console[Main](mvc3-release-notes/samples/sample2.cmd)]
 6. In Solution Explorer, delete the reference to *System.Web.Mvc* (which points to the DLL from version 2), then add a reference to *System.Web.Mvc* (v3.0.0.0).
-7. Add a reference to System.Web.WebPages.dll and System.Web.Helpers.dll. These assemblies are located in the following folders: 
+7. Add a reference to System.Web.WebPages.dll and System.Web.Helpers.dll. These assemblies are located in the following folders:
 
     - %ProgramFiles%\ Microsoft ASP.NET\ASP.NET MVC 3\Assemblies
     - %ProgramFiles%\ Microsoft ASP.NET\ASP.NET Web Pages\v1.0\Assemblies
 8. In Solution Explorer, right-click the project name and select Unload Project. Then right-click the project name again and select Edit *ProjectName*.csproj.
 9. Locate the *ProjectTypeGuids* element and replace {F85E285D-A4E0-4152-9332-AB1D724D3325} with {E53F8FEA-EAE0-44A6-8774-FFD645390401}.
 10. Save the changes, right-click the project, and then select Reload Project.
-11. In the application's root Web.config file, add the following settings to the *assemblies* section. 
+11. In the application's root Web.config file, add the following settings to the *assemblies* section.
 
     [!code-xml[Main](mvc3-release-notes/samples/sample3.xml)]
-12. If the project references any third-party libraries that are compiled using ASP.NET MVC 2, add the following highlighted *bindingRedirect* element to the Web.config file in the application root under the *configuration* section: 
+12. If the project references any third-party libraries that are compiled using ASP.NET MVC 2, add the following highlighted *bindingRedirect* element to the Web.config file in the application root under the *configuration* section:
 
     [!code-xml[Main](mvc3-release-notes/samples/sample4.xml)]
 
@@ -211,7 +210,7 @@ This template enables you to quickly create a working data-entry user interface.
 
 - *Data access*. The generated code reads and writes entities in a database. It works with the Entity Framework Code First approach if you choose an existing data context class or if you let the template generate a new *DbContext* class. It also works with the Entity Framework Database First or Model First approach if you choose an existing *ObjectContext* class.
 - *Validation*. The generated code uses ASP.NET MVC model binding and metadata features so that form submissions are validated according to rules declared on your model class. This includes built-in validation rules, such as the *Required* and *StringLength* attributes, and custom validation rules.
-- *One-to-many relationships*. If you define one-to-many foreign-key relationships between your model classes, the generated code will produce drop-down lists for selecting related entities. For example, you might define the following model classes following Entity Framework Code First conventions: 
+- *One-to-many relationships*. If you define one-to-many foreign-key relationships between your model classes, the generated code will produce drop-down lists for selecting related entities. For example, you might define the following model classes following Entity Framework Code First conventions:
 
     [!code-csharp[Main](mvc3-release-notes/samples/sample5.cs)]
 
@@ -858,4 +857,3 @@ There's a known issue that causes Forms Authentication to always redirect unauth
 © 2011 Microsoft Corporation. All rights reserved. This document is provided "as-is." Information and views expressed in this document, including URL and other Internet Web site references, may change without notice. You bear the risk of using it.
 
 This document does not provide you with any legal rights to any intellectual property in any Microsoft product. You may copy and use this document for your internal, reference purposes.
-

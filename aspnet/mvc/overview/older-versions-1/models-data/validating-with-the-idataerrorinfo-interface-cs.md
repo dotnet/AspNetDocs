@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/models-data/validating-with-the-idataerrorinf
 title: "Validating with the IDataErrorInfo Interface (C#) | Microsoft Docs"
 author: StephenWalther
 description: "Stephen Walther shows you how to display custom validation error messages by implementing the IDataErrorInfo interface in a model class. (C#)"
-ms.author: tdykstra
 ms.date: 03/02/2009
 ms.assetid: 4733b9f1-9999-48fb-8b73-6038fbcc5ecb
 msc.legacyurl: /mvc/overview/older-versions-1/models-data/validating-with-the-idataerrorinfo-interface-cs
@@ -36,8 +35,8 @@ In this tutorial, I use the Microsoft Entity Framework to generate my database m
 
 **Figure 01**: The Movie entity([Click to view full-size image](validating-with-the-idataerrorinfo-interface-cs/_static/image2.png))
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > To learn more about using the Entity Framework to generate your database model classes, see my tutorial entitled Creating Model Classes with the Entity Framework.
 
 ## The Controller Class
@@ -93,8 +92,8 @@ The OnChanging method is called right before the corresponding property is chang
 
 You can take advantage of these partial methods to add validation logic to the Movie class. The update Movie class in Listing 3 verifies that the Title and Director properties are assigned nonempty values.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > A partial method is a method defined in a class that you are not required to implement. If you don't implement a partial method then the compiler removes the method signature and all calls to the method so there are no run-time costs associated with the partial method. In the Visual Studio Code Editor, you can add a partial method by typing the keyword *partial* followed by a space to view a list of partials to implement.
 
 **Listing 3 - Models\Movie.cs**
@@ -144,4 +143,3 @@ In this tutorial, you learned how to use the IDataErrorInfo interface to generat
 > [!div class="step-by-step"]
 > [Previous](performing-simple-validation-cs.md)
 > [Next](validating-with-a-service-layer-cs.md)
-

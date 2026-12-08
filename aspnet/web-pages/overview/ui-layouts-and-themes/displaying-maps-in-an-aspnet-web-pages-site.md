@@ -3,7 +3,6 @@ uid: web-pages/overview/ui-layouts-and-themes/displaying-maps-in-an-aspnet-web-p
 title: "Displaying Maps in an ASP.NET Web Pages (Razor) Site | Microsoft Docs"
 author: Rick-Anderson
 description: "This article explains how to display interactive maps on pages in an ASP.NET Web Pages (Razor) website based on mapping services provided by Bing, Google, Ma..."
-ms.author: wpickett
 ms.date: 02/20/2014
 ms.assetid: b5c268dd-ca6a-4562-b94c-a220fcf01f58
 msc.legacyurl: /web-pages/overview/ui-layouts-and-themes/displaying-maps-in-an-aspnet-web-pages-site
@@ -14,25 +13,25 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article explains how to display interactive maps on pages in an ASP.NET Web Pages (Razor) website based on mapping services provided by Bing, Google, MapQuest, and Yahoo.
-> 
+>
 > What you'll learn:
-> 
+>
 > - How to generate a map based on an address.
 > - How to generate a map based on latitude and longitude coordinates.
 > - How to register a Bing Maps Developer Account and get a key to use with Bing Maps.
-> 
+>
 > This is the ASP.NET feature introduced in the article:
-> 
+>
 > - The `Maps` helper.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 2
 > - WebMatrix 2
->   
-> 
+>
+>
 > This tutorial also works with WebMatrix 3.
 
 In Web Pages, you can display maps on a page by using `Maps` helper. You can generate maps based either on an address or on a set of longitude and latitude coordinates. The `Maps` class lets you call into popular map engines including Bing, Google, MapQuest, and Yahoo.
@@ -74,7 +73,7 @@ The following example shows how to create a page that renders a map based on an 
 
     Notice the following features of the page:
 
-    - The `<script>` element in the `<head>` element. In the example, the `<script>` element references the *jquery-1.6.4.min.js* file, which is a minified (compressed) version of the jQuery library, version 1.6.4. Note that the reference assumes that the *.js* file is in the *Scripts* folder of your site. 
+    - The `<script>` element in the `<head>` element. In the example, the `<script>` element references the *jquery-1.6.4.min.js* file, which is a minified (compressed) version of the jQuery library, version 1.6.4. Note that the reference assumes that the *.js* file is in the *Scripts* folder of your site.
 
         > [!NOTE]
         > If you're using a different version of the jQuery library, just make sure that you're pointing to that version correctly.
@@ -104,4 +103,3 @@ This example shows how to create a map based on coordinates. This example shows 
 ## Additional Resources
 
 [Microsoft.Maps API Reference](https://msdn.microsoft.com/library/gg427611.aspx)
-

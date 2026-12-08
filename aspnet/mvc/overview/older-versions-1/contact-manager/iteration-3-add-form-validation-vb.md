@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/contact-manager/iteration-3-add-form-validati
 title: "Iteration #3 – Add form validation (VB) | Microsoft Docs"
 author: rick-anderson
 description: "In the third iteration, we add basic form validation. We prevent people from submitting a form without completing required form fields. We also validate emai... (VB)"
-ms.author: tdykstra
 ms.date: 02/20/2009
 ms.assetid: 4805e75a-7911-46e3-b11b-229a6eed245e
 msc.legacyurl: /mvc/overview/older-versions-1/contact-manager/iteration-3-add-form-validation-vb
@@ -61,16 +60,16 @@ Let s start by adding validation logic to the Create view. Fortunately, because 
 
 The field-validation-error class is used to style the output rendered by the Html.ValidationMessage() helper. The input-validation-error class is used to style the textbox (input) rendered by the Html.TextBox() helper. The validation-summary-errors class is used to style the unordered list rendered by the Html.ValidationSummary() helper.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > You can modify the style sheet classes described in this section to customize the appearance of validation error messages.
 
 ## Adding Validation Logic to the Create Action
 
 Right now, the Create view never displays validation error messages because we have not written the logic to generate any messages. In order to display validation error messages, you need to add the error messages to ModelState.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > The UpdateModel() method adds error messages to ModelState automatically when there is an error assigning the value of a form field to a property. For example, if you attempt to assign the string "apple" to a BirthDate property that accepts DateTime values, then the UpdateModel() method adds an error to ModelState.
 
 The modified Create() method in Listing 2 contains a new section that validates the properties of the Contact class before the new contact is inserted into the database.
@@ -90,8 +89,8 @@ When there is a validation rule violation, an error message is added to ModelSta
 
 After the validation rules are executed, the IsValid property of ModelState is checked. The IsValid property returns false when any validation error messages have been added to ModelState. If validation fails, the Create form is redisplayed with the error messages.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > I got the regular expressions for validating the phone number and email address from the regular expression repository at [*http://regexlib.com*](http://regexlib.com)
 
 ## Adding Validation Logic to the Edit Action
@@ -115,4 +114,3 @@ In the next iteration, we will refactor our validation logic and database access
 > [!div class="step-by-step"]
 > [Previous](iteration-2-make-the-application-look-nice-vb.md)
 > [Next](iteration-4-make-the-application-loosely-coupled-vb.md)
-

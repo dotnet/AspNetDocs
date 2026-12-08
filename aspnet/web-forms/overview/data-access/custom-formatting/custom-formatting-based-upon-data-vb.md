@@ -3,7 +3,6 @@ uid: web-forms/overview/data-access/custom-formatting/custom-formatting-based-up
 title: "Custom Formatting Based Upon Data (VB) | Microsoft Docs"
 author: rick-anderson
 description: "Adjusting the format of the GridView, DetailsView, or FormView based upon the data bound to it can be accomplished in multiple ways. In this tutorial we'll l... (VB)"
-ms.author: tdykstra
 ms.date: 03/31/2010
 ms.assetid: df5a1525-386f-4632-972c-57b199870bc3
 msc.legacyurl: /web-forms/overview/data-access/custom-formatting/custom-formatting-based-upon-data-vb
@@ -188,9 +187,9 @@ In step 2 the GridView enumerates the data source and, for each record, creates 
 For the GridView, then, data binding is more accurately described by the following sequence of steps:
 
 1. The GridView's `DataBinding` event fires.
-2. The data is bound to the GridView.   
-  
-   For each record in the data source 
+2. The data is bound to the GridView.
+
+   For each record in the data source
 
     1. Create a `GridViewRow` object
     2. Fire the `RowCreated` event
@@ -281,4 +280,3 @@ This tutorial series was reviewed by many helpful reviewers. Lead reviewers for 
 > [!div class="step-by-step"]
 > [Previous](displaying-summary-information-in-the-gridview-s-footer-cs.md)
 > [Next](using-templatefields-in-the-gridview-control-vb.md)
-

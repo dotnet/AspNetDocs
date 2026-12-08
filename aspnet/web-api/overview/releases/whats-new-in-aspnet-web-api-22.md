@@ -3,7 +3,6 @@ uid: web-api/overview/releases/whats-new-in-aspnet-web-api-22
 title: "What's New in ASP.NET Web API 2.2 | Microsoft Docs"
 author: rick-anderson
 description: "This topic describes what's new for ASP.NET Web API 2.2, including new features and bug fixes."
-ms.author: tdykstra
 ms.date: 12/25/2014
 ms.assetid: 99c59ae4-167e-4f66-a6cd-d3f1098c4e4a
 msc.legacyurl: /web-api/overview/releases/whats-new-in-aspnet-web-api-22
@@ -119,8 +118,8 @@ For example, string literals can be used in the OData resource paths as paramete
 
 /Employees('Name%5C')
 
-When services receive such requests the hosts will un-escape those escape sequences before passing them to the Web API runtime. This protects against attacks like the following:  
-  
+When services receive such requests the hosts will un-escape those escape sequences before passing them to the Web API runtime. This protects against attacks like the following:
+
 `http://www.contoso.com/..%2F..%2F/Windows/System32/cmd.exe?/c+dir+c:`
 
 This causes the Web API OData stack to return a 404 error (Not Found). To prevent this error, your client should use the double escape sequences for slash (%252F) and backslash (%255C). This does not happen for query strings such as /Employees?$filter=Name eq 'Name%2F'
@@ -174,4 +173,3 @@ In this release we have made a dependency change for `Json.Net 6.0.4`. For more 
 ## Microsoft.AspNet.WebAPI 5.2.3 Beta
 
 You can read about the release [here](https://devblogs.microsoft.com/dotnet/asp-net-mvc-5-2-3-web-pages-3-2-3-and-web-api-5-2-3-beta-releases/). This release contains only bug fixes.
-

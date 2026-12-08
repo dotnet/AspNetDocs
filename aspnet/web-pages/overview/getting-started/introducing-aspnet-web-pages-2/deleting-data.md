@@ -3,7 +3,6 @@ uid: web-pages/overview/getting-started/introducing-aspnet-web-pages-2/deleting-
 title: "Introducing ASP.NET Web Pages - Deleting Database Data | Microsoft Docs"
 author: Rick-Anderson
 description: "This tutorial shows you how to delete an individual database entry. It assumes you have completed the series through Updating Database Data in ASP.NET Web Pa..."
-ms.author: wpickett
 ms.date: 01/02/2018
 ms.assetid: 75b5c1cf-84bd-434f-8a86-85c568eb5b09
 msc.legacyurl: /web-pages/overview/getting-started/introducing-aspnet-web-pages-2/deleting-data
@@ -14,16 +13,16 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This tutorial shows you how to delete an individual database entry. It assumes you have completed the series through [Updating Database Data in ASP.NET Web Pages](updating-data.md).
-> 
+>
 > What you'll learn:
-> 
+>
 > - How to select an individual record from a listing of records.
 > - How to delete a single record from a database.
 > - How to check that a specific button was clicked in a form.
->   
-> 
+>
+>
 > Features/technologies discussed:
-> 
+>
 > - The `WebGrid` helper.
 > - The SQL `Delete` command.
 > - The `Database.Execute` method to run a SQL `Delete` command.
@@ -72,12 +71,12 @@ This tutorial won't go into detail about how this link is constructed, because i
 
 Now you can create the page that will be the target for the **Delete** link in the grid.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > **Important** The technique of first selecting a record to delete and then using a separate page and button to confirm the process is extremely important for security. As you've read in previous tutorials, making *any* sort of change to your website should *always* be done using a form &mdash; that is, using an HTTP POST operation. If you made it possible to change the site just by clicking a link (that is, using a GET operation), people could make simple requests to your site and delete your data. Even a search-engine crawler that's indexing your site could inadvertently delete data just by following links.
-> 
+>
 > When your app lets people change a record, you have to present the record to the user for editing anyway. But you might be tempted to skip this step for deleting a record. Don't skip that step, though. (It's also helpful for users to see the record and confirm that they're deleting the record that they intended.)
-> 
+>
 > In a subsequent tutorial set, you'll see how to add login functionality so a user would have to log in before deleting a record.
 
 Create a page named *DeleteMovie.cshtml* and replace what's in the file with the following markup:
@@ -112,7 +111,7 @@ To delete the movie when the user clicks the button, add the following code just
 
 This code is similar to the code for updating an existing record, but simpler. The code basically runs a SQL `Delete` statement.
 
- As in the *EditMovie* page, the code is in an `if(IsPost)` block. This time, the `if()` condition is a little more complicated: 
+ As in the *EditMovie* page, the code is in an `if(IsPost)` block. This time, the `if()` condition is a little more complicated:
 
 [!code-csharp[Main](deleting-data/samples/sample7.cs)]
 
@@ -122,10 +121,10 @@ The second condition is `!Request["buttonDelete"].IsEmpty()`, meaning that the r
 
 The `&&` operator means "and" (logical AND). Therefore the entire `if` condition is ...
 
-*This request is a post (not a first-time request)*  
-  
- AND  
-  
+*This request is a post (not a first-time request)*
+
+ AND
+
 *The* `buttonDelete`*button was the button that submitted the form.*
 
 This form (in fact, this page) contains only one button, so the additional test for `buttonDelete` is technically not required. Still, you're about to perform an operation that will permanently remove data. So you want to be as sure as possible that you're performing the operation only when the user has explicitly requested it. For example, suppose that you expanded this page later and added other buttons to it. Even then, the code that deletes the movie will run only if the `buttonDelete` button was clicked.
@@ -164,4 +163,3 @@ The next tutorial shows you how to give all the pages on your site a common look
 > [!div class="step-by-step"]
 > [Previous](updating-data.md)
 > [Next](layouts.md)
-

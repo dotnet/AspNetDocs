@@ -3,7 +3,6 @@ uid: whitepapers/request-validation
 title: "Request Validation - Preventing Script Attacks | Microsoft Docs"
 author: rick-anderson
 description: "This paper describes the request validation feature of ASP.NET where, by default, the application is prevented from processing unencoded HTML content submitt..."
-ms.author: wpickett
 ms.date: 02/10/2010
 ms.assetid: fa429113-5f8f-4ef4-97c5-5c04900a19fa
 msc.legacyurl: /whitepapers/request-validation
@@ -12,7 +11,7 @@ msc.type: content
 # Request Validation - Preventing Script Attacks
 
 > This paper describes the request validation feature of ASP.NET where, by default, the application is prevented from processing unencoded HTML content submitted to the server. This request validation feature can be disabled when the application has been designed to safely process HTML data.
-> 
+>
 > Applies to ASP.NET 1.1 and ASP.NET 2.0.
 
 Request validation, a feature of ASP.NET since version 1.1, prevents the server from accepting content containing un-encoded HTML. This feature is designed to help prevent some script-injection attacks whereby client script code or HTML can be unknowingly submitted to a server, stored, and then presented to other users. We still strongly recommend that you validate all input data and HTML encode it when appropriate.
@@ -86,4 +85,3 @@ Content can be easily HTML-encoded on the server using the `Server.HtmlEncode(st
 Resulting in:
 
 ![Screenshot that shows a button "Click Me!" and a successful JavaScript entry message in the text box.](request-validation/_static/image7.png)
-

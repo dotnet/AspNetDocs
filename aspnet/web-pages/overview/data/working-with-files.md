@@ -3,7 +3,6 @@ uid: web-pages/overview/data/working-with-files
 title: Working with Files in an ASP.NET Web Pages (Razor) Site | Microsoft Docs
 author: Rick-Anderson
 description: This chapter explains how to read, write, append, delete, and upload files for an ASP.NET Web Pages site.
-ms.author: wpickett
 ms.date: 02/20/2014
 ms.assetid: eee916e4-ba4c-439a-a24e-68df7d45a569
 msc.legacyurl: /web-pages/overview/data/working-with-files
@@ -14,33 +13,33 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article explains how to read, write, append, delete, and upload files in an ASP.NET Web Pages (Razor) site.
-> 
+>
 > > [!NOTE]
 > > If you want to upload images and manipulate them (for example, flip or resize them), see [Working with Images in an ASP.NET Web Pages Site](/aspnet/web-pages/overview/ui-layouts-and-themes/9-working-with-images).
-> 
-> 
-> **What you'll learn:** 
-> 
+>
+>
+> **What you'll learn:**
+>
 > - How to create a text file and write data to it.
 > - How to append data to an existing file.
 > - How to read a file and display from it.
 > - How to delete files from a website.
 > - How to let users upload one file or multiple files.
-> 
+>
 > These are the ASP.NET programming features introduced in the article:
-> 
+>
 > - The `File` object, which provides a way to manage files.
 > - The `FileUpload` helper.
 > - The `Path` object, which provides methods that let you manipulate path and file names.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 2
 > - WebMatrix 2
->   
-> 
+>
+>
 > This tutorial also works with WebMatrix 3.
 
 <a id="Creating_a_Text_File"></a>
@@ -52,7 +51,7 @@ If you want to store data in a text file, you can use the `File.WriteAllText` me
 
 1. Create a new folder named *App\_Data*, if it doesn't exist already.
 2. At the root of your website, create a new file named *UserData.cshtml*.
-3. Replace the existing content with the following: 
+3. Replace the existing content with the following:
 
     [!code-cshtml[Main](working-with-files/samples/sample1.cshtml)]
 
@@ -75,13 +74,13 @@ If you want to store data in a text file, you can use the `File.WriteAllText` me
     > [!NOTE]
     > In order for your code to save files in the *App\_Data* folder, the application needs read-write permissions for that folder. On your development computer this is not typically an issue. However, when you publish your site to a hosting provider's web server, you might need to explicitly set those permissions. If you run this code on a hosting provider's server and get errors, check with the hosting provider to find out how to set those permissions.
 
-- Run the page in a browser. 
+- Run the page in a browser.
 
     ![Screenshot of the browser window showing the First Name, Last Name, and Email text fields with a Submit button following them.](working-with-files/_static/image1.jpg)
 - Enter values into the fields and then click **Submit**.
 - Close the browser.
 - Return to the project and refresh the view.
-- Open the *data.txt* file. The data you submitted in the form is in the file. 
+- Open the *data.txt* file. The data you submitted in the form is in the file.
 
     ![Screenshot of the data dot t x t file showing the data entered into the web browser fields has been recorded into the t x t file.](working-with-files/_static/image2.jpg)
 - Close the *data.txt* file.
@@ -92,7 +91,7 @@ If you want to store data in a text file, you can use the `File.WriteAllText` me
 In the previous example, you used `WriteAllText` to create a text file that's got just one piece of data in it. If you call the method again and pass it the same file name, the existing file is completely overwritten. However, after you've created a file you often want to add new data to the end of the file. You can do that using the `AppendAllText` method of the `File` object.
 
 1. In the website, make a copy of the *UserData.cshtml* file and name the copy *UserDataMultiple.cshtml*.
-2. Replace the code block before the opening `<!DOCTYPE html>` tag with the following code block: 
+2. Replace the code block before the opening `<!DOCTYPE html>` tag with the following code block:
 
     [!code-cshtml[Main](working-with-files/samples/sample3.cshtml)]
 
@@ -101,7 +100,7 @@ In the previous example, you used `WriteAllText` to create a text file that's go
 4. Enter values for the fields and then click **Submit**.
 5. Add more data and submit the form again.
 6. Return to your project, right-click the project folder, and then click **Refresh**.
-7. Open the *data.txt* file. It now contains the new data that you just entered. 
+7. Open the *data.txt* file. It now contains the new data that you just entered.
 
     ![Screenshot of the data dot t x t file showing the data entered into the web browser fields has been recorded without overwriting previous data.](working-with-files/_static/image3.jpg)
 
@@ -113,7 +112,7 @@ Even if you don't need to write data to a text file, you'll probably sometimes n
 This procedure shows you how to read and display the data that you created in the previous example.
 
 1. At the root of your website, create a new file named *DisplayData.cshtml*.
-2. Replace the existing content with the following: 
+2. Replace the existing content with the following:
 
     [!code-cshtml[Main](working-with-files/samples/sample4.cshtml)]
 
@@ -128,14 +127,14 @@ This procedure shows you how to read and display the data that you created in th
     The inner loop splits each data line into items (fields) using a comma as a delimiter. (Based on the previous example, this means that each line contains three fields &#8212; the first name, last name, and email address, each separated by a comma.) The inner loop also creates a `<ul>` list and displays one list item for each field in the data line.
 
     The code illustrates how to use two data types, an array and the `char` data type. The array is required because the `File.ReadAllLines` method returns data as an array. The `char` data type is required because the `Split` method returns an `array` in which each element is of the type `char`. (For information about arrays, see [Introduction to ASP.NET Web Programming Using the Razor Syntax](https://go.microsoft.com/fwlink/?LinkId=202890#ID_CollectionsAndObjects).)
-3. Run the page in a browser. The data you entered for the previous examples is displayed. 
+3. Run the page in a browser. The data you entered for the previous examples is displayed.
 
     ![Screenshot of the browser window showing the data from the data from the data dot t x t file displayed in an array.](working-with-files/_static/image4.jpg)
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **Displaying Data from a Microsoft Excel Comma-Delimited File**
-> 
+>
 > You can use Microsoft Excel to save the data contained in a spreadsheet as a comma-delimited file (*.csv* file). When you do, the file is saved in plain text, not in Excel format. Each row in the spreadsheet is separated by a line break in the text file, and each data item is separated by a comma. You can use the code shown in the previous example to read an Excel comma-delimited file just by changing the name of the data file in your code.
 
 <a id="Deleting_Files"></a>
@@ -143,14 +142,14 @@ This procedure shows you how to read and display the data that you created in th
 
 To delete files from your website, you can use the `File.Delete` method. This procedure shows how to let users delete an image (*.jpg* file) from an *images* folder if they know the name of the file.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > **Important** In a production website, you typically restrict who's allowed to make changes to the data. For information about how to set up membership and about ways to authorize users to perform tasks on the site, see [Adding Security and Membership to an ASP.NET Web Pages Site](https://go.microsoft.com/fwlink/?LinkId=202904).
 
 1. In the website, create a subfolder named *images*.
 2. Copy one or more *.jpg* files into the *images* folder.
 3. In the root of the website, create a new file named *FileDelete.cshtml*.
-4. Replace the existing content with the following: 
+4. Replace the existing content with the following:
 
     [!code-cshtml[Main](working-with-files/samples/sample6.cshtml)]
 
@@ -159,7 +158,7 @@ To delete files from your website, you can use the `File.Delete` method. This pr
     The code reads the file name that the user has entered and then constructs a complete path. To create the path, the code uses the current website path (as returned by the `Server.MapPath` method), the *images* folder name, the name that the user has provided, and ".jpg" as a literal string.
 
     To delete the file, the code calls the `File.Delete` method, passing it the full path that you just constructed. At the end of the markup, code displays a confirmation message that the file was deleted.
-5. Run the page in a browser. 
+5. Run the page in a browser.
 
     ![Screenshot of the browser window showing the Delete a Photo from the Site page with a field for the file name and the Submit button.](working-with-files/_static/image5.jpg)
 6. Enter the name of the file to delete and then click **Submit**. If the file was deleted, the name of the file is displayed at the bottom of the page.
@@ -172,7 +171,7 @@ The `FileUpload` helper lets users upload files to your website. The procedure b
 1. Add the ASP.NET Web Helpers Library to your website as described in [Installing Helpers in an ASP.NET Web Pages Site](https://go.microsoft.com/fwlink/?LinkId=252372), if you didn't add it previously.
 2. In the *App\_Data* folder, create a new a folder and name it *UploadedFiles*.
 3. In the root, create a new file named *FileUpload.cshtml*.
-4. Replace the existing content in the page with the following: 
+4. Replace the existing content in the page with the following:
 
     [!code-cshtml[Main](working-with-files/samples/sample7.cshtml)]
 
@@ -195,10 +194,10 @@ The `FileUpload` helper lets users upload files to your website. The procedure b
     The `Path` object is a utility that has a number of methods like this that you can use to strip paths, combine paths, and so on.
 
     Once you've gotten the name of the uploaded file, you can build a new path for where you want to store the uploaded file in your website. In this case, you combine `Server.MapPath`, the folder names (*App\_Data/UploadedFiles*), and the newly stripped file name to create a new path. You can then call the uploaded file's `SaveAs` method to actually save the file.
-5. Run the page in a browser. 
+5. Run the page in a browser.
 
     ![Screenshot of the File Upload Single File Example web browser page showing the file picker and the Upload button.](working-with-files/_static/image7.jpg)
-6. Click **Browse** and then select a file to upload. 
+6. Click **Browse** and then select a file to upload.
 
     ![Screenshot of the File Explorer window showing a file selected and highlighted in blue and the Open button highlighted in a blue rectangle.](working-with-files/_static/image8.jpg)
 
@@ -207,7 +206,7 @@ The `FileUpload` helper lets users upload files to your website. The procedure b
     ![Screenshot of the File Upload Single File Example web browser page showing the file picker with the selected file and the Upload button.](working-with-files/_static/image9.jpg)
 7. Click **Upload**.
 8. In the website, right-click the project folder and then click **Refresh**.
-9. Open the *UploadedFiles* folder. The file that you uploaded is in the folder. 
+9. Open the *UploadedFiles* folder. The file that you uploaded is in the folder.
 
     ![Screenshot of the project folder hierarchy showing the Samples dot t x t file highlighted in blue inside of the Uploaded Files folder.](working-with-files/_static/image10.jpg)
 
@@ -218,7 +217,7 @@ In the previous example, you let users upload one file. But you can use the `Fil
 
 1. Add the ASP.NET Web Helpers Library to your website as described in [Installing Helpers in an ASP.NET Web Pages Site](https://go.microsoft.com/fwlink/?LinkId=252372), if you haven't already.
 2. Create a new page named *FileUploadMultiple.cshtml*.
-3. Replace the existing content in the page with the following:  
+3. Replace the existing content in the page with the following:
 
     [!code-cshtml[Main](working-with-files/samples/sample9.cshtml)]
 
@@ -237,7 +236,7 @@ In the previous example, you let users upload one file. But you can use the `Fil
     The `uploadedCount` variable totals all the files that are successfully uploaded and saved. This code accounts for the possibility that an expected file may not be able to be uploaded.
 4. Run the page in a browser. The browser displays the page and its two upload boxes.
 5. Select two files to upload.
-6. Click **Add another file**. The page displays a new upload box. 
+6. Click **Add another file**. The page displays a new upload box.
 
     ![Screenshot of the File Upload Multiple File Example web browser page showing two file pickers with selected files and an Upload button.](working-with-files/_static/image12.jpg)
 7. Click **Upload**.
@@ -250,4 +249,3 @@ In the previous example, you let users upload one file. But you can use the `Fil
 [Working with Images in an ASP.NET Web Pages Site](https://go.microsoft.com/fwlink/?LinkId=202897)
 
 [Exporting to a CSV File](https://msdn.microsoft.com/library/ms155919.aspx)
-

@@ -3,7 +3,6 @@ uid: web-forms/overview/moving-to-aspnet-20/profiles-themes-and-web-parts
 title: "Profiles, Themes, and Web Parts | Microsoft Docs"
 author: rick-anderson
 description: Describes the profiles, themes, and web parts for ASP.NET 2.0 and provides overviews and tables for each category.
-ms.author: wpickett
 ms.date: 02/20/2005
 ms.assetid: 92df4051-77c6-492c-bd34-23d24189cea4
 msc.legacyurl: /web-forms/overview/moving-to-aspnet-20/profiles-themes-and-web-parts
@@ -215,12 +214,12 @@ In this exercise, you will apply an ASP.NET theme to a Web site.
 6. Click Yes when asked if you'd like to place the file inside of the App\_Themes folder.
 7. Right-click on the SkinFile folder inside of the App\_Themes folder in Solution Explorer and choose Add New Item.
 8. Choose Style Sheet from the list of files and click Add. You now have all of the files necessary to implement your new theme. However, Visual Studio has named your themes folder SkinFile. Right-click on that folder and change the name to CoolTheme.
-9. Open the SkinFile.skin file and add the following code the end of the file: 
+9. Open the SkinFile.skin file and add the following code the end of the file:
 
     [!code-aspx[Main](profiles-themes-and-web-parts/samples/sample16.aspx)]
 10. Save the SkinFile.skin file.
 11. Open the StyleSheet.css.
-12. Replace all of the text in it with the following: 
+12. Replace all of the text in it with the following:
 
     [!code-css[Main](profiles-themes-and-web-parts/samples/sample17.css)]
 13. Save the StyleSheet.css file.
@@ -228,7 +227,7 @@ In this exercise, you will apply an ASP.NET theme to a Web site.
 15. Add a TextBox control and a Button control.
 16. Save the page. Now browse the Default.aspx page. It should display as a normal Web form.
 17. Open the web.config file.
-18. Add the following directly underneath the opening `<system.web>` tag: 
+18. Add the following directly underneath the opening `<system.web>` tag:
 
     [!code-xml[Main](profiles-themes-and-web-parts/samples/sample18.xml)]
 19. Save the web.config file. Now browse the Default.aspx page. It should display with the theme applied.
@@ -325,20 +324,20 @@ In this part of the walkthrough, you create a page that uses Web Parts controls 
 2. Switch to **Design** view.
 3. From the **View** menu, make sure that the **Non-Visual Controls** and **Details** options are selected so you can see layout tags and controls that do not have a UI.
 4. Place the insertion point before the `<div>` tags on the design surface, and press ENTER to add a new line. Position the insertion point before the new line character, click the **Block Format** drop-down list control on the menu, and select the **Heading 1** option. In the heading, add the text **Web Parts Demonstration Page**.
-5. From the **WebParts** tab of the Toolbox, drag a **WebPartManager** control onto the page, positioning it just after the new line character and before the `<div>`tags.   
-  
+5. From the **WebParts** tab of the Toolbox, drag a **WebPartManager** control onto the page, positioning it just after the new line character and before the `<div>`tags.
+
    The **WebPartManager** control does not render any output, so it appears as a grey box on the designer surface.
 6. Position the insertion point within the `<div>` tags.
 7. In the **Layout** menu, click **Insert Table**, and create a new table that has one row and three columns. Click the **Cell Properties** button, select **top** from the **Vertical align** drop-down list, click **OK**, and click **OK** again to create the table.
-8. Drag a WebPartZone control into the left table column. Right-click the **WebPartZone** control, choose **Properties**, and set the following properties:   
-  
-   ID: SidebarZone   
-  
+8. Drag a WebPartZone control into the left table column. Right-click the **WebPartZone** control, choose **Properties**, and set the following properties:
+
+   ID: SidebarZone
+
    HeaderText: Sidebar
-9. Drag a second **WebPartZone** control into the middle table column and set the following properties:   
-  
-   ID: MainZone   
-  
+9. Drag a second **WebPartZone** control into the middle table column and set the following properties:
+
+   ID: MainZone
+
    HeaderText: Main
 10. Save the file.
 
@@ -350,7 +349,7 @@ The layout of a Web Parts zone is specified by a &lt;zonetemplate&gt; element. I
 
 1. In **Design** view, drag a **Label** control from the **Standard** tab of the Toolbox into the contents area of the zone whose **ID** property is set to MainZone.
 2. Switch to **Source** view. Notice that a &lt;zonetemplate&gt; element was added to wrap the **Label** control in the MainZone.
-3. Add an attribute named **title** to the &lt;asp:label&gt; element, and set its value to Content. Remove the Text="Label" attribute from the &lt;asp:label&gt; element. Between the opening and closing tags of the &lt;asp:label&gt; element, add some text such as **Welcome to my Home Page** within a pair of &lt;h2&gt; element tags. Your code should look as follows. 
+3. Add an attribute named **title** to the &lt;asp:label&gt; element, and set its value to Content. Remove the Text="Label" attribute from the &lt;asp:label&gt; element. Between the opening and closing tags of the &lt;asp:label&gt; element, add some text such as **Welcome to my Home Page** within a pair of &lt;h2&gt; element tags. Your code should look as follows.
 
     [!code-aspx[Main](profiles-themes-and-web-parts/samples/sample21.aspx)]
 4. Save the file.
@@ -359,14 +358,14 @@ Next, create a user control that can also be added to the page as a Web Parts co
 
 ### To create a user control
 
-1. Add a new Web user control to your site to serve as a search control. Deselect the option to **Place source code in a separate file**. Add it in the same directory as the WebPartsDemo.aspx page, and name it SearchUserControl.ascx.   
-  
+1. Add a new Web user control to your site to serve as a search control. Deselect the option to **Place source code in a separate file**. Add it in the same directory as the WebPartsDemo.aspx page, and name it SearchUserControl.ascx.
+
     > [!NOTE]
     > The user control for this walkthrough does not implement actual search functionality; it is used only to demonstrate Web Parts features.
 2. Switch to **Design** view. From the **Standard** tab of the Toolbox, drag a TextBox control onto the page.
 3. Place the insertion point after the text box you just added, and press ENTER to add a new line.
 4. Drag a Button control onto the page on the new line below the text box you just added.
-5. Switch to **Source** view. Ensure that the source code for the user control looks like the following example. 
+5. Switch to **Source** view. Ensure that the source code for the user control looks like the following example.
 
     [!code-aspx[Main](profiles-themes-and-web-parts/samples/sample22.aspx)]
 6. Save and close the file.
@@ -382,7 +381,7 @@ At run time, the Web Parts control set wraps both controls with GenericWebPart c
 3. Drag the user control page you created, SearchUserControl.ascx, from **Solution Explorer** into the zone whose **ID** property is set to SidebarZone, and drop it there.
 4. Save the WebPartsDemo.aspx page.
 5. Switch to **Source** view.
-6. Inside the &lt;asp:webpartzone&gt; element for the SidebarZone, just above the reference to your user control, add an &lt;asp:label&gt; element with contained links, as shown in the following example. Also, add a **Title** attribute to the user control tag, with a value of **Search**, as shown. 
+6. Inside the &lt;asp:webpartzone&gt; element for the SidebarZone, just above the reference to your user control, add an &lt;asp:label&gt; element with contained links, as shown in the following example. Also, add a **Title** attribute to the user control tag, with a value of **Search**, as shown.
 
     [!code-aspx[Main](profiles-themes-and-web-parts/samples/sample23.aspx)]
 7. Save and close the file.
@@ -409,7 +408,7 @@ In this part of the walkthrough, you add the ability for users to edit the basic
 2. In the **Add New Item** dialog, select **Web User Control**. Name the new file DisplayModeMenu.ascx. Deselect the option to **Place source code in separate file**.
 3. Click Add to create the new control.
 4. Switch to **Source** view.
-5. Remove all the existing code in the new file, and paste in the following code. This user control code uses features of the Web Parts control set that enable a page to change its view or display mode, and also enables you to change the physical appearance and layout of the page while you are in certain display modes. 
+5. Remove all the existing code in the new file, and paste in the following code. This user control code uses features of the Web Parts control set that enable a page to change its view or display mode, and also enables you to change the physical appearance and layout of the page while you are in certain display modes.
 
     [!code-aspx[Main](profiles-themes-and-web-parts/samples/sample24.aspx)]
 6. Save the file by clicking the save icon on the toolbar, or by selecting **Save** on the **File** menu.
@@ -421,7 +420,7 @@ In this part of the walkthrough, you add the ability for users to edit the basic
 3. Drag the user control you just created (the file is named DisplayModeMenu.ascx) into the WebPartsDemo.aspx page and drop it on the blank line.
 4. Drag an EditorZone control from the **WebParts** section of the Toolbox to the remaining open table cell in the WebPartsDemo.aspx page.
 5. From the **WebParts** section of the Toolbox, drag an AppearanceEditorPart control and a LayoutEditorPart control into the **EditorZone** control.
-6. Switch to **Source** view. The resulting code in the table cell should look similar to the following code. 
+6. Switch to **Source** view. The resulting code in the table cell should look similar to the following code.
 
     [!code-aspx[Main](profiles-themes-and-web-parts/samples/sample25.aspx)]
 7. Save the WebPartsDemo.aspx file. You have created a user control that allows you to change display modes and change page layout, and you have referenced the control on the primary Web page.
@@ -442,11 +441,11 @@ You can now test the capability to edit pages and change layout.
 
 1. Click the **Display Mode** drop-down menu, and select **Browse**. The page is refreshed, the zone names disappear, and the **My Links** control remains where you positioned it.
 2. To demonstrate that personalization is working, close the browser, and then load the page again. The changes you made are saved for future browser sessions.
-3. From the **Display Mode** menu, select **Edit**.   
-  
+3. From the **Display Mode** menu, select **Edit**.
+
    Each control on the page is now displayed with a downward arrow in its title bar, which contains the verbs drop-down menu.
-4. Click the arrow to display the verbs menu on the **My Links** control. Click the **Edit** verb.   
-  
+4. Click the arrow to display the verbs menu on the **My Links** control. Click the **Edit** verb.
+
    The **EditorZone** control appears, displaying the EditorPart controls you added.
 5. In the **Appearance** section of the edit control, change the **Title** to My Favorites, use the **Chrome Type** drop-down list to select **Title Only**, and then click **Apply**. The following screen shot shows the page in edit mode.
 
@@ -472,17 +471,17 @@ You can also allow users to add Web Parts controls to their page at run time. To
 **To allow users to add Web Parts at run time**
 
 1. Open the WebPartsDemo.aspx page, and switch to **Design** view.
-2. From the **WebParts** tab of the Toolbox, drag a CatalogZone control into the right column of the table, beneath the **EditorZone** control.   
-  
+2. From the **WebParts** tab of the Toolbox, drag a CatalogZone control into the right column of the table, beneath the **EditorZone** control.
+
    Both controls can be in the same table cell because they will not be displayed at the same time.
 3. In the Properties pane, assign the string **Add Web Parts** to the HeaderText property of the **CatalogZone** control.
 4. From the **WebParts** section of the Toolbox, drag a DeclarativeCatalogPart control into the content area of the **CatalogZone** control.
 5. Click the arrow in the upper right corner of the **DeclarativeCatalogPart** control to expose its Tasks menu, and then select **Edit Templates**.
 6. From the **Standard** section of the Toolbox, drag a **FileUpload** control and a **Calendar** control into the **WebPartsTemplate** section of the **DeclarativeCatalogPart** control.
 7. Switch to **Source** view. Inspect the source code of the &lt;asp:catalogzone&gt; element. Notice that the **DeclarativeCatalogPart** control contains a &lt;webpartstemplate&gt; element with the two enclosed server controls that you will be able to add to your page from the catalog.
-8. Add a **Title** property to each of the controls you added to the catalog, using the string value shown for each title in the code example below. Even though the title is not a property you can normally set on these two server controls at design time, when a user adds these controls to a **WebPartZone** zone from the catalog at run time, they are each wrapped with a **GenericWebPart** control. This enables them to act as Web Parts controls, so they will be able to display titles.   
-  
-   The code for the two controls contained in the **DeclarativeCatalogPart** control should look as follows. 
+8. Add a **Title** property to each of the controls you added to the catalog, using the string value shown for each title in the code example below. Even though the title is not a property you can normally set on these two server controls at design time, when a user adds these controls to a **WebPartZone** zone from the catalog at run time, they are each wrapped with a **GenericWebPart** control. This enables them to act as Web Parts controls, so they will be able to display titles.
+
+   The code for the two controls contained in the **DeclarativeCatalogPart** control should look as follows.
 
     [!code-aspx[Main](profiles-themes-and-web-parts/samples/sample26.aspx)]
 9. Save the page.
@@ -492,18 +491,17 @@ You can now test the catalog.
 ### To test the Web Parts catalog
 
 1. Load the page in a browser.
-2. Click the **Display Mode** drop-down menu, and select **Catalog**.   
-  
+2. Click the **Display Mode** drop-down menu, and select **Catalog**.
+
    The catalog titled **Add Web Parts** is displayed.
 3. Drag the **My Favorites** control from the Main zone back to the top of the Sidebar zone, and drop it there.
 4. In the **Add Web Parts** catalog, select both check boxes, and then select **Main** from the drop-down list that contains the available zones.
-5. Click **Add** in the catalog. The controls are added to the Main zone. If you want, you can add multiple instances of controls from the catalog to your page.   
-  
-   The following screen shot shows the page with the file upload control and the calendar in the Main zone. 
+5. Click **Add** in the catalog. The controls are added to the Main zone. If you want, you can add multiple instances of controls from the catalog to your page.
+
+   The following screen shot shows the page with the file upload control and the calendar in the Main zone.
 
 ![Controls added to Main zone from the catalog](profiles-themes-and-web-parts/_static/image7.gif)
 
 > **Figure 5**: Controls added to Main zone from the catalog
 6. Click the **Display Mode** drop-down menu, and select **Browse**. The catalog disappears and the page is refreshed.
 7. Close the browser. Load the page again. The changes you made persist.
-

@@ -3,7 +3,6 @@ uid: mvc/overview/security/xsrfcsrf-prevention-in-aspnet-mvc-and-web-pages
 title: "XSRF/CSRF Prevention in ASP.NET MVC and Web Pages | Microsoft Docs"
 author: Rick-Anderson
 description: "Cross-site request forgery (also known as XSRF or CSRF) is an attack against web-hosted applications whereby a malicious web site can influence the interacti..."
-ms.author: tdykstra
 ms.date: 03/14/2013
 ms.assetid: aadc5fa4-8215-4fc7-afd5-bcd2ef879728
 msc.legacyurl: /mvc/overview/security/xsrfcsrf-prevention-in-aspnet-mvc-and-web-pages
@@ -14,9 +13,9 @@ msc.type: authoredcontent
 by [Rick Anderson](https://twitter.com/RickAndMSFT)
 
 > Cross-site request forgery (also known as XSRF or CSRF) is an attack against web-hosted applications whereby a malicious web site can influence the interaction between a client browser and a web site trusted by that browser. These attacks are made possible because web browsers will send authentication tokens automatically with every request to a web site. The canonical example is an authentication cookie, such as ASP.NET's Forms Authentication ticket. However, web sites which use any persistent authentication mechanism (such as Windows Authentication, Basic, and so forth) can be targeted by these attacks.
-> 
+>
 > An XSRF attack is distinct from a phishing attack. Phishing attacks require interaction from the victim. In a phishing attack, a malicious web site will mimic the target web site, and the victim is fooled into providing sensitive information to the attacker. In an XSRF attack, there is often no interaction necessary from the victim. Rather, the attacker is relying on the browser automatically sending all relevant cookies to the destination web site.
-> 
+>
 > For more information, see the [Open Web Application Security Project](https://owasp.org/)(OWASP) [XSRF](https://community.owasp.org/attacks/csrf).
 
 ## Anatomy of an attack
@@ -55,7 +54,7 @@ The ASP.NET Web Stack Runtime uses a variant of the [synchronizer token pattern]
 
 The XSRF request verification *session token* is stored as an HTTP cookie and currently contains the following information in its payload:
 
-- A security token, consisting of a random 128-bit identifier.   
+- A security token, consisting of a random 128-bit identifier.
  The following image shows the XSRF request verification session token displayed with the Internet Explorer F12 developer tools: (Note this is the current implementation and is subject, even likely, to change.)
 
 ![Screenshot that shows the My A S P dot NET M V C Application Index page. The Network tab is open.](xsrfcsrf-prevention-in-aspnet-mvc-and-web-pages/_static/image1.png)
@@ -144,7 +143,7 @@ Finally, the anti-XSRF facility has special support for applications which use O
 
 Occasionally, developers may want tighter control over the anti-XSRF generation and validation behaviors. For example, perhaps the MVC and Web Pages helpers' default behavior of automatically adding HTTP cookies to the response is undesirable, and the developer may wish to persist the tokens elsewhere. There exist two APIs to assist with this:
 
-`AntiForgery.GetTokens(string oldCookieToken, out string newCookieToken, out string formToken);`  
+`AntiForgery.GetTokens(string oldCookieToken, out string newCookieToken, out string formToken);`
 `AntiForgery.Validate(string cookieToken, string formToken);`
 
 The *GetTokens* method takes as input an existing XSRF request verification session token (which may be null) and produces as output a new XSRF request verification session token and field token. The tokens are simply opaque strings with no decoration; the *formToken* value will for instance not be wrapped in an &lt;input&gt; tag. The *newCookieToken* value may be null; if this occurs, then the *oldCookieToken* value is still valid and no new response cookie need be set. The caller of *GetTokens* is responsible for persisting any necessary response cookies or generating any necessary markup; the *GetTokens* method itself will not alter the response as a side effect. The *Validate* method takes the incoming session and field tokens and runs the aforementioned validation logic over them.
@@ -182,4 +181,3 @@ Web developers should continue to ensure that their site is not vulnerable to XS
 ## Acknowledgment
 
 [@LeviBroderick](https://twitter.com/LeviBroderick), who wrote much of the ASP.NET security code the bulk of this information.
-

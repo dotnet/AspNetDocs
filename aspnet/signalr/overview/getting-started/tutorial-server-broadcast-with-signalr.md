@@ -1,7 +1,6 @@
 ---
 uid: signalr/overview/getting-started/tutorial-server-broadcast-with-signalr
 title: "Tutorial: Server broadcast with SignalR 2 | Microsoft Docs"
-author: tdykstra
 description: "This tutorial shows how to create a web application that uses ASP.NET SignalR 2 to provide server broadcast functionality."
 ms.author: bradyg
 ms.date: 01/02/2019

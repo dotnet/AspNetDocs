@@ -3,7 +3,6 @@ uid: web-pages/overview/getting-started/13-adding-social-networking-to-your-web-
 title: "Adding Social Networking to ASP.NET Web Pages (Razor) Sites | Microsoft Docs"
 author: Rick-Anderson
 description: "This chapter explains how to integrate your site with social networking services. In this chapter, you'll learn how to let people bookmark/link your website..."
-ms.author: wpickett
 ms.date: 02/21/2014
 ms.assetid: 03c342f9-b35c-4d7c-b9ed-cd9aaaffedb6
 msc.legacyurl: /web-pages/overview/getting-started/13-adding-social-networking-to-your-web-site
@@ -14,23 +13,23 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article explains how to add social networking links for Facebook, Twitter, Reddit, and Digg to pages in an ASP.NET Web Pages (Razor) website, and how to include Twitter feeds, Xbox gamer cards, and Gravatar images.
-> 
+>
 > What you'll learn:
-> 
+>
 > - How to let people bookmark/link your site.
 > - How to add a Twitter feed.
 > - How to add a Facebook **Like** button to pages.
 > - How to render Gravatar.com images.
 > - How to display an Xbox gamer card on your site.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 2
 > - ASP.NET Web Helper Library (NuGet package)
->   
-> 
+>
+>
 > This tutorial also works with ASP.NET Web Pages 3, except for parts that use the ASP.NET Web Helper Library.
 
 <a id="Linking_Your_Website"></a>
@@ -77,13 +76,13 @@ In this example, you're using a single Gravatar that represents yourself. Anothe
 
 1. Add the ASP.NET Web Helpers Library to your website as described in [Installing Helpers in an ASP.NET Web Pages Site](https://go.microsoft.com/fwlink/?LinkId=252372), if you haven't already.
 2. Create a new web page named *Gravatar.cshtml*.
-3. Add the following markup to the file: 
+3. Add the following markup to the file:
 
     [!code-cshtml[Main](13-adding-social-networking-to-your-web-site/samples/sample3.cshtml)]
 
     The `Gravatar.GetHtml` method displays the Gravatar image on the page. To change the size of the image, you can include a number as a second parameter. The default size is 80. Numbers less than 80 make the image smaller. Numbers greater than 80 make the image larger.
 4. In the `Gravatar.GetHtml` methods, replace `<Your Gravatar account here>` with the email address that you use for your Gravatar account. (If you don't have a Gravatar account, you can use the email address of someone who does.)
-5. Run the page in your browser. The page displays two Gravatar images for the email address you specified. The second image is smaller than the first. 
+5. Run the page in your browser. The page displays two Gravatar images for the email address you specified. The second image is smaller than the first.
 
     ![Picture 4](13-adding-social-networking-to-your-web-site/_static/image3.jpg)
 
@@ -101,4 +100,3 @@ When people play Microsoft Xbox games online, each user has a unique ID. Statist
 3. Run the page in your browser. The page displays the Xbox gamer card that you specified.
 
     ![Picture 5](13-adding-social-networking-to-your-web-site/_static/image4.jpg)
-

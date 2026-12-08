@@ -3,7 +3,6 @@ uid: web-pages/overview/data/7-displaying-data-in-a-chart
 title: "Displaying Data in a Chart with ASP.NET Web Pages (Razor) | Microsoft Docs"
 author: rick-anderson
 description: "This chapter explains how to display data in a chart. In the previous chapters, you learned how to display data manually and in a grid. This chapter explains..."
-ms.author: wpickett
 ms.date: 04/27/2022
 ms.custom: devdivchpfy22
 ms.assetid: f889fd46-4dac-4ecb-83d8-60e64c22036e
@@ -15,17 +14,17 @@ msc.type: authoredcontent
 by [Microsoft](https://github.com/microsoft)
 
 > This article explains how to use a chart to display data in an ASP.NET Web Pages (Razor) website by using the `Chart` helper.
-> 
+>
 > **What you'll learn**:
-> 
+>
 > - How to display data in a chart.
 > - How to style charts using built-in themes.
 > - How to save charts and how to cache them for better performance.
-> 
+>
 > These are the ASP.NET programming features introduced in the article:
-> 
+>
 > - The `Chart` helper.
-> 
+>
 > > [!NOTE]
 > > The information in this article applies to ASP.NET Web Pages 1.0 and Web Pages 2.
 
@@ -57,14 +56,14 @@ As explained in [Introduction to ASP.NET Web Pages Programming Using the Razor S
 This procedure shows how you can create a chart from data in arrays, using the default chart type. It also shows how to display the chart within the page.
 
 1. Create a new file named *ChartArrayBasic.cshtml*.
-2. Replace the existing content with the following: 
+2. Replace the existing content with the following:
 
     [!code-cshtml[Main](7-displaying-data-in-a-chart/samples/sample1.cshtml)]
 
     The code first creates a new chart and sets its width and height. You specify the chart title by using the `AddTitle` method. To add data, you use the `AddSeries` method. In this example, you use the `name`, `xValue`, and `yValues` parameters of the `AddSeries` method. The `name` parameter is displayed in the chart legend. The `xValue` parameter contains an array of data that's displayed along the horizontal axis of the chart. The `yValues` parameter contains an array of data that's used to plot the vertical points of the chart.
 
     The `Write` method actually renders the chart. In this case, because you didn't specify a chart type, the `Chart` helper renders its default chart, which is a column chart.
-3. Run the page in the browser. The browser displays the chart. 
+3. Run the page in the browser. The browser displays the chart.
 
     :::image type="content" source="7-displaying-data-in-a-chart/_static/image8.jpg" alt-text="Screenshot of the browser displaying the chart data.":::
 
@@ -75,7 +74,7 @@ If the information you want to chart is in a database, you can run a database qu
 1. Add an *App\_Data* folder to the root of the website if the folder does not already exist.
 2. In the *App\_Data* folder, add the database file named *SmallBakery.sdf* that's described in [Introduction to Working with a Database in ASP.NET Web Pages Sites](https://go.microsoft.com/fwlink/?LinkId=202893).
 3. Create a new file named *ChartDataQuery.cshtml*.
-4. Replace the existing content with the following:   
+4. Replace the existing content with the following:
 
     [!code-cshtml[Main](7-displaying-data-in-a-chart/samples/sample2.cshtml)]
 
@@ -90,7 +89,7 @@ If the information you want to chart is in a database, you can run a database qu
     [!code-html[Main](7-displaying-data-in-a-chart/samples/sample4.html)]
 
     Both render the same results. The `AddSeries` method is more flexible because you can specify the chart type and data more explicitly, but the `DataBindTable` method is easier to use if you don't need the extra flexibility.
-5. Run the page in a browser. 
+5. Run the page in a browser.
 
     :::image type="content" source="7-displaying-data-in-a-chart/_static/image9.jpg" alt-text="Screenshot of using a Database Query for Chart Data.":::
 
@@ -99,15 +98,15 @@ If the information you want to chart is in a database, you can run a database qu
 The third option for charting is to use an XML file as the data for the chart. This requires that the XML file also have a schema file (*.xsd* file) that describes the XML structure. This procedure shows you how to read data from an XML file.
 
 1. In the *App\_Data* folder, create a new XML file named *data.xml*.
-2. Replace the existing XML with the following, which is some XML data about employees in a fictional company. 
+2. Replace the existing XML with the following, which is some XML data about employees in a fictional company.
 
     [!code-xml[Main](7-displaying-data-in-a-chart/samples/sample5.xml)]
 3. In the *App\_Data* folder, create a new XML file named *data.xsd*. (Note that the extension this time is *.xsd*.)
-4. Replace the existing XML with the following: 
+4. Replace the existing XML with the following:
 
     [!code-xml[Main](7-displaying-data-in-a-chart/samples/sample6.xml)]
 5. In the root of the website, create a new file named *ChartDataXML.cshtml*.
-6. Replace the existing content with the following: 
+6. Replace the existing content with the following:
 
     [!code-cshtml[Main](7-displaying-data-in-a-chart/samples/sample7.cshtml)]
 
@@ -116,35 +115,35 @@ The third option for charting is to use an XML file as the data for the chart. T
     Next, the code creates a `DataView` object based on the dataset. The data view provides an object that the chart can bind to &#8212; that is, read and plot. The chart binds to the data using the `AddSeries` method, as you saw earlier when charting the array data, except that this time the `xValue` and `yValues` parameters are set to the `DataView` object.
 
     This example also shows you how to specify a particular chart type. When the data is added in the `AddSeries` method, the `chartType` parameter is also set to display a pie chart.
-7. Run the page in a browser. 
+7. Run the page in a browser.
 
     :::image type="content" source="7-displaying-data-in-a-chart/_static/image10.jpg" alt-text="Screenshot of a particular chart type that you specify exammple pie chart.":::
 
 > [!TIP]
-> 
+>
 > <a id="SB_UsingStatements"></a>
 > ### "Using" Statements and Fully Qualified Names
-> 
+>
 > The .NET Framework that ASP.NET Web Pages with Razor syntax is based on consists of many thousands of components (classes). To make it manageable to work with all these classes, they're organized into *namespaces*, which are somewhat like libraries. For example, the `System.Web` namespace contains classes that support browser/server communication, the `System.Xml` namespace contains classes that are used to create and read XML files, and the `System.Data` namespace contains classes that let you work with data.
-> 
+>
 > In order to access any given class in the .NET Framework, code needs to know not just the class name, but also the namespace that the class is in. For example, in order to use the `Chart` helper, code needs to find the `System.Web.Helpers.Chart` class, which combines the namespace (`System.Web.Helpers`) with the class name (`Chart`). This is known as the class's *fully-qualified* name &#8212; its complete, unambiguous location within the vastness of the .NET Framework. In code, this would look like the following:
-> 
+>
 > `var myChart = new System.Web.Helpers.Chart(width: 600, height: 400) // etc.`
-> 
+>
 > However, it's cumbersome (and error prone) to have to use these long, fully-qualified names every time you want to refer to a class or helper. Therefore, to make it easier to use class names, you can *import* the namespaces you're interested in, which is usually is just a handful from among the many namespaces in the .NET Framework. If you've imported a namespace, you can use just a class name (`Chart`) instead of the fully qualified name (`System.Web.Helpers.Chart`). When your code runs and encounters a class name, it can look in just the namespaces you've imported to find that class.
-> 
+>
 > When you use ASP.NET Web Pages with Razor syntax to create web pages, you typically use the same set of classes each time, including the `WebPage` class, the various helpers, and so on. To save you the work of importing the relevant namespaces every time you create a website, ASP.NET is configured so it automatically imports a set of core namespaces for every website. That's why you haven't had to deal with namespaces or importing up to now; all the classes you've worked with are in namespaces that are already imported for you.
-> 
+>
 > However, sometimes you need to work with a class that isn't in a namespace that's automatically imported for you. In that case, you can either use that class's fully-qualified name, or you can manually import the namespace that contains the class. To import a namespace, you use the `using` statement (`import` in Visual Basic), as you saw in an example earlier the article.
-> 
+>
 > For example, the `DataSet` class is in the `System.Data` namespace. The `System.Data` namespace is not automatically available to ASP.NET Razor pages. Therefore, to work with the `DataSet` class using its fully qualified name, you can use code like this:
-> 
+>
 > `var dataSet = new System.Data.DataSet();`
-> 
+>
 > If you have to use the `DataSet` class repeatedly you can import a namespace like this and then use just the class name in code:
-> 
+>
 > [!code-cshtml[Main](7-displaying-data-in-a-chart/samples/sample8.cshtml)]
-> 
+>
 > You can add `using` statements for any other .NET Framework namespaces that you want to reference. However, as noted, you won't need to do this often, because most of the classes that you'll work with are in namespaces that are imported automatically by ASP.NET for use in *.cshtml* and *.vbhtml* pages.
 
 <a id="Displaying_Charts"></a>
@@ -157,7 +156,7 @@ The second step is to display the resulting image in another page. To display th
 :::image type="content" source="7-displaying-data-in-a-chart/_static/image11.jpg" alt-text="Screenshot of charts displayed inside a web page.":::
 
 1. Create a file named *ShowChart.cshtml*.
-2. Replace the existing content with the following: 
+2. Replace the existing content with the following:
 
     [!code-html[Main](7-displaying-data-in-a-chart/samples/sample9.html)]
 
@@ -189,7 +188,7 @@ You can specify the theme to use when you create a new chart.
     This code is the same as the earlier example that uses the database for data, but adds the `theme` parameter when it creates the `Chart` object. The following shows the changed code:
 
     [!code-csharp[Main](7-displaying-data-in-a-chart/samples/sample11.cs)]
-3. Run the page in a browser. You see the same data as before, but the chart looks more polished: 
+3. Run the page in a browser. You see the same data as before, but the chart looks more polished:
 
     :::image type="content" source="7-displaying-data-in-a-chart/_static/image12.jpg" alt-text="Screenshot of the chart looking more stylish.":::
 
@@ -213,7 +212,7 @@ After you've created a chart, you can cache it. Caching a chart means that it do
 Charts saved to the cache might be removed if the server runs low on memory. In addition, the cache is cleared if your application restarts for any reason. Therefore, the standard way to work with a cached chart is to always check first whether it's available in the cache, and if not, then to create or re-create it.
 
 1. At the root of your website, create a file named *ShowCachedChart.cshtml*.
-2. Replace the existing content with the following: 
+2. Replace the existing content with the following:
 
     [!code-html[Main](7-displaying-data-in-a-chart/samples/sample12.html)]
 
@@ -235,7 +234,7 @@ Charts saved to the cache might be removed if the server runs low on memory. In 
     [!code-cshtml[Main](7-displaying-data-in-a-chart/samples/sample14.cshtml)]
 
     This page uses the `WebCache` helper to remove the chart that's cached in *ChartSaveToCache.cshtml*. As noted earlier, you don't normally have to have a page like this. You're creating it here only to make it easier to test caching.
-6. Run the *ShowCachedChart.cshtml* web page in a browser. The page displays the chart image based on the code contained in the *ChartSaveToCache.cshtml* file. Take note of what the timestamp says in the chart title. 
+6. Run the *ShowCachedChart.cshtml* web page in a browser. The page displays the chart image based on the code contained in the *ChartSaveToCache.cshtml* file. Take note of what the timestamp says in the chart title.
 
     ![Description: Picture of basic chart with timestamp in the chart title](7-displaying-data-in-a-chart/_static/image13.jpg)
 7. Close the browser.
@@ -269,12 +268,12 @@ Finally, you can save a chart as an XML file on the server. An advantage of usin
     This code is similar to the code that you saw earlier for storing a chart in the cache, except that it uses an XML file. The code first checks to see whether the XML file exists by calling the `File.Exists` method. If the file does exist, the code creates a new `Chart` object and passes the file name as the `themePath` parameter. This creates the chart based on whatever's in the XML file. If the XML file doesn't already exist, the code creates a chart like normal and then calls `SaveXml` to save it. The chart is rendered using the `Write` method, as you've seen before.
 
     As with the page that showed caching, this code includes a timestamp in the chart title.
-3. Create a new page named *ChartDisplayXMLChart.cshtml* and add the following markup to it: 
+3. Create a new page named *ChartDisplayXMLChart.cshtml* and add the following markup to it:
 
     [!code-html[Main](7-displaying-data-in-a-chart/samples/sample17.html)]
 4. Run the *ChartDisplayXMLChart.cshtml* page. The chart is displayed. Take note of the timestamp in the chart's title.
 5. Close the browser.
-6. In WebMatrix, right-click the *\_ChartFiles* folder, click **Refresh**, and then open the folder. The *XMLChart.xml* file in this folder was created by the `Chart` helper. 
+6. In WebMatrix, right-click the *\_ChartFiles* folder, click **Refresh**, and then open the folder. The *XMLChart.xml* file in this folder was created by the `Chart` helper.
 
     ![Description: The _ChartFiles folder showing the XMLChart.xml file created by the Chart helper.](7-displaying-data-in-a-chart/_static/image14.jpg)
 7. Run the *ChartDisplayXMLChart.cshtml* page again. The chart shows the same timestamp as the first time you ran the page. That's because the chart is being generated from the XML you saved earlier.
@@ -287,4 +286,3 @@ Finally, you can save a chart as an XML file on the server. An advantage of usin
 - [Introduction to Working with a Database in ASP.NET Web Pages Sites](https://go.microsoft.com/fwlink/?LinkId=202893)
 - [Using Caching in ASP.NET Web Pages Sites to Improve Performance](https://go.microsoft.com/fwlink/?LinkId=202903)
 - [Chart Class](https://msdn.microsoft.com/library/system.web.helpers.chart(v=vs.99)) (ASP.NET Web Pages API reference on MSDN)
-

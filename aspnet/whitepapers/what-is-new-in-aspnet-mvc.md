@@ -3,7 +3,6 @@ uid: whitepapers/what-is-new-in-aspnet-mvc
 title: "What's New in ASP.NET MVC 2 | Microsoft Docs"
 author: rick-anderson
 description: "This document describes new features and improvements introduced in ASP.NET MVC 2. This document is also available for download."
-ms.author: wpickett
 ms.date: 04/20/2010
 ms.assetid: 69a8d6f8-4b10-4602-8822-2d6c05fc432b
 msc.legacyurl: /whitepapers/what-is-new-in-aspnet-mvc
@@ -11,28 +10,28 @@ msc.type: content
 ---
 # What's New in ASP.NET MVC 2
 
-> This document describes new features and improvements introduced in ASP.NET MVC 2. 
+> This document describes new features and improvements introduced in ASP.NET MVC 2.
 
-[Introduction](#_TOC1)   
-[Upgrading an ASP.NET MVC 1.0 Project to ASP.NET MVC 2](#_TOC2)   
-[New Features](#_TOC3)   
-[Templated Helpers](#_TOC3_1)   
-[Areas](#_TOC3_2)   
-[Support for Asynchronous Controllers](#_TOC3_3)   
-[Support for DefaultValueAttribute in Action-Method Parameters](#_TOC3_4)   
-[Support for Binding Binary Data with Model Binders](#_TOC3_5)   
-[ModelMetadata and ModelMetadataProvider Classes](#_TOC3_6)   
-[Support for DataAnnotations Attributes](#_TOC3_7)   
-[Model-Validator Providers](#_TOC3_8)   
-[Client-Side Validation](#_TOC3_9)   
-[New Code Snippets for Visual Studio 2010](#_TOC3_10)   
-[New RequireHttpsAttribute Action Filter](#_TOC3_11)   
-[Overriding the HTTP Method Verb](#_TOC3_12)   
-[New HiddenInputAttribute Class for Templated Helpers](#_TOC3_13)   
-[Html.ValidationSummary Helper Method Can Display Model-Level Errors](#_TOC3_14)   
-[T4 Templates in Visual Studio Generate Code that is Specific to the Target Version of the .NET Framework](#_TOC3_15)[API Improvements](#_TOC4)  
-[Breaking Changes](#_TOC5)  
-[Disclaimer](#_TOC6)  
+[Introduction](#_TOC1)
+[Upgrading an ASP.NET MVC 1.0 Project to ASP.NET MVC 2](#_TOC2)
+[New Features](#_TOC3)
+[Templated Helpers](#_TOC3_1)
+[Areas](#_TOC3_2)
+[Support for Asynchronous Controllers](#_TOC3_3)
+[Support for DefaultValueAttribute in Action-Method Parameters](#_TOC3_4)
+[Support for Binding Binary Data with Model Binders](#_TOC3_5)
+[ModelMetadata and ModelMetadataProvider Classes](#_TOC3_6)
+[Support for DataAnnotations Attributes](#_TOC3_7)
+[Model-Validator Providers](#_TOC3_8)
+[Client-Side Validation](#_TOC3_9)
+[New Code Snippets for Visual Studio 2010](#_TOC3_10)
+[New RequireHttpsAttribute Action Filter](#_TOC3_11)
+[Overriding the HTTP Method Verb](#_TOC3_12)
+[New HiddenInputAttribute Class for Templated Helpers](#_TOC3_13)
+[Html.ValidationSummary Helper Method Can Display Model-Level Errors](#_TOC3_14)
+[T4 Templates in Visual Studio Generate Code that is Specific to the Target Version of the .NET Framework](#_TOC3_15)[API Improvements](#_TOC4)
+[Breaking Changes](#_TOC5)
+[Disclaimer](#_TOC6)
 
 ## <a id="_TOC1"></a>  Introduction
 
@@ -297,4 +296,3 @@ Unless otherwise noted, the example companies, organizations, products, domain n
 Microsoft and Windows are either registered trademarks or trademarks of Microsoft Corporation in the United States and/or other countries.
 
 The names of actual companies and products mentioned herein may be the trademarks of their respective owners.
-

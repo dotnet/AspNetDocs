@@ -3,7 +3,6 @@ uid: web-pages/overview/getting-started/introducing-razor-syntax-c
 title: "Introduction to ASP.NET Web Programming Using the Razor Syntax (C#) | Microsoft Docs"
 author: Rick-Anderson
 description: "This chapter gives you an overview of programming with ASP.NET Web Pages using the Razor syntax. ASP.NET is Microsoft's technology for running dynamic web pa..."
-ms.author: wpickett
 ms.date: 02/07/2014
 ms.assetid: aa67d304-583b-4bf8-a231-195656cfb587
 msc.legacyurl: /web-pages/overview/getting-started/introducing-razor-syntax-c
@@ -14,20 +13,20 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article gives you an overview of programming with ASP.NET Web Pages using the Razor syntax. ASP.NET is Microsoft's technology for running dynamic web pages on web servers. This articles focuses on using the C# programming language.
-> 
+>
 > **What you'll learn**:
-> 
+>
 > - The top 8 programming tips for getting started with programming ASP.NET Web Pages using Razor syntax.
 > - Basic programming concepts you'll need.
 > - What ASP.NET server code and the Razor syntax is all about.
->   
-> 
+>
+>
 > ## Software versions
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 3
->   
-> 
+>
+>
 > This tutorial also works with ASP.NET Web Pages 2.
 
 ## The Top 8 Programming Tips
@@ -49,14 +48,14 @@ This is what these statements look like when the page runs in a browser:
 
 ![Razor-Img1](introducing-razor-syntax-c/_static/image1.jpg)
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **HTML Encoding**
-> 
+>
 > When you display content in a page using the `@` character, as in the preceding examples, ASP.NET HTML-encodes the output. This replaces reserved HTML characters (such as `<` and `>` and `&`) with codes that enable the characters to be displayed as characters in a web page instead of being interpreted as HTML tags or entities. Without HTML encoding, the output from your server code might not display correctly, and could expose a page to security risks.
-> 
+>
 > If your goal is to output HTML markup that renders tags as markup (for example `<p></p>` for a paragraph or `<em></em>` to emphasize text), see the section [Combining Text, Markup, and Code in Code Blocks](#BM_CombiningTextMarkupAndCode) later in this article.
-> 
+>
 > You can read more about HTML encoding in [Working with Forms](https://go.microsoft.com/fwlink/?LinkId=202892).
 
 ### 2. You enclose code blocks in braces
@@ -142,13 +141,13 @@ The result displayed in a browser (after clicking **Submit**):
 
 ![Razor-Img6](introducing-razor-syntax-c/_static/image6.jpg)
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > <a id="SB_HttpGetPost"></a>
 > ### HTTP GET and POST Methods and the IsPost Property
-> 
+>
 > The protocol used for web pages (HTTP) supports a very limited number of methods (verbs) that are used to make requests to the server. The two most common ones are GET, which is used to read a page, and POST, which is used to submit a page. In general, the first time a user requests a page, the page is requested using GET. If the user fills in a form and then clicks a submit button, the browser makes a POST request to the server.
-> 
+>
 > In web programming, it's often useful to know whether a page is being requested as a GET or as a POST so that you know how to process the page. In ASP.NET Web Pages, you can use the `IsPost` property to see whether a request is a GET or a POST. If the request is a POST, the `IsPost` property will return true, and you can do things like read the values of text boxes on a form. Many examples you'll see show you how to process the page differently depending on the value of `IsPost`.
 
 ## A Simple Code Example
@@ -156,7 +155,7 @@ The result displayed in a browser (after clicking **Submit**):
 This procedure shows you how to create a page that illustrates basic programming techniques. In the example, you create a page that lets users enter two numbers, then it adds them and displays the result.
 
 1. In your editor, create a new file and name it *AddNumbers.cshtml*.
-2. Copy the following code and markup into the page, replacing anything already in the page.  
+2. Copy the following code and markup into the page, replacing anything already in the page.
 
     [!code-cshtml[Main](introducing-razor-syntax-c/samples/sample11.cshtml)]
 
@@ -170,7 +169,7 @@ This procedure shows you how to create a page that illustrates basic programming
     - Because the code is case-sensitive, when the `totalMessage` variable is used near the bottom of the page, its name must match the variable at the top exactly.
     - The expression `num1.AsInt() + num2.AsInt()` shows how to work with objects and methods. The `AsInt` method on each variable converts the string entered by a user to a number (an integer) so that you can perform arithmetic on it.
     - The `<form>` tag includes a `method="post"` attribute. This specifies that when the user clicks **Add**, the page will be sent to the server using the HTTP POST method. When the page is submitted, the `if(IsPost)` test evaluates to true and the conditional code runs, displaying the result of adding the numbers.
-3. Save the page and run it in a browser. (Make sure the page is selected in the **Files** workspace before you run it.) Enter two whole numbers and then click the **Add** button. 
+3. Save the page and run it in a browser. (Make sure the page is selected in the **Files** workspace before you run it.) Enter two whole numbers and then click the **Add** button.
 
     ![Razor-Img7](introducing-razor-syntax-c/_static/image7.jpg)
 
@@ -196,14 +195,14 @@ The Razor syntax gives you all the power of ASP.NET, but using a simplified synt
 
 ![Razor-Img8](introducing-razor-syntax-c/_static/image8.jpg)
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **Classes and Instances**
-> 
+>
 > ASP.NET server code uses objects, which are in turn built on the idea of classes. The class is the definition or template for an object. For example, an application might contain a `Customer` class that defines the properties and methods that any customer object needs.
-> 
+>
 > When the application needs to work with actual customer information, it creates an instance of (or *instantiates*) a customer object. Each individual customer is a separate instance of the `Customer` class. Every instance supports the same properties and methods, but the property values for each instance are typically different, because each customer object is unique. In one customer object, the `LastName` property might be "Smith"; in another customer object, the `LastName` property might be "Jones."
-> 
+>
 > Similarly, any individual web page in your site is a `Page` object that's an instance of the `Page` class. A button on the page is a `Button` object that is an instance of the `Button` class, and so on. Each instance has its own characteristics, but they all are based on what's specified in the object's class definition.
 
 ## Basic Syntax
@@ -217,12 +216,12 @@ If you're experienced with programming (especially if you've used C, C++, C#, Vi
 
 In server code blocks, you often want to output text or markup (or both) to the page. If a server code block contains text that's not code and that instead should be rendered as is, ASP.NET needs to be able to distinguish that text from code. There are several ways to do this.
 
-- Enclose the text in an HTML element like `<p></p>` or `<em></em>`:   
+- Enclose the text in an HTML element like `<p></p>` or `<em></em>`:
 
     [!code-cshtml[Main](introducing-razor-syntax-c/samples/sample12.cshtml)]
 
     The HTML element can include text, additional HTML elements, and server-code expressions. When ASP.NET sees the opening HTML tag (for example, `<p>`), it renders everything including the element and its content as is to the browser, resolving server-code expressions as it goes.
-- Use the `@:` operator or the `<text>` element. The `@:` outputs a single line of content containing plain text or unmatched HTML tags; the `<text>` element encloses multiple lines to output. These options are useful when you don't want to render an HTML element as part of the output.  
+- Use the `@:` operator or the `<text>` element. The `@:` outputs a single line of content containing plain text or unmatched HTML tags; the `<text>` element encloses multiple lines to output. These options are useful when you don't want to render an HTML element as part of the output.
 
     [!code-cshtml[Main](introducing-razor-syntax-c/samples/sample13.cshtml)]
 
@@ -738,7 +737,7 @@ To make it clear that you're referencing properties and methods on the current p
 You can use properties of the `Page` object to get a lot of information, such as:
 
 - `Request`. As you've already seen, this is a collection of information about the current request, including what type of browser made the request, the URL of the page, the user identity, etc.
-- `Response`. This is a collection of information about the response (page) that will be sent to the browser when the server code has finished running. For example, you can use this property to write information into the response. 
+- `Response`. This is a collection of information about the response (page) that will be sent to the browser when the server code has finished running. For example, you can use this property to write information into the response.
 
     [!code-cshtml[Main](introducing-razor-syntax-c/samples/sample58.cshtml)]
 
@@ -835,4 +834,3 @@ If your code didn't handle the exception, you would see an error page like the p
 [ASP.NET](https://msdn.microsoft.com/library/ee532866.aspx)
 
 [C# Language](https://msdn.microsoft.com/library/kx37x362.aspx)
-

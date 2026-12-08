@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/hands-on-labs/aspnet-mvc-4-dependency-injection
 title: "ASP.NET MVC 4 Dependency Injection | Microsoft Docs"
 author: rick-anderson
 description: "Note: This Hands-on Lab assumes you have basic knowledge of ASP.NET MVC and ASP.NET MVC 4 filters. If you have not used ASP.NET MVC 4 filters before, we rec..."
-ms.author: tdykstra
 ms.date: 02/18/2013
 ms.assetid: 84c7baca-1c54-4c44-8f52-4282122d6acb
 msc.legacyurl: /mvc/overview/older-versions/hands-on-labs/aspnet-mvc-4-dependency-injection
@@ -123,9 +122,9 @@ You will find below that the **StoreController** implementation has a dependency
 
 > [!NOTE]
 > The dependency introduced in this exercise is related to **Inversion of Control** (IoC).
-> 
+>
 > The **StoreController** class constructor receives an **IStoreService** type parameter, which is essential to perform service calls from inside the class. However, **StoreController** does not implement the default constructor (with no parameters) that any controller must have to work with ASP.NET MVC.
-> 
+>
 > To resolve the dependency, the controller has to be created by an abstract factory (a class that returns any object of the specified type).
 
 [!code-csharp[Main](aspnet-mvc-4-dependency-injection/samples/sample2.cs)]
@@ -168,7 +167,7 @@ In this task, you will include **Unity.Mvc3** NuGet Package to the solution.
 
 > [!NOTE]
 > Unity.Mvc3 package was designed for ASP.NET MVC 3, but it is fully compatible with ASP.NET MVC 4.
-> 
+>
 > Unity is a lightweight, extensible dependency injection container with optional support for instance and type interception. It is a general-purpose container for use in any type of .NET application. It provides all the common features found in dependency injection mechanisms including: object creation, abstraction of requirements by specifying dependencies at runtime and flexibility, by deferring the component configuration to the container.
 
 1. Install **Unity.Mvc3** NuGet Package in the **MvcMusicStore** project. To do this, open the **Package Manager Console** from **View** | **Other Windows**.
@@ -256,7 +255,7 @@ In this task, you will create a view that performs a service call to generate a 
 
       > [!NOTE]
       > One of the advantages of using NuGet is that you don't have to ship all the libraries in your project, reducing the project size. With NuGet Power Tools, by specifying the package versions in the Packages.config file, you will be able to download all the required libraries the first time you run the project. This is why you will have to run these steps after you open an existing solution from this lab.
-      > 
+      >
       > For more information, see this article: [https://docs.nuget.org/docs/workflows/using-nuget-without-committing-packages](https://docs.nuget.org/docs/workflows/using-nuget-without-committing-packages).
 2. Include the **MessageService.cs** and the **IMessageService.cs** classes located in the **Source \Assets** folder in **/Services**. To do this, right-click **Services** folder and select **Add Existing Item**. Browse to the files' location and include them.
 
@@ -288,15 +287,15 @@ In the previous task, you injected a new dependency inside a view to perform a s
 
 > [!NOTE]
 > Since ASP.NET MVC 3, the implementation for Dependency Injection had simplified the interfaces to register services. **IDependencyResolver** and **IViewPageActivator** are part of ASP.NET MVC 3 features for Dependency Injection.
-> 
+>
 > **- IDependencyResolver** interface replaces the previous IMvcServiceLocator. Implementers of IDependencyResolver must return an instance of the service or a service collection.
-> 
-> 
+>
+>
 > [!code-csharp[Main](aspnet-mvc-4-dependency-injection/samples/sample10.cs)]
-> 
+>
 > **- IViewPageActivator** interface provides more fine-grained control over how view pages are instantiated via dependency injection. The classes that implement **IViewPageActivator** interface can create view instances using context information.
-> 
-> 
+>
+>
 > [!code-csharp[Main](aspnet-mvc-4-dependency-injection/samples/sample11.cs)]
 
 1. Create the /**Factories** folder in the project's root folder.
@@ -394,7 +393,7 @@ In this task, you will include in the Music Store a custom action filter to trac
 
       > [!NOTE]
       > One of the advantages of using NuGet is that you don't have to ship all the libraries in your project, reducing the project size. With NuGet Power Tools, by specifying the package versions in the Packages.config file, you will be able to download all the required libraries the first time you run the project. This is why you will have to run these steps after you open an existing solution from this lab.
-      > 
+      >
       > For more information, see this article: [https://docs.nuget.org/docs/workflows/using-nuget-without-committing-packages](https://docs.nuget.org/docs/workflows/using-nuget-without-committing-packages).
 2. Include **TraceActionFilter.cs** file from **/Sources/Assets** to **/Filters** folder.
 
@@ -567,4 +566,3 @@ With code snippets, you have all the code you need at your fingertips. The lab d
 ![Pick the relevant snippet from the list, by clicking on it](aspnet-mvc-4-dependency-injection/_static/image24.png "Pick the relevant snippet from the list, by clicking on it")
 
 *Pick the relevant snippet from the list, by clicking on it*
-

@@ -3,7 +3,6 @@ uid: whitepapers/aspnet4/breaking-changes
 title: "ASP.NET 4 Breaking Changes | Microsoft Docs"
 author: rick-anderson
 description: "This document describes changes that have been made for the .NET Framework version 4 release that can potentially affect applications that were created using..."
-ms.author: wpickett
 ms.date: 02/10/2010
 ms.assetid: d601c540-f86b-4feb-890c-20c806b3da6c
 msc.legacyurl: /whitepapers/aspnet4/breaking-changes
@@ -12,33 +11,33 @@ msc.type: content
 # ASP.NET 4 Breaking Changes
 
 > This document describes changes that have been made for the .NET Framework version 4 release that can potentially affect applications that were created using earlier releases, including the ASP.NET 4 Beta 1 and Beta 2 releases.
-> 
+>
 > [Download This Whitepaper](https://download.microsoft.com/download/7/1/A/71A105A9-89D6-4201-9CC5-AD6A3B7E2F22/ASP_NET_4_Breaking_Changes.pdf)
 
 <a id="0.1__Toc256768952"></a><a id="0.1__Toc256770056"></a>
 
 ## Contents
 
-[ControlRenderingCompatibilityVersion Setting in the Web.config File](#0.1__Toc256770141 "_Toc256770141")  
-[ClientIDMode Changes](#0.1__Toc256770142 "_Toc256770142")  
-[HtmlEncode and UrlEncode Now Encode Single Quotation Marks](#0.1__Toc256770143 "_Toc256770143")  
-[ASP.NET Page (.aspx) Parser is Stricter](#0.1__Toc256770144 "_Toc256770144")  
-[Browser Definition Files Updated](#0.1__Toc256770145 "_Toc256770145")  
-[System.Web.Mobile.dll Removed from Root Web Configuration File](#0.1__Toc256770146 "_Toc256770146")  
-[ASP.NET Request Validation](#0.1__Toc256770147 "_Toc256770147")  
-[Default Hashing Algorithm Is Now HMACSHA256](#0.1__Toc256770148 "_Toc256770148")  
-[Configuration Errors Related to New ASP.NET 4 Root Configuration](#0.1__Toc256770149 "_Toc256770149")  
-[ASP.NET 4 Child Applications Fail to Start When Under ASP.NET 2.0 or ASP.NET 3.5 Applications](#0.1__Toc256770150 "_Toc256770150")  
-[ASP.NET 4 Web Sites Fail to Start on Computers Where SharePoint Is Installed](#0.1__Toc256770151 "_Toc256770151")  
-[The HttpRequest.FilePath Property No Longer Includes PathInfo Values](#0.1__Toc256770152 "_Toc256770152")  
-[ASP.NET 2.0 Applications Might Generate HttpException Errors that Reference eurl.axd](#0.1__Toc256770153 "_Toc256770153")  
-[Event Handlers Might Not Be Not Raised in a Default Document in IIS 7 or IIS 7.5 Integrated Mode](#0.1__Toc256770154 "_Toc256770154")  
-[Changes to the ASP.NET Code Access Security (CAS) Implementation](#0.1__Toc256770155 "_Toc256770155")  
-[MembershipUser and Other Types in the System.Web.Security Namespace Have Been Moved](#0.1__Toc256770156 "_Toc256770156")  
-[Output Caching Changes to Vary \* HTTP Header](#0.1__Toc256770157 "_Toc256770157")  
-[System.Web.Security Types for Passport are Obsolete](#0.1__Toc256770158 "_Toc256770158")  
-[The MenuItem.PopOutImageUrl Property Fails to Render an Image in ASP.NET 4](#0.1__Toc256770159 "_Toc256770159")  
-[Menu.StaticPopOutImageUrl and Menu.DynamicPopOutImageUrl Fail to Render Images When Paths Contain Backslashes](#0.1__Toc256770160 "_Toc256770160")  
+[ControlRenderingCompatibilityVersion Setting in the Web.config File](#0.1__Toc256770141 "_Toc256770141")
+[ClientIDMode Changes](#0.1__Toc256770142 "_Toc256770142")
+[HtmlEncode and UrlEncode Now Encode Single Quotation Marks](#0.1__Toc256770143 "_Toc256770143")
+[ASP.NET Page (.aspx) Parser is Stricter](#0.1__Toc256770144 "_Toc256770144")
+[Browser Definition Files Updated](#0.1__Toc256770145 "_Toc256770145")
+[System.Web.Mobile.dll Removed from Root Web Configuration File](#0.1__Toc256770146 "_Toc256770146")
+[ASP.NET Request Validation](#0.1__Toc256770147 "_Toc256770147")
+[Default Hashing Algorithm Is Now HMACSHA256](#0.1__Toc256770148 "_Toc256770148")
+[Configuration Errors Related to New ASP.NET 4 Root Configuration](#0.1__Toc256770149 "_Toc256770149")
+[ASP.NET 4 Child Applications Fail to Start When Under ASP.NET 2.0 or ASP.NET 3.5 Applications](#0.1__Toc256770150 "_Toc256770150")
+[ASP.NET 4 Web Sites Fail to Start on Computers Where SharePoint Is Installed](#0.1__Toc256770151 "_Toc256770151")
+[The HttpRequest.FilePath Property No Longer Includes PathInfo Values](#0.1__Toc256770152 "_Toc256770152")
+[ASP.NET 2.0 Applications Might Generate HttpException Errors that Reference eurl.axd](#0.1__Toc256770153 "_Toc256770153")
+[Event Handlers Might Not Be Not Raised in a Default Document in IIS 7 or IIS 7.5 Integrated Mode](#0.1__Toc256770154 "_Toc256770154")
+[Changes to the ASP.NET Code Access Security (CAS) Implementation](#0.1__Toc256770155 "_Toc256770155")
+[MembershipUser and Other Types in the System.Web.Security Namespace Have Been Moved](#0.1__Toc256770156 "_Toc256770156")
+[Output Caching Changes to Vary \* HTTP Header](#0.1__Toc256770157 "_Toc256770157")
+[System.Web.Security Types for Passport are Obsolete](#0.1__Toc256770158 "_Toc256770158")
+[The MenuItem.PopOutImageUrl Property Fails to Render an Image in ASP.NET 4](#0.1__Toc256770159 "_Toc256770159")
+[Menu.StaticPopOutImageUrl and Menu.DynamicPopOutImageUrl Fail to Render Images When Paths Contain Backslashes](#0.1__Toc256770160 "_Toc256770160")
 [Disclaimer](#0.1__Toc256770161 "_Toc256770161")
 
 <a id="0.1__ControlRenderingCompatibilityVersio"></a><a id="0.1__Toc245724853"></a><a id="0.1__Toc255587630"></a><a id="0.1__Toc256770141"></a>
@@ -181,7 +180,7 @@ For both scenarios, it is recommended that you also manually delete the **system
 
 ASP.NET 4 applications that are configured as children of applications that run earlier versions of ASP.NET might fail to start because of configuration or compilation errors. The following example shows a directory structure for an affected application.
 
-`/parentwebapp` (configured to use ASP.NET 2.0 or ASP.NET 3.5)  
+`/parentwebapp` (configured to use ASP.NET 2.0 or ASP.NET 3.5)
 `/childwebapp` (configured to use ASP.NET 4)
 
 The application in the `childwebapp` folder will fail to start on IIS 7 or IIS 7.5 and will report a configuration error. The error text will include a message similar to the following:
@@ -492,4 +491,3 @@ Unless otherwise noted, the example companies, organizations, products, domain n
 Microsoft and Windows are either registered trademarks or trademarks of Microsoft Corporation in the United States and/or other countries.
 
 The names of actual companies and products mentioned herein may be the trademarks of their respective owners.
-

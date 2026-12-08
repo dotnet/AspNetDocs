@@ -3,7 +3,6 @@ uid: web-forms/overview/presenting-and-managing-data/model-binding/using-query-s
 title: "Using query string values to filter data with model binding and web forms | Microsoft Docs"
 author: Rick-Anderson
 description: "This tutorial series demonstrates basic aspects of using model binding with an ASP.NET Web Forms project. Model binding makes data interaction more straight-..."
-ms.author: wpickett
 ms.date: 02/27/2014
 ms.assetid: b90978bd-795d-4871-9ade-1671caff5730
 msc.legacyurl: /web-forms/overview/presenting-and-managing-data/model-binding/using-query-string-values-to-retrieve-data
@@ -14,11 +13,11 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This tutorial series demonstrates basic aspects of using model binding with an ASP.NET Web Forms project. Model binding makes data interaction more straight-forward than dealing with data source objects (such as ObjectDataSource or SqlDataSource). This series starts with introductory material and moves to more advanced concepts in later tutorials.
-> 
+>
 > This tutorial shows how to pass a value in the query string and use that value to retrieve data through model binding.
-> 
+>
 > This tutorial builds on the project created in the [earlier](retrieving-data.md) parts of the series.
-> 
+>
 > You can [download](https://go.microsoft.com/fwlink/?LinkId=286116) the complete project in C# or VB. The downloadable code works with either Visual Studio 2012 or Visual Studio 2013. It uses the Visual Studio 2012 template, which is slightly different than the Visual Studio 2013 template shown in this tutorial.
 
 ## What you'll build
@@ -78,4 +77,3 @@ In the next [tutorial](adding-business-logic-layer.md), you will move the code f
 > [!div class="step-by-step"]
 > [Previous](integrating-jquery-ui.md)
 > [Next](adding-business-logic-layer.md)
-

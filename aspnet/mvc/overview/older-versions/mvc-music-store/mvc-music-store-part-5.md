@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/mvc-music-store/mvc-music-store-part-5
 title: "Part 5: Edit Forms and Templating | Microsoft Docs"
 author: jongalloway
 description: This tutorial series details all of the steps taken to build the ASP.NET MVC Music Store sample application. Part 5 covers Edit Forms and Templating.
-ms.author: tdykstra
 ms.date: 04/21/2011
 ms.assetid: 6b09413a-6d6a-425a-87c9-629f91b91b28
 msc.legacyurl: /mvc/overview/older-versions/mvc-music-store/mvc-music-store-part-5
@@ -13,10 +12,10 @@ msc.type: authoredcontent
 
 by [Jon Galloway](https://github.com/jongalloway)
 
-> The MVC Music Store is a tutorial application that introduces and explains step-by-step how to use ASP.NET MVC and Visual Studio for web development.  
->   
+> The MVC Music Store is a tutorial application that introduces and explains step-by-step how to use ASP.NET MVC and Visual Studio for web development.
+>
 > The MVC Music Store is a lightweight sample store implementation which sells music albums online, and implements basic site administration, user sign-in, and shopping cart functionality.
-> 
+>
 > This tutorial series details all of the steps taken to build the ASP.NET MVC Music Store sample application. Part 5 covers Edit Forms and Templating.
 
 In the past chapter, we were loading data from our database and displaying it. In this chapter, we'll also enable editing the data.
@@ -257,4 +256,3 @@ Note: This shows the simple case of creating and using a helper in one view. To 
 > [!div class="step-by-step"]
 > [Previous](mvc-music-store-part-4.md)
 > [Next](mvc-music-store-part-6.md)
-

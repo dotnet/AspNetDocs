@@ -3,7 +3,6 @@ uid: single-page-application/overview/templates/hottowel-template
 title: "Hot Towel template | Microsoft Docs"
 author: madskristensen
 description: "HotTowel template"
-ms.author: tdykstra
 ms.date: 02/09/2013
 ms.assetid: 75af2e17-6ed3-4d24-8ea1-bc340027c318
 msc.legacyurl: /single-page-application/overview/templates/hottowel-template
@@ -14,14 +13,14 @@ msc.type: authoredcontent
 by [Mads Kristensen](https://github.com/madskristensen)
 
 > The Hot Towel MVC Template is written by John Papa
-> 
+>
 > Choose which version to download:
-> 
+>
 > [Hot Towel MVC Template for Visual Studio 2012](https://visualstudiogallery.msdn.microsoft.com/1f68fbe8-b4e9-4968-9fd3-ddc7cbc52dca)
-> 
+>
 > [Hot Towel MVC Template for Visual Studio 2013](https://visualstudiogallery.msdn.microsoft.com/1eb8780d-d522-4dcf-bf56-56f0eab305c2)
-> 
-> 
+>
+>
 > Hot Towel: Because you don't want to go to the SPA without one!
 
 Want to build a SPA but can't decide where to start? Use Hot Towel and in seconds you'll have a SPA and all the tools you need to build on it!
@@ -150,4 +149,3 @@ Services are found in the App/services folder. Ideally your future services such
 ### logger.js
 
 Hot Towel provides a `logger` module in the services folder. The `logger` module is ideal for logging messages to the console and to the user in pop up toasts.
-

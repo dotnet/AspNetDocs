@@ -3,7 +3,6 @@ uid: web-pages/overview/ui-layouts-and-themes/9-working-with-images
 title: "Working with Images in an ASP.NET Web Pages (Razor) Site | Microsoft Docs"
 author: Rick-Anderson
 description: "This chapter shows you how to add, display, and manipulate images (resize, flip, and add watermarks) in your website."
-ms.author: wpickett
 ms.date: 02/20/2014
 ms.assetid: 778c4e58-4372-4d25-bab9-aec4a8d8e38d
 msc.legacyurl: /web-pages/overview/ui-layouts-and-themes/9-working-with-images
@@ -14,29 +13,29 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article shows you how to add, display, and manipulate images (resize, flip, and add watermarks) in an ASP.NET Web Pages (Razor) website.
-> 
+>
 > What you'll learn:
-> 
+>
 > - How to add an image to a page dynamically.
 > - How to let users upload an image.
 > - How to resize an image.
 > - How to flip or rotate an image.
 > - How to add a watermark to an image.
 > - How to use an image as a watermark.
-> 
+>
 > These are the ASP.NET programming features introduced in the article:
-> 
+>
 > - The `WebImage` helper.
 > - The `Path` object, which provides methods that let you manipulate path and file names.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 2
 > - WebMatrix 2
->   
-> 
+>
+>
 > This tutorial also works with WebMatrix 3.
 
 <a id="Adding_an_Image"></a>
@@ -85,7 +84,7 @@ The previous example showed you how to display an image dynamically, but it work
 ![[Screenshot shows the Upload an Image page.]](9-working-with-images/_static/image2.jpg "ch9images-2.jpg")
 
 1. Add a new page and name it *UploadImage.cshtml*.
-2. Replace the existing content in the page with the following: 
+2. Replace the existing content in the page with the following:
 
     [!code-cshtml[Main](9-working-with-images/samples/sample3.cshtml)]
 
@@ -113,17 +112,17 @@ The previous example showed you how to display an image dynamically, but it work
     As in the previous example, the body of the page contains an `<img>` element to display the image. If `imagePath` has been set, the `<img>` element is rendered and its `src` attribute is set to the `imagePath` value.
 3. Run the page in a browser.
 4. Upload an image and make sure it's displayed in the page.
-5. In your site, open the *images* folder. You see that a new file has been added whose file name looks something like this:: 
+5. In your site, open the *images* folder. You see that a new file has been added whose file name looks something like this::
 
     *45ea4527-7ddd-4965-b9ca-c6444982b342\_MyPhoto.png*
 
     This is the image that you uploaded with a GUID prefixed to the name. (Your own file will have a different GUID and probably is named something different than *MyPhoto.png*.)
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > <a id="SB_AboutGUIDs"></a>
 > ### About GUIDs
-> 
+>
 > A GUID (globally-unique ID) is an identifier that's usually rendered in a format like this: `936DA01F-9ABD-4d9d-80C7-02AF85C822A8`. The numbers and letters (from A-F) differ for each GUID, but they all follow the pattern of using groups of 8-4-4-4-12 characters. (Technically, a GUID is a 16-byte/128-bit number.) When you need a GUID, you can call specialized code that generates a GUID for you. The idea behind GUIDs is that between the enormous size of the number (3.4 x 10<sup>38</sup>) and the algorithm for generating it, the resulting number is virtually guaranteed to be one of a kind. GUIDs therefore are a good way to generate names for things when you must guarantee that you won't use the same name twice. The downside, of course, is that GUIDs aren't particularly user friendly, so they tend to be used when the name is used only in code.
 
 <a id="Resizing_an_Image"></a>
@@ -137,7 +136,7 @@ This procedure shows how to resize an uploaded image to create a thumbnail and t
 
 1. Add a new page named *Thumbnail.cshtml*.
 2. In the *images* folder, create a subfolder named *thumbs*.
-3. Replace the existing content in the page with the following: 
+3. Replace the existing content in the page with the following:
 
     [!code-cshtml[Main](9-working-with-images/samples/sample5.cshtml)]
 
@@ -157,7 +156,7 @@ The `WebImage` helper also lets you flip and rotate images. This procedure shows
 ![[Screenshot shows the Flip Image Vertical page.]](9-working-with-images/_static/image4.jpg "ch9images-4.jpg")
 
 1. Add a new page named *FlipImage.cshtml*.
-2. Replace the existing content in the page with the following: 
+2. Replace the existing content in the page with the following:
 
     [!code-cshtml[Main](9-working-with-images/samples/sample6.cshtml)]
 
@@ -181,7 +180,7 @@ When you add images to your website, you might want to add a watermark to the im
 ![[Screenshot shows the Adding a Watermark to an Image page.]](9-working-with-images/_static/image5.jpg "ch9images-5.jpg")
 
 1. Add a new page named *Watermark.cshtml*.
-2. Replace the existing content in the page with the following: 
+2. Replace the existing content in the page with the following:
 
     [!code-cshtml[Main](9-working-with-images/samples/sample8.cshtml)]
 
@@ -199,7 +198,7 @@ Instead of using text for a watermark, you can use another image. People sometim
 
 1. Add a new page named *ImageWatermark.cshtml*.
 2. Add an image to the *images* folder that you can use as a logo, and rename the image *MyCompanyLogo.jpg*. This image should be an image that you can see clearly when it's set to 80 pixels wide and 20 pixels high.
-3. Replace the existing content in the page with the following: 
+3. Replace the existing content in the page with the following:
 
     [!code-cshtml[Main](9-working-with-images/samples/sample9.cshtml)]
 
@@ -214,4 +213,3 @@ Instead of using text for a watermark, you can use another image. People sometim
 [Working with Files in an ASP.NET Web Pages Site](https://go.microsoft.com/fwlink/?LinkId=202896)
 
 [Introduction to ASP.NET Web Pages Programming Using the Razor Syntax](https://go.microsoft.com/fwlink/?LinkID=251587)
-

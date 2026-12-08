@@ -3,7 +3,6 @@ uid: web-forms/overview/older-versions-getting-started/tailspin-spyworks/tailspi
 title: "Part 8: Final Pages, Exception Handling, and Conclusion | Microsoft Docs"
 author: JoeStagner
 description: "This tutorial series details all of the steps taken to build the Tailspin Spyworks sample application. Part 8 adds a contact page, about page, and exception..."
-ms.author: wpickett
 ms.date: 07/21/2010
 ms.assetid: 5aeadf8f-39f3-4f07-a78f-1c310c64fb23
 msc.legacyurl: /web-forms/overview/older-versions-getting-started/tailspin-spyworks/tailspin-spyworks-part-8
@@ -14,7 +13,7 @@ msc.type: authoredcontent
 by [Joe Stagner](https://github.com/JoeStagner)
 
 > Tailspin Spyworks demonstrates how extraordinarily simple it is to create powerful, scalable applications for the .NET platform. It shows off how to use the great new features in ASP.NET 4 to build an online store, including shopping, checkout, and administration.
-> 
+>
 > This tutorial series details all of the steps taken to build the Tailspin Spyworks sample application. Part 8 adds a contact page, about page, and exception handling. This is the conclusion of the series.
 
 ## <a id="_Toc260221680"></a>  Contact Page (Sending email from ASP.NET)
@@ -73,4 +72,3 @@ Hopefully this tutorial has given you the tools you need to get started building
 
 > [!div class="step-by-step"]
 > [Previous](tailspin-spyworks-part-7.md)
-

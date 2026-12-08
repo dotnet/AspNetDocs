@@ -3,7 +3,6 @@ uid: web-api/overview/data/using-web-api-with-entity-framework/part-1
 title: Using Web API 2 with Entity Framework 6 | Microsoft Docs
 author: Rick-Anderson
 description: This tutorial will teach you the basics of creating a web application with an ASP.NET Web API back end. The tutorial uses Entity Framework 6 for the data lay...
-ms.author: tdykstra
 ms.date: 01/17/2019
 ms.assetid: e879487e-dbcd-4b33-b092-d67c37ae768c
 msc.legacyurl: /web-api/overview/data/using-web-api-with-entity-framework/part-1
@@ -66,7 +65,7 @@ Select **OK** to create the project.
 
 ## Configure Azure settings (optional)
 
-After you create the project, you can choose to deploy to Azure App Service Web Apps at any time. 
+After you create the project, you can choose to deploy to Azure App Service Web Apps at any time.
 
 1. In Solution Explorer, right-click on your project and select **Publish**.
 
@@ -78,9 +77,9 @@ After you create the project, you can choose to deploy to Azure App Service Web 
 
    [![Screenshot of the Create App Service dialog with values entered into the app name, subscription, resource group, hosting plan, and insights fields.](part-1/_static/image15.png)](part-1/_static/image15.png)
 
-   Accept the defaults, or enter different values for the application name, resource group, hosting plan, Azure subscription, and geographical region. 
+   Accept the defaults, or enter different values for the application name, resource group, hosting plan, Azure subscription, and geographical region.
 
-4. Select **Create a SQL database**. The **Configure SQL Server** dialog box appears. 
+4. Select **Create a SQL database**. The **Configure SQL Server** dialog box appears.
 
    [![Screenshot of the Configure S Q L Server dialog with values entered into the server name, location, admin name, and admin password fields.](part-1/_static/image16.png)](part-1/_static/image16.png)
 
@@ -89,9 +88,8 @@ After you create the project, you can choose to deploy to Azure App Service Web 
 5. Select **Create** to create your profile. A message appears in the lower-right corner indicating that deployment is in progress. After a short while, the **Publish** window reappears.
 
     [![Screenshot of the Publish window showing the newly-created profile, profile details, and management options.](part-1/_static/image17.png)](part-1/_static/image17.png)
-   
-    The profile you created to deploy the app is now available. 
+
+    The profile you created to deploy the app is now available.
 
 > [!div class="step-by-step"]
 > [Next](part-2.md)
-

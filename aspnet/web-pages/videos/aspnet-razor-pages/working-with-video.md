@@ -3,7 +3,6 @@ uid: web-pages/videos/aspnet-razor-pages/working-with-video
 title: "Working with Video | Microsoft Docs"
 author: JoeStagner
 description: "Video accompaniment to the Working with Video tutorial"
-ms.author: wpickett
 ms.date: 02/25/2011
 ms.assetid: 7544e93f-a754-4e1d-bd0f-461f38e11db9
 msc.legacyurl: /web-pages/videos/aspnet-razor-pages/working-with-video
@@ -20,4 +19,3 @@ Video accompaniment to the Working with Video tutorial
 > [!div class="step-by-step"]
 > [Previous](working-with-images.md)
 > [Next](adding-email-to-your-web-site.md)
-

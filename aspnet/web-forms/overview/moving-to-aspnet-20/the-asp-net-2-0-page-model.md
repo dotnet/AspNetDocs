@@ -3,7 +3,6 @@ uid: web-forms/overview/moving-to-aspnet-20/the-asp-net-2-0-page-model
 title: "The ASP.NET 2.0 Page Model | Microsoft Docs"
 author: rick-anderson
 description: "In ASP.NET 1.x, developers had a choice between an inline code model and a code-behind code model. Code-behind could be implemented using either the Src attr..."
-ms.author: wpickett
 ms.date: 02/20/2005
 ms.assetid: af4575a3-0ae3-4638-ba4d-218fad7a1642
 msc.legacyurl: /web-forms/overview/moving-to-aspnet-20/the-asp-net-2-0-page-model
@@ -373,20 +372,20 @@ In this lab, you will create an application that uses the new cross-page postbac
 
 1. Open Visual Studio 2005 and create a new ASP.NET Web site.
 2. Add a new Webform called page2.aspx.
-3. Open the Default.aspx in Design view and add a Button control and a TextBox control. 
+3. Open the Default.aspx in Design view and add a Button control and a TextBox control.
 
     1. Give the Button control an ID of **SubmitButton** and the TextBox control an ID of **UserName**.
     2. Set the PostBackUrl property of the Button to page2.aspx.
 4. Open page2.aspx in Source view.
 5. Add a @ PreviousPageType directive as shown below:
-6. Add the following code to the Page\_Load of page2.aspx's code-behind: 
+6. Add the following code to the Page\_Load of page2.aspx's code-behind:
 
     [!code-csharp[Main](the-asp-net-2-0-page-model/samples/sample6.cs)]
 7. Build the project by clicking on Build on the Build menu.
-8. Add the following code to the code-behind for Default.aspx: 
+8. Add the following code to the code-behind for Default.aspx:
 
     [!code-csharp[Main](the-asp-net-2-0-page-model/samples/sample7.cs)]
-9. Change the Page\_Load in page2.aspx to the following: 
+9. Change the Page\_Load in page2.aspx to the following:
 
     [!code-csharp[Main](the-asp-net-2-0-page-model/samples/sample8.cs)]
 10. Build the project.
@@ -578,4 +577,3 @@ Here are some of the other useful methods of the ClientScriptManager class.
 | <strong>RegisterClientScriptResource</strong> |     Registers a Web resource with the page. These are resources embedded in an assembly and handled by the new WebResource.axd handler.      |
 |     <strong>RegisterHiddenField</strong>      |                                                 Registers a hidden form field with the page.                                                 |
 |  <strong>RegisterOnSubmitStatement</strong>   |                                  Registers client-side code that executes when the HTML form is submitted.                                   |
-

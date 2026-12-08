@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/configuring-team-foundation-server-for-web-de
 title: "Creating a Team Project in TFS | Microsoft Docs"
 author: jrjlee
 description: "This topic describes how to create a new team project in Team Foundation Server (TFS) 2010."
-ms.author: wpickett
 ms.date: 05/09/2022
 ms.assetid: b28d3e2d-0bb4-4e29-a780-af810b964722
 msc.legacyurl: /web-forms/overview/deployment/configuring-team-foundation-server-for-web-deployment/creating-a-team-project-in-tfs
@@ -109,10 +108,10 @@ Next, you need to give the user permission to create new team sites in the Share
 
 
    > [!NOTE]
-   > You may receive an <strong>HTTP 404 Not Found</strong> error due to a double HTTP encoding bug. If this occurs, replace the URL with this:   
+   > You may receive an <strong>HTTP 404 Not Found</strong> error due to a double HTTP encoding bug. If this occurs, replace the URL with this:
    > `[site_collection_URL]/_layouts/permsetup.aspx`
-   > For example:  
-   > `http://tfs/sites/Fabrikam%20Web%20Projects/_layouts/permsetup.aspx` 
+   > For example:
+   > `http://tfs/sites/Fabrikam%20Web%20Projects/_layouts/permsetup.aspx`
 8. On the **Set Up Groups for this Site** page, add the user who will create team projects to the **Owners** group, and then click **OK**.
 
 
@@ -215,4 +214,3 @@ For broader guidance on creating team projects in TFS, see [Create a Team Projec
 > [!div class="step-by-step"]
 > [Previous](configuring-team-foundation-server-for-web-deployment.md)
 > [Next](adding-content-to-source-control.md)
-

@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/mvc-music-store/mvc-music-store-part-3
 title: "Part 3: Views and ViewModels | Microsoft Docs"
 author: jongalloway
 description: "This tutorial series details all of the steps taken to build the ASP.NET MVC Music Store sample application. Part 3 covers Views and ViewModels."
-ms.author: tdykstra
 ms.date: 04/21/2011
 ms.assetid: 94297aa0-1f2d-4d72-bbcb-63f64653e0c0
 msc.legacyurl: /mvc/overview/older-versions/mvc-music-store/mvc-music-store-part-3
@@ -13,10 +12,10 @@ msc.type: authoredcontent
 
 by [Jon Galloway](https://github.com/jongalloway)
 
-> The MVC Music Store is a tutorial application that introduces and explains step-by-step how to use ASP.NET MVC and Visual Studio for web development.  
->   
-> The MVC Music Store is a lightweight sample store implementation which sells music albums online, and implements basic site administration, user sign-in, and shopping cart functionality.  
->   
+> The MVC Music Store is a tutorial application that introduces and explains step-by-step how to use ASP.NET MVC and Visual Studio for web development.
+>
+> The MVC Music Store is a lightweight sample store implementation which sells music albums online, and implements basic site administration, user sign-in, and shopping cart functionality.
+>
 > This tutorial series details all of the steps taken to build the ASP.NET MVC Music Store sample application. Part 3 covers Views and ViewModels.
 
 So far we've just been returning strings from controller actions. That's a nice way to get an idea of how controllers work, but it's not how you'd want to build a real web application. We are going to want a better way to generate HTML back to browsers visiting our site – one where we can use template files to more easily customize the HTML content send back. That's exactly what Views do.
@@ -31,7 +30,7 @@ The above change indicates that instead of returned a string, we instead want to
 
 We'll now add an appropriate View template to our project. To do this we'll position the text cursor within the Index action method, then right-click and select "Add View". This will bring up the Add View dialog:
 
-![Screenshot of the menu that shows the add view selection.](mvc-music-store-part-3/_static/image1.jpg) 
+![Screenshot of the menu that shows the add view selection.](mvc-music-store-part-3/_static/image1.jpg)
 ![Screenshot of the add view dialog box, with menu options for selecting and adding your view.](mvc-music-store-part-3/_static/image1.png)
 
 The "Add View" dialog allows us to quickly and easily generate View template files. By default the "Add View" dialog pre-populates the name of the View template to create so that it matches the action method that will use it. Because we used the "Add View" context menu within the Index() action method of our HomeController, the "Add View" dialog above has "Index" as the view name pre-populated by default. We don't need to change any of the options on this dialog, so click the Add button.
@@ -255,4 +254,3 @@ The HTML for the genre list looks like this:
 > [!div class="step-by-step"]
 > [Previous](mvc-music-store-part-2.md)
 > [Next](mvc-music-store-part-4.md)
-

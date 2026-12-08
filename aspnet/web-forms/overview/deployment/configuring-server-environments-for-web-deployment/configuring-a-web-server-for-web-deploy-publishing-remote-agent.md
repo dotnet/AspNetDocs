@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/configuring-server-environments-for-web-deplo
 title: "Configuring a Web Server for Web Deploy Publishing (Remote Agent) | Microsoft Docs"
 author: jrjlee
 description: "This topic describes how to configure an Internet Information Services (IIS) web server to support web publishing and deployment using the IIS Web Deployment..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: 239c7aa8-d09a-4d02-9c0e-6bd52be5f0d5
 msc.legacyurl: /web-forms/overview/deployment/configuring-server-environments-for-web-deployment/configuring-a-web-server-for-web-deploy-publishing-remote-agent
@@ -15,13 +14,13 @@ ms.custom: sfi-image-nochange
 by [Jason Lee](https://github.com/jrjlee)
 
 > This topic describes how to configure an Internet Information Services (IIS) web server to support web publishing and deployment using the IIS Web Deployment Tool (Web Deploy) Remote Agent Service.
-> 
+>
 > When you work with Web Deploy 2.0 or later, there are three main approaches you can use to get your applications or sites onto a web server. You can:
-> 
+>
 > - Use the *Web Deploy Remote Agent Service*. This approach requires less configuration of the web server, but you need to provide the credentials of a local server administrator in order to deploy anything to the server.
 > - Use the *Web Deploy Handler*. This approach is a lot more complex and requires more initial effort to set up the web server. However, when you use this approach, you can configure IIS to allow non-administrator users to perform the deployment. The Web Deploy Handler is only available in IIS version 7 or later.
 > - Use *offline deployment*. This approach requires the least configuration of the web server, but a server administrator must manually copy the web package onto the server and import it through IIS Manager.
-> 
+>
 > For more information on the key features, advantages, and disadvantages of these approaches, see [Choosing the Right Approach to Web Deployment](choosing-the-right-approach-to-web-deployment.md).
 
 ## Is the Web Deploy Remote Agent the Right Approach for You?
@@ -222,4 +221,3 @@ For guidance on how to configure custom Microsoft Build Engine (MSBuild) project
 > [!div class="step-by-step"]
 > [Previous](scenario-configuring-a-production-environment-for-web-deployment.md)
 > [Next](configuring-a-web-server-for-web-deploy-publishing-web-deploy-handler.md)
-

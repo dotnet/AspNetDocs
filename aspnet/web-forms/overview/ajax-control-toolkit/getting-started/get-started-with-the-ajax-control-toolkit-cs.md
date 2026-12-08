@@ -3,7 +3,6 @@ uid: web-forms/overview/ajax-control-toolkit/getting-started/get-started-with-th
 title: "Get Started with the AJAX Control Toolkit (C#) | Microsoft Docs"
 author: rick-anderson
 description: "Learn all you need to know to get started using the AJAX Control Toolkit. (C#)"
-ms.author: tdykstra
 ms.date: 05/12/2009
 ms.assetid: 16dc5c11-65be-4eae-a818-9fad7f8259c6
 msc.legacyurl: /web-forms/overview/ajax-control-toolkit/getting-started/get-started-with-the-ajax-control-toolkit-cs
@@ -19,7 +18,7 @@ The AJAX Control Toolkit contains more than 30 free controls that you can use in
 
 ## Downloading the AJAX Control Toolkit
 
-The [AJAX Control Toolkit](http://devexpress.com/act) is an open source project developed by the members of the ASP.NET community and the ASP.NET team. 
+The [AJAX Control Toolkit](http://devexpress.com/act) is an open source project developed by the members of the ASP.NET community and the ASP.NET team.
 
 [![Downloading the AJAX Control Toolkit](get-started-with-the-ajax-control-toolkit-cs/_static/image1.jpg)](get-started-with-the-ajax-control-toolkit-cs/_static/image1.png)
 
@@ -71,4 +70,3 @@ If you were using an older release of the Toolkit and now need to move to a late
 
 > [!div class="step-by-step"]
 > [Next](using-ajax-control-toolkit-controls-and-control-extenders-cs.md)
-

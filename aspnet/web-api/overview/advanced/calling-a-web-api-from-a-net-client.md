@@ -3,7 +3,6 @@ uid: web-api/overview/advanced/calling-a-web-api-from-a-net-client
 title: Call a Web API From a .NET Client (C#) - ASP.NET 4.x
 author: Rick-Anderson
 description: This tutorial shows how to call a web API from a .NET 4.x application.
-ms.author: tdykstra
 ms.date: 11/24/2017
 msc.legacyurl: /web-api/overview/advanced/calling-a-web-api-from-a-net-client
 msc.type: authoredcontent
@@ -16,7 +15,7 @@ This content is for a previous version of .NET. New development should use [ASP.
 * [Tutorial: Create a web API with ASP.NET Core](/aspnet/core/tutorials/first-web-api)
 * [Call an HTTP endpoint from a .NET client](/dotnet/csharp/tutorials/console-webapiclient)
 
-[Download Completed Project](https://github.com/dotnet/AspNetDocs/tree/main/aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client/sample). 
+[Download Completed Project](https://github.com/dotnet/AspNetDocs/tree/main/aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client/sample).
 
 This tutorial shows how to call a web API from a .NET application, using [System.Net.Http.HttpClient.](https://msdn.microsoft.com/library/system.net.http.httpclient(v=vs.110).aspx)
 
@@ -180,4 +179,3 @@ To test the client app:
    Name: Gizmo     Price: 80.0     Category: Widgets
    Deleted (HTTP Status = 204)
    ```
-

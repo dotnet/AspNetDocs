@@ -3,7 +3,6 @@ uid: web-forms/overview/data-access/custom-formatting/displaying-summary-informa
 title: "Displaying Summary Information in the GridView's Footer (C#) | Microsoft Docs"
 author: rick-anderson
 description: "Summary information is often displayed at the bottom of the report in a summary row. The GridView control can include a footer row into whose cells we can pr... (C#)"
-ms.author: tdykstra
 ms.date: 03/31/2010
 ms.assetid: d50edc31-9286-4c6a-8635-be09e72752a4
 msc.legacyurl: /web-forms/overview/data-access/custom-formatting/displaying-summary-information-in-the-gridview-s-footer-cs
@@ -125,7 +124,7 @@ As the screen shot below shows, this change makes the footer stand out more clea
 
 With the GridView's footer displayed, the next challenge facing us is how to compute the summary data. There are two ways to compute this aggregate information:
 
-1. Through a SQL query we could issue an additional query to the database to compute the summary data for a particular category. SQL includes a number of aggregate functions along with a `GROUP BY` clause to specify the data over which the data should be summarized. The following SQL query would bring back the needed information:  
+1. Through a SQL query we could issue an additional query to the database to compute the summary data for a particular category. SQL includes a number of aggregate functions along with a `GROUP BY` clause to specify the data over which the data should be summarized. The following SQL query would bring back the needed information:
 
     [!code-sql[Main](displaying-summary-information-in-the-gridview-s-footer-cs/samples/sample4.sql)]
 
@@ -184,4 +183,3 @@ Scott Mitchell, author of seven ASP/ASP.NET books and founder of 4GuysFromRolla.
 > [!div class="step-by-step"]
 > [Previous](using-the-formview-s-templates-cs.md)
 > [Next](custom-formatting-based-upon-data-vb.md)
-

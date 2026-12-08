@@ -3,7 +3,6 @@ uid: mvc/overview/getting-started/introduction/accessing-your-models-data-from-a
 title: "Accessing Your Model's Data from a New Controller | Microsoft Docs"
 author: Rick-Anderson
 description: "In this section, you'll create a new `MoviesController` class and write code that retrieves the movie data and displays it in the browser using a view template."
-ms.author: tdykstra
 ms.date: 10/17/2013
 ms.assetid: caa1ba4a-f9f0-4181-ba21-042e3997861d
 msc.legacyurl: /mvc/overview/getting-started/introduction/accessing-your-models-data-from-a-controller
@@ -31,9 +30,9 @@ In the **Add Scaffold** dialog box, click **MVC 5 Controller with views, using E
 - Select **MovieDBContext (MvcMovie.Models)** for the Data context class.
 - For the Controller name enter **MoviesController**.
 
-  The image below shows the completed dialog.  
-  
-![Screenshot that shows the Add Controller dialog with class and name data inputted.](accessing-your-models-data-from-a-controller/_static/image3.png)   
+  The image below shows the completed dialog.
+
+![Screenshot that shows the Add Controller dialog with class and name data inputted.](accessing-your-models-data-from-a-controller/_static/image3.png)
 
 Click **Add**. (If you get an error, you probably didn't build the application before starting adding the controller.) Visual Studio creates the following files and folders:
 
@@ -128,7 +127,7 @@ Double-click *Movies.mdf* to open **SERVER EXPLORER**, then expand the **Tables*
 
 Right-click the `Movies` table and select **Show Table Data** to see the data you created.
 
-![Screenshot that shows the Server Explorer window. The Movies right click menu is open. Show Table Data is selected and circled in red.](accessing-your-models-data-from-a-controller/_static/image11.png) 
+![Screenshot that shows the Server Explorer window. The Movies right click menu is open. Show Table Data is selected and circled in red.](accessing-your-models-data-from-a-controller/_static/image11.png)
 
 ![Screenshot that shows the M V C Movie Microsoft Visual Studio window. The d b o dot Movies Data tab is selected.](accessing-your-models-data-from-a-controller/_static/image12.png)
 
@@ -149,4 +148,3 @@ You now have a database and pages to display, edit, update and delete data. In t
 > [!div class="step-by-step"]
 > [Previous](creating-a-connection-string.md)
 > [Next](examining-the-edit-methods-and-edit-view.md)
-

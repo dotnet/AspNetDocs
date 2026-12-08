@@ -3,7 +3,6 @@ uid: web-forms/overview/data-access/custom-formatting/using-templatefields-in-th
 title: "Using TemplateFields in the DetailsView Control (VB) | Microsoft Docs"
 author: rick-anderson
 description: "The same TemplateFields capabilities available with the GridView are also available with the DetailsView control. In this tutorial we'll display one product... (VB)"
-ms.author: tdykstra
 ms.date: 03/31/2010
 ms.assetid: 0b91d5f8-127d-4f6a-b204-f2e2b35ef703
 msc.legacyurl: /web-forms/overview/data-access/custom-formatting/using-templatefields-in-the-detailsview-control-vb
@@ -103,7 +102,7 @@ At this point we've displayed and formatted the `UnitPrice` data field in the Pr
 
 Add the static markup, Label Web controls, and databinding syntax so that the Price and Inventory TemplateField displays the price and inventory information like so:
 
-*UnitPrice*  
+*UnitPrice*
 (**In Stock / On Order:** *UnitsInStock* / *UnitsOnOrder*)
 
 After performing this task your DetailsView's declarative markup should look similar to the following:
@@ -172,4 +171,3 @@ This tutorial series was reviewed by many helpful reviewers. Lead reviewer for t
 > [!div class="step-by-step"]
 > [Previous](using-templatefields-in-the-gridview-control-vb.md)
 > [Next](using-the-formview-s-templates-vb.md)
-

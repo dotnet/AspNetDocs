@@ -3,7 +3,6 @@ uid: web-forms/overview/data-access/introduction/creating-a-data-access-layer-vb
 title: "Creating a Data Access Layer (VB) | Microsoft Docs"
 author: rick-anderson
 description: "In this tutorial we'll start from the very beginning and create the Data Access Layer (DAL), using typed DataSets, to access the information in a database. (VB)"
-ms.author: wpickett
 ms.date: 04/05/2010
 ms.assetid: 6227233a-6254-4b6b-9a89-947efef22330
 msc.legacyurl: /web-forms/overview/data-access/introduction/creating-a-data-access-layer-vb
@@ -335,46 +334,46 @@ Take a few minutes to create the following TableAdapters and methods using the f
 
 - **ProductsTableAdapter**
 
-  - **GetProducts**: 
+  - **GetProducts**:
 
       [!code-sql[Main](creating-a-data-access-layer-vb/samples/sample10.sql)]
-  - **GetProductsByCategoryID**: 
+  - **GetProductsByCategoryID**:
 
       [!code-sql[Main](creating-a-data-access-layer-vb/samples/sample11.sql)]
-  - **GetProductsBySupplierID**: 
+  - **GetProductsBySupplierID**:
 
       [!code-sql[Main](creating-a-data-access-layer-vb/samples/sample12.sql)]
-  - **GetProductByProductID**: 
+  - **GetProductByProductID**:
 
       [!code-sql[Main](creating-a-data-access-layer-vb/samples/sample13.sql)]
 - **CategoriesTableAdapter**
 
-  - **GetCategories**: 
+  - **GetCategories**:
 
       [!code-sql[Main](creating-a-data-access-layer-vb/samples/sample14.sql)]
-  - **GetCategoryByCategoryID**: 
+  - **GetCategoryByCategoryID**:
 
       [!code-sql[Main](creating-a-data-access-layer-vb/samples/sample15.sql)]
 - **SuppliersTableAdapter**
 
-  - **GetSuppliers**: 
+  - **GetSuppliers**:
 
       [!code-sql[Main](creating-a-data-access-layer-vb/samples/sample16.sql)]
-  - **GetSuppliersByCountry**: 
+  - **GetSuppliersByCountry**:
 
       [!code-sql[Main](creating-a-data-access-layer-vb/samples/sample17.sql)]
-  - **GetSupplierBySupplierID**: 
+  - **GetSupplierBySupplierID**:
 
       [!code-sql[Main](creating-a-data-access-layer-vb/samples/sample18.sql)]
 - **EmployeesTableAdapter**
 
-  - **GetEmployees**: 
+  - **GetEmployees**:
 
       [!code-sql[Main](creating-a-data-access-layer-vb/samples/sample19.sql)]
-  - **GetEmployeesByManager**: 
+  - **GetEmployeesByManager**:
 
       [!code-sql[Main](creating-a-data-access-layer-vb/samples/sample20.sql)]
-  - **GetEmployeeByEmployeeID**: 
+  - **GetEmployeeByEmployeeID**:
 
       [!code-sql[Main](creating-a-data-access-layer-vb/samples/sample21.sql)]
 
@@ -466,4 +465,3 @@ This tutorial series was reviewed by many helpful reviewers. Lead reviewers for 
 > [!div class="step-by-step"]
 > [Previous](master-pages-and-site-navigation-cs.md)
 > [Next](creating-a-business-logic-layer-vb.md)
-

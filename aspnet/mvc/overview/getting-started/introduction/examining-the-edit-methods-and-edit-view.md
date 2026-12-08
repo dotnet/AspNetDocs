@@ -3,7 +3,6 @@ uid: mvc/overview/getting-started/introduction/examining-the-edit-methods-and-ed
 title: "Examining the Edit Action Methods and Views for the Movie Controller | Microsoft Docs"
 author: Rick-Anderson
 description: "In this tutorial, you'll examine the generated Edit action methods and views for the movie controller."
-ms.author: tdykstra
 ms.date: 05/02/2022
 ms.custom: devdivchpfy22
 ms.assetid: 52a4d5fe-aa31-4471-b3cb-a064f82cb791
@@ -105,7 +104,7 @@ If you are using a US-English computer, you can skip this section and go to the 
 3. In the input box, enter *Globalize**.
 
     :::image type="content" source="examining-the-edit-methods-and-edit-view/_static/image6.png" alt-text="Screenshot of the input box to enter Globalize.":::
-    
+
     Choose `jQuery.Validation.Globalize`, choose `MvcMovie` and click **Install**. The *Scripts\jquery.globalize\globalize.js* file will be added to your project. The *Scripts\jquery.globalize\cultures\* folder will contain many culture JavaScript files. Note, it may take five minutes to install this package.
 
    The following code shows the modifications to the Views\Movies\Edit.cshtml file:
@@ -125,4 +124,3 @@ As a temporary fix, if you can't get validation working in your locale, you can 
 > [!div class="step-by-step"]
 > [Previous](accessing-your-models-data-from-a-controller.md)
 > [Next](adding-search.md)
-

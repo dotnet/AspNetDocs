@@ -3,7 +3,6 @@ uid: web-pages/overview/releases/top-features-in-web-pages-2
 title: "The Top Features in ASP.NET Web Pages 2 | Microsoft Docs"
 author: rick-anderson
 description: "This topic provides an overview of the top new features in the ASP.NET Web Pages 2, a lightweight web programming framework that is included with the WebMatr..."
-ms.author: wpickett
 ms.date: 02/13/2012
 ms.assetid: cc712e72-c3d0-4e43-bc2d-28cc09cd8f71
 msc.legacyurl: /web-pages/overview/releases/top-features-in-web-pages-2
@@ -15,12 +14,12 @@ ms.custom: sfi-image-nochange
 by [Microsoft](https://github.com/microsoft)
 
 > This article provides an overview of the top new features in the ASP.NET Web Pages 2 RC, a lightweight web programming framework that is included with [Microsoft WebMatrix 2 RC](https://www.microsoft.com/web/).
-> 
-> **What's included:** 
-> 
+>
+> **What's included:**
+>
 > - [Installing WebMatrix](#install)
 > - [New and enhanced features](#New_and_Enhanced_Features)
-> 
+>
 >     - [Changes for the RC release](#Changes_for_the_RC_Version)
 >     - [Changes for the Beta release](#Changes_for_the_Beta_Version)
 >     - [Using the New and Updated Site Templates](#templates)
@@ -30,11 +29,11 @@ by [Microsoft](https://github.com/microsoft)
 >     - [Running Web Pages Applications Side by Side](#sidebyside)
 >     - [Rendering Pages for Mobile Devices](#mobile)
 > - [Additional Resources](#resources)
-> 
+>
 > > [!NOTE]
 > > This topic assumes that you are using WebMatrix to work with your ASP.NET Web Pages 2 code. However, as with Web Pages 1, you can also create Web Pages 2 websites using Visual Studio, which gives you enhanced IntelliSense capabilities and debugging. To work with Web Pages in Visual Studio, you must first install Visual Studio 2010 SP1, Visual Web Developer Express 2010 SP1, or Visual Studio 11 Beta. Then install the ASP.NET MVC 4 Beta, which includes templates and tools for creating ASP.NET MVC 4 and Web Pages 2 applications in Visual Studio.
-> 
-> 
+>
+>
 > *Last update: 18 June 2012*
 
 <a id="install"></a>
@@ -48,7 +47,7 @@ To install Web Pages, you can use the Microsoft Web Platform Installer, which is
 
     > [!NOTE]
     > If you already have WebMatrix 1 installed, this installation updates it to WebMatrix 2 Beta. You can run websites that were created using version 1 or 2 on the same computer. For more information, see the section on [Running Web Pages Applications Side by Side](#sidebyside).
-2. Choose **Install Now**. 
+2. Choose **Install Now**.
 
     If you use Internet Explorer, go to the next step. If you use a different browser like Mozilla Firefox or Google Chrome, you are prompted to save the *Webmatrix.exe* file to your computer. Save the file and then click it to launch the installer.
 3. Run the installer and choose the **Install** button. This installs WebMatrix and Web Pages.
@@ -188,7 +187,7 @@ For example, suppose that you create a custom helper that calls a JavaScript fil
 You can register a script with the assets manager by doing this:
 
 - In the code that needs to reference the script, call the `Assets.AddScript` method.
-- In a *\_SiteLayout* page, call the `Assets.GetScripts` method to render the `<script>` tags. 
+- In a *\_SiteLayout* page, call the `Assets.GetScripts` method to render the `<script>` tags.
 
     > [!NOTE]
     > Put calls to `Assets.GetScripts` as the very last item in the `<body>` element of the *\_SiteLayout* page. This helps the page load faster and can help avoid script errors.
@@ -250,7 +249,7 @@ However, instead of using code to enable logins from other sites, a recommended 
 
 This section provides an example of how to let users log in from external sites (Facebook, Twitter, Windows Live, Google, or Yahoo) to a site that's based on the **Starter Site** template. After creating a starter site, you do this (details follow):
 
-- For the sites that use an OAuth provider (Facebook, Twitter, and Windows Live), create an application on the external site. This gives you application keys that you'll need in order to invoke the login feature for those sites. For sites that use an OpenID provider (Google, Yahoo), you do not have to create an application. For all of these sites, you must have an account in order to log in and to create developer applications. 
+- For the sites that use an OAuth provider (Facebook, Twitter, and Windows Live), create an application on the external site. This gives you application keys that you'll need in order to invoke the login feature for those sites. For sites that use an OpenID provider (Google, Yahoo), you do not have to create an application. For all of these sites, you must have an account in order to log in and to create developer applications.
 
     > [!NOTE]
     > Windows Live applications only accept a live URL for a working website, so you cannot use a local website URL for testing logins.
@@ -258,23 +257,23 @@ This section provides an example of how to let users log in from external sites 
 
 **To enable Google and Yahoo logins**:
 
-1. In your website, edit the *\_AppStart.cshtml* page and add the following two lines of code in the Razor code block after the call to the `WebSecurity.InitializeDatabaseConnection` method. This code enables both the Google and Yahoo OpenID providers. 
+1. In your website, edit the *\_AppStart.cshtml* page and add the following two lines of code in the Razor code block after the call to the `WebSecurity.InitializeDatabaseConnection` method. This code enables both the Google and Yahoo OpenID providers.
 
     [!code-css[Main](top-features-in-web-pages-2/samples/sample12.css)]
 2. In the *~/Account/Login.cshtml* page, remove the comments from the following `<fieldset>` block of markup near the end of the page. To uncomment the code, remove the `@*` characters that precede and follow the `<fieldset>` block. The resulting code block looks like this:
 
     [!code-html[Main](top-features-in-web-pages-2/samples/sample13.html)]
-3. Add an `<input>` element for the Google or Yahoo provider to the `<fieldset>` group in the *~/Account/Login.cshtml* page. The updated `<fieldset>` group with `<input>` elements for both Google and Yahoo looks like the following example: 
+3. Add an `<input>` element for the Google or Yahoo provider to the `<fieldset>` group in the *~/Account/Login.cshtml* page. The updated `<fieldset>` group with `<input>` elements for both Google and Yahoo looks like the following example:
 
     [!code-html[Main](top-features-in-web-pages-2/samples/sample14.html)]
-4. In the *~/Account/AssociateServiceAccount.cshtml* page, add `<input>` elements for Google or Yahoo to the `<fieldset>` group near the end of the file. You can copy the same `<input>` elements that you just added to the `<fieldset>` section in the *~/Account/Login.cshtml* page. 
+4. In the *~/Account/AssociateServiceAccount.cshtml* page, add `<input>` elements for Google or Yahoo to the `<fieldset>` group near the end of the file. You can copy the same `<input>` elements that you just added to the `<fieldset>` section in the *~/Account/Login.cshtml* page.
 
     The *~/Account/AssociateServiceAccount.cshtml* page in the Starter Site template can be used if you want to create a page on which users can associate multiple logins from other sites with a single account on your website.
 
 Now you can test Google and Yahoo logins.
 
 1. Run the *default.cshtml* page of your site and choose the **Log in** button.
-2. On the *Login* page, in the **Use another service to log in** section, choose either the **Google** or **Yahoo** submit button. This example uses the Google login. 
+2. On the *Login* page, in the **Use another service to log in** section, choose either the **Google** or **Yahoo** submit button. This example uses the Google login.
 
     The web page redirects the request to the Google login page.
 
@@ -296,7 +295,7 @@ Now you can test Google and Yahoo logins.
 1. Go to the [Facebook developers site](https://developers.facebook.com/apps) (log in if you're not already logged in).
 2. Choose the **Create New App** button, and then follow the prompts to name and create the new application.
 3. In the section **Select how your app will integrate with Facebook**, choose the **Website** section.
-4. Fill in the **Site URL** field with the URL of your site (for example, [`http://www.example.com`](http://www.example.com)). The **Domain** field is optional; you can use this to provide authentication for an entire domain (such as *example.com*). 
+4. Fill in the **Site URL** field with the URL of your site (for example, [`http://www.example.com`](http://www.example.com)). The **Domain** field is optional; you can use this to provide authentication for an entire domain (such as *example.com*).
 
     > [!NOTE]
     > If you are running a site on your local computer with a URL like `http://localhost:12345` (where the number is a local port number), you can add this value to the **Site URL** field for testing your site. However, any time the port number of your local site changes, you will need to update the **Site URL** field of your application.
@@ -307,13 +306,13 @@ Now you can test Google and Yahoo logins.
 
 Now you make changes to two pages in your website so that users will able to log into the site using their Facebook accounts.
 
-1. In your website, edit the *\_AppStart.cshtml* page and uncomment the code for the Facebook OAuth provider. The uncommented code block looks like the following: 
+1. In your website, edit the *\_AppStart.cshtml* page and uncomment the code for the Facebook OAuth provider. The uncommented code block looks like the following:
 
     [!code-xml[Main](top-features-in-web-pages-2/samples/sample15.xml)]
 2. Copy the **App ID** value from the Facebook application as the value of the `consumerKey` parameter (inside the quotation marks).
 3. Copy **App Secret** value from the Facebook application as the `consumerSecret` parameter value.
 4. Save and close the file.
-5. Edit the *~/Account/Login.cshtml* page and remove the comments from the `<fieldset>` block near the end of the page. To uncomment the code, remove the `@*` characters that precede and follow the `<fieldset>` block. The code block with comments removed looks like the following: 
+5. Edit the *~/Account/Login.cshtml* page and remove the comments from the `<fieldset>` block near the end of the page. To uncomment the code, remove the `@*` characters that precede and follow the `<fieldset>` block. The code block with comments removed looks like the following:
 
     [!code-html[Main](top-features-in-web-pages-2/samples/sample16.html)]
 6. Save and close the file.
@@ -321,28 +320,28 @@ Now you make changes to two pages in your website so that users will able to log
 Now you can test the Facebook login.
 
 1. Run the site's *default.cshtml* page and choose the **Login** button.
-2. On the *Login* page, in the **Use another service to log in** section, choose the **Facebook** icon. 
+2. On the *Login* page, in the **Use another service to log in** section, choose the **Facebook** icon.
 
     The web page redirects the request to the Facebook login page.
 
     [![Screenshot shows a page for registration.](top-features-in-web-pages-2/_static/image26.png)](top-features-in-web-pages-2/_static/image25.png)
-3. Log into a Facebook account. 
+3. Log into a Facebook account.
 
     The code uses the Facebook token to authenticate you and then returns to a page where you can associate your Facebook login with your site's login. Your user name or email address is filled into the **Email** field on the form.
 
     [![Screenshot shows the user name or email field on the registration page.](top-features-in-web-pages-2/_static/image28.png)](top-features-in-web-pages-2/_static/image27.png)
-4. Choose the **Associate** button. 
+4. Choose the **Associate** button.
 
     The browser returns to the home page and you are logged in.
 
     [![Screenshot shows the browser returning to the home page.](top-features-in-web-pages-2/_static/image30.png)](top-features-in-web-pages-2/_static/image29.png)
 
-**To enable Twitter logins:** 
+**To enable Twitter logins:**
 
 1. Browse to the [Twitter developers site](https://dev.twitter.com/).
 2. Choose the **Create an App** link and then log into the site.
 3. On the **Create an Application** form, fill in the **Name** and **Description** fields.
-4. In the **WebSite** field, enter the URL of your site (for example, [`http://www.example.com`](http://www.example.com)). 
+4. In the **WebSite** field, enter the URL of your site (for example, [`http://www.example.com`](http://www.example.com)).
 
     > [!NOTE]
     > If you're testing your site locally (using a URL like `http://localhost:12345`), Twitter might not accept the URL. However, you might be able to use the local loopback IP address (for example `http://127.0.0.1:12345`). This simplifies the process of testing your application locally. However, every time the port number of your local site changes, you'll need to update the **WebSite** field of your application.
@@ -355,13 +354,13 @@ Now you can test the Facebook login.
 
 Now you make changes to two pages in your website so that users will be able to log into the site using their Twitter accounts.
 
-1. In your website, edit the *\_AppStart.cshtml* page and uncomment the code for the Twitter OAuth provider. The uncommented code block looks like this: 
+1. In your website, edit the *\_AppStart.cshtml* page and uncomment the code for the Twitter OAuth provider. The uncommented code block looks like this:
 
     [!code-csharp[Main](top-features-in-web-pages-2/samples/sample17.cs)]
 2. Copy the **Consumer Key** value from the Twitter application as the value of the `consumerKey` parameter (inside the quotation marks).
 3. Copy the **Consumer Secret** value from the Twitter application as the value of the `consumerSecret` parameter.
 4. Save and close the file.
-5. Edit the *~/Account/Login.cshtml* page and remove the comments from the `<fieldset>` block near the end of the page. To uncomment the code, remove the `@*` characters that precede and follow the `<fieldset>` block. The code block with comments removed looks like the following: 
+5. Edit the *~/Account/Login.cshtml* page and remove the comments from the `<fieldset>` block near the end of the page. To uncomment the code, remove the `@*` characters that precede and follow the `<fieldset>` block. The code block with comments removed looks like the following:
 
     [!code-html[Main](top-features-in-web-pages-2/samples/sample18.html)]
 6. Save and close the file.
@@ -369,7 +368,7 @@ Now you make changes to two pages in your website so that users will be able to 
 Now you can test the Twitter login.
 
 1. Run the *default.cshtml* page of your site and choose the **Login** button.
-2. On the *Login* page, in the **Use another service to log in** section, choose the **Twitter** icon. 
+2. On the *Login* page, in the **Use another service to log in** section, choose the **Twitter** icon.
 
     The web page redirects the request to a Twitter login page for the application you created.
 
@@ -378,7 +377,7 @@ Now you can test the Twitter login.
 4. The code uses the Twitter token to authenticate the user and then returns you to a page where you can associate your login with your website account. Your name or email address is filled into the **Email** field on the form.
 
     [![Screenshot shows the name or email address being filled in on the form.](top-features-in-web-pages-2/_static/image34.png)](top-features-in-web-pages-2/_static/image33.png)
-5. Choose the **Associate** button. 
+5. Choose the **Associate** button.
 
     The browser returns to the home page and you are logged in.
 
@@ -403,26 +402,26 @@ To create mapping pages:
 
 1. Create a website based on the **Starter Site** template.
 2. Create a file named *MapAddress.cshtml* in the root of the site. This page will generate a map based on an address that you pass to it.
-3. Copy the following code into the file, overwriting the existing content. 
+3. Copy the following code into the file, overwriting the existing content.
 
     [!code-cshtml[Main](top-features-in-web-pages-2/samples/sample19.cshtml)]
 4. Create a file named *\_MapLayout.cshtml* in the root of the site. This page will be the layout page for the two mapping pages.
-5. Copy the following code into the file, overwriting the existing content. 
+5. Copy the following code into the file, overwriting the existing content.
 
     [!code-html[Main](top-features-in-web-pages-2/samples/sample20.html)]
 6. Create a file named *MapCoordinates.cshtml* in the root of the site. This page will generate a map based on a set of coordinates that you pass to it.
-7. Copy the following code into the file, overwriting the existing content. 
+7. Copy the following code into the file, overwriting the existing content.
 
     [!code-cshtml[Main](top-features-in-web-pages-2/samples/sample21.cshtml)]
 
 To test your mapping pages:
 
 1. Run the page *MapAddress.cshtml* file.
-2. Enter a full address string including a street address, state or province, and postal code, and then choose the **Map It** button. The page renders a map from Google Maps: 
+2. Enter a full address string including a street address, state or province, and postal code, and then choose the **Map It** button. The page renders a map from Google Maps:
 
     [![topseven-maphelper-1](top-features-in-web-pages-2/_static/image38.png)](top-features-in-web-pages-2/_static/image37.png)
 3. Find a set of latitude and longitude coordinates for a specific location.
-4. Run the page *MapCoordinates.cshtml*. Enter the coordinates and then choose the **Map It** button. The page renders a map from Bing Maps: 
+4. Run the page *MapCoordinates.cshtml*. Enter the coordinates and then choose the **Map It** button. The page renders a map from Bing Maps:
 
     [![topseven-maphelper-2](top-features-in-web-pages-2/_static/image40.png)](top-features-in-web-pages-2/_static/image39.png)
 
@@ -458,7 +457,7 @@ To build and run the code sample:
 1. In a Web Pages site, create a file named *Page1.cshtml* and copy the *Page1.cshtml* content into it from the example.
 2. Create a file named *Page1.Mobile.cshtml* and copy the *Page1.Mobile.cshtml* content into it from the example. Notice that the mobile version of the page omits the navigation section for better rendering on a smaller screen.
 3. Run a desktop browser and browse to *Page1.cshtml*.
-4. Run a mobile browser (or a mobile device emulator) and browse to *Page1.cshtml*. Notice that this time Web Pages renders the mobile version of the page. 
+4. Run a mobile browser (or a mobile device emulator) and browse to *Page1.cshtml*. Notice that this time Web Pages renders the mobile version of the page.
 
     > [!NOTE]
     > To test mobile pages, you can use a mobile device simulator that runs on a desktop computer. This tool lets you test web pages as they would look on mobile devices (that is, typically with a much smaller display area). One example of a simulator is the [User Agent Switcher add-on](https://addons.mozilla.org/firefox/addon/uaswitcher/) for Mozilla Firefox, which lets you emulate various mobile browsers from a desktop version of Firefox.
@@ -493,4 +492,3 @@ To build and run the code sample:
 
 - [Microsoft WebMatrix Site](https://go.microsoft.com/fwlink/?LinkID=195076)
 - [Starting Web Development with Microsoft WebMatrix](https://msdn.microsoft.com/library/hh145669(v=VS.99).aspx)(includes a full-length sample Web Pages application)
-

@@ -3,7 +3,6 @@ uid: identity/overview/getting-started/introduction-to-aspnet-identity
 title: "Introduction to ASP.NET Identity - ASP.NET 4.x"
 author: jongalloway
 description: "The ASP.NET membership system was introduced with ASP.NET 2.0 back in 2005, and since then there have been many changes in the ways web applications typicall..."
-ms.author: tdykstra
 ms.date: 01/22/2019
 ms.assetid: 38717fc1-5989-43cf-952d-4007cc1dd923
 msc.legacyurl: /identity/overview/getting-started/introduction-to-aspnet-identity
@@ -93,34 +92,34 @@ ASP.NET Identity is used in the Visual Studio 2017 project templates for ASP.NET
 
 ASP.NET Identity is implemented using the following procedure. The purpose of this article is to give you a high level overview of ASP.NET Identity; you can follow it step by step or just read the details. For more detailed instructions on creating apps using ASP.NET Identity, including using the new API to add users, roles and profile information, see the Next Steps section at the end of this article.
 
-1. Create an ASP.NET MVC application with Individual Accounts. You can use ASP.NET Identity in ASP.NET MVC, Web Forms, Web API, SignalR etc. In this article we will start with an ASP.NET MVC application.  
-  
+1. Create an ASP.NET MVC application with Individual Accounts. You can use ASP.NET Identity in ASP.NET MVC, Web Forms, Web API, SignalR etc. In this article we will start with an ASP.NET MVC application.
+
     ![Image of new ASP dot Net project window](introduction-to-aspnet-identity/_static/image1.png)
 2. The created project contains the following three packages for ASP.NET Identity.
 
-    - [`Microsoft.AspNet.Identity.EntityFramework`](https://www.nuget.org/packages/Microsoft.AspNet.Identity.EntityFramework/)  
+    - [`Microsoft.AspNet.Identity.EntityFramework`](https://www.nuget.org/packages/Microsoft.AspNet.Identity.EntityFramework/)
    This package has the Entity Framework implementation of ASP.NET Identity which will persist the ASP.NET Identity data and schema to SQL Server.
-    - [`Microsoft.AspNet.Identity.Core`](https://www.nuget.org/packages/Microsoft.AspNet.Identity.Core/)  
+    - [`Microsoft.AspNet.Identity.Core`](https://www.nuget.org/packages/Microsoft.AspNet.Identity.Core/)
    This package has the core interfaces for ASP.NET Identity. This package can be used to write an implementation for ASP.NET Identity that targets different persistence stores such as Azure Table Storage, NoSQL databases etc.
-    - [`Microsoft.AspNet.Identity.OWIN`](https://www.nuget.org/packages/Microsoft.AspNet.Identity.Owin/)  
+    - [`Microsoft.AspNet.Identity.OWIN`](https://www.nuget.org/packages/Microsoft.AspNet.Identity.Owin/)
    This package contains functionality that is used to plug in OWIN authentication with ASP.NET Identity in ASP.NET applications. This is used when you add sign in functionality to your application and call into OWIN Cookie Authentication middleware to generate a cookie.
-3. Creating a user.  
-   Launch the application and then click on the **Register** link to create a user. The following image shows the Register page that collects the user name and password.  
-  
-    ![Image of create new account](introduction-to-aspnet-identity/_static/image2.png)  
-  
+3. Creating a user.
+   Launch the application and then click on the **Register** link to create a user. The following image shows the Register page that collects the user name and password.
+
+    ![Image of create new account](introduction-to-aspnet-identity/_static/image2.png)
+
    When the user selects the **Register** button, the `Register` action of the Account controller creates the user by calling the ASP.NET Identity API, as highlighted below:
 
     [!code-csharp[Main](introduction-to-aspnet-identity/samples/sample1.cs?highlight=8-9)]
-4. Sign in.  
-   If the user was successfully created, she is signed in by the `SignInAsync` method.  
+4. Sign in.
+   If the user was successfully created, she is signed in by the `SignInAsync` method.
 
     [!code-csharp[Main](introduction-to-aspnet-identity/samples/sample6.cs?highlight=12)]
 
-   The `SignInManager.SignInAsync` method generates a [ClaimsIdentity](https://msdn.microsoft.com/library/system.security.claims.claimsidentity.aspx). Since ASP.NET Identity and OWIN Cookie Authentication are claims-based system, the framework requires the app to generate a ClaimsIdentity for the user. ClaimsIdentity has information about all the claims for the user, such as what roles the user belongs to.   
- 
-5. Log off.  
-   Select the **Log off** link to call the LogOff action in the account controller. 
+   The `SignInManager.SignInAsync` method generates a [ClaimsIdentity](https://msdn.microsoft.com/library/system.security.claims.claimsidentity.aspx). Since ASP.NET Identity and OWIN Cookie Authentication are claims-based system, the framework requires the app to generate a ClaimsIdentity for the user. ClaimsIdentity has information about all the claims for the user, such as what roles the user belongs to.
+
+5. Log off.
+   Select the **Log off** link to call the LogOff action in the account controller.
 
     [!code-csharp[Main](introduction-to-aspnet-identity/samples/sample5.cs?highlight=6)]
 
@@ -134,9 +133,9 @@ The diagram below shows the components of the ASP.NET Identity system (select on
 
 The following is a brief description of the NuGet packages not mentioned previously:
 
-- [Microsoft.Owin.Security.Cookies](https://www.nuget.org/packages/Microsoft.Owin.Security.Cookies/)  
+- [Microsoft.Owin.Security.Cookies](https://www.nuget.org/packages/Microsoft.Owin.Security.Cookies/)
  Middleware that enables an application to use cookie based authentication, similar to ASP.NET's Forms Authentication.
-- [EntityFramework](https://www.nuget.org/packages/EntityFramework/)  
+- [EntityFramework](https://www.nuget.org/packages/EntityFramework/)
  Entity Framework is Microsoft's recommended data access technology for relational databases.
 
 ## Migrating from Membership to ASP.NET Identity
@@ -145,10 +144,9 @@ We hope to soon provide guidance on migrating your existing apps that use ASP.NE
 
 ## Next Steps
 
-- [Create an ASP.NET MVC 5 App with Facebook and Google OAuth2 and OpenID Sign-on](../../../mvc/overview/security/create-an-aspnet-mvc-5-app-with-facebook-and-google-oauth2-and-openid-sign-on.md)  
+- [Create an ASP.NET MVC 5 App with Facebook and Google OAuth2 and OpenID Sign-on](../../../mvc/overview/security/create-an-aspnet-mvc-5-app-with-facebook-and-google-oauth2-and-openid-sign-on.md)
  The tutorial uses the ASP.NET Identity API to add profile information to the user database, and how to authenticate with Google and Facebook.
-- [Create an ASP.NET MVC app with auth and SQL DB and deploy to Azure App Service](/aspnet/core/security/authorization/secure-data)  
+- [Create an ASP.NET MVC app with auth and SQL DB and deploy to Azure App Service](/aspnet/core/security/authorization/secure-data)
  This tutorial shows how to use the Identity API to add users and roles.
-- [https://github.com/rustd/AspnetIdentitySample](https://github.com/rustd/AspnetIdentitySample)  
+- [https://github.com/rustd/AspnetIdentitySample](https://github.com/rustd/AspnetIdentitySample)
  Sample application that shows how to add basic roles and user support and how to do roles and user management.
-

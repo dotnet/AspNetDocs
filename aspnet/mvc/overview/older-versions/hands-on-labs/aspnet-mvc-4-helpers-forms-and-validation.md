@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/hands-on-labs/aspnet-mvc-4-helpers-forms-and-va
 title: "ASP.NET MVC 4 Helpers, Forms and Validation | Microsoft Docs"
 author: rick-anderson
 description: "In ASP.NET MVC 4 Models and Data Access Hands-on Lab, you have been loading and displaying data from the database. In this Hands-on Lab, you will add to the..."
-ms.author: tdykstra
 ms.date: 02/18/2013
 ms.assetid: 187ee9cd-bc70-479b-bfed-f568b8da96eb
 msc.legacyurl: /mvc/overview/older-versions/hands-on-labs/aspnet-mvc-4-helpers-forms-and-validation
@@ -291,7 +290,7 @@ In this task, you will implement the HTTP-GET version of the Edit action method 
 
     > [!NOTE]
     > You are using **System.Web.Mvc** **SelectList** for Artists and Genres instead of the **System.Collections.Generic** List.
-    > 
+    >
     > **SelectList** is a cleaner way to populate HTML dropdowns and manage things like current selection. Instantiating and later setting up these ViewModel objects in the controller action will make the Edit form scenario cleaner.
 
 <a id="Ex3Task2"></a>
@@ -335,7 +334,7 @@ In this task, you will add drop-downs to the View template created in the last t
 
     > [!NOTE]
     > An **Html.DropDownList** helper has been added to render drop-downs for choosing Artists and Genres. The parameters passed to **Html.DropDownList** are:
-    > 
+    >
     > 1. The name of the form field (**&quot;ArtistId&quot;**).
     > 2. The **SelectList** of values for the drop-down.
 
@@ -369,11 +368,11 @@ Now that the Edit View displays as expected, you need to implement the HTTP-POST
 
     > [!NOTE]
     > This method will be executed when the user clicks the **Save** button of the View and performs an HTTP-POST of the form values back to the server to persist them in the database. The decorator **[HttpPost]** indicates that the method should be used for those HTTP-POST scenarios. The method takes an **Album** object. ASP.NET MVC will automatically create the Album object from the posted &lt;form&gt; values.
-    > 
+    >
     > The method will perform these steps:
-    > 
+    >
     > 1. If model is valid:
-    > 
+    >
     >     1. Update the album entry in the context to mark it as a modified object.
     >     2. Save the changes and redirect to the index view.
     > 2. If the model is not valid, it will populate the ViewBag with the **GenreId** and **ArtistId**, then it will return the view with the received Album object to allow the user perform any required update.
@@ -619,7 +618,7 @@ This is a little more complex in cases like this application where the Entity Da
 
     > [!NOTE]
     > This **Album** partial class has a **MetadataType** attribute which points to the **AlbumMetaData** class for the Data Annotations. These are some of the Data Annotation attributes you are using to annotate the Album model:
-    > 
+    >
     > - Required - Indicates that the property is a required field
     > - DisplayName - Defines the text to be used on form fields and validation messages
     > - DisplayFormat - Specifies how data fields are displayed and formatted.
@@ -695,9 +694,9 @@ In this task, you will enable jQuery **unobtrusive client validation** from **We
 
     > [!NOTE]
     > You can also enable client validation by code at Global.asax.cs to get the same results:
-    > 
+    >
     > **HtmlHelper.ClientValidationEnabled = true;**
-    > 
+    >
     > Additionally, you can assign ClientValidationEnabled attribute into any controller to have a custom behavior.
 2. Open **Create.cshtml** at **Views\StoreManager**.
 3. Make sure the following script files, **jquery.validate** and **jquery.validate.unobtrusive**, are referenced in the view through the &quot;**~/bundles/jqueryval**&quot; bundle.
@@ -706,7 +705,7 @@ In this task, you will enable jQuery **unobtrusive client validation** from **We
 
     > [!NOTE]
     > All these jQuery libraries are included in MVC 4 new projects. You can find more libraries in the **/Scripts** folder of you project.
-    > 
+    >
     > In order to make this validation libraries work, you need to add a reference to the jQuery framework library. Since this reference is already added in the **\_Layout.cshtml** file, you do not need to add it in this particular view.
 
 <a id="Ex7Task3"></a>
@@ -728,7 +727,7 @@ In this task, you will test that the **StoreManager** create view template perfo
 
    > [!NOTE]
    > For each client validation rule, Unobtrusive jQuery adds an attribute with data-val-*rulename*=&quot;*message*&quot;. Below is a list of tags that Unobtrusive jQuery inserts into the html input field to perform client validation:
-   > 
+   >
    > - Data-val
    > - Data-val-number
    > - Data-val-range
@@ -736,13 +735,13 @@ In this task, you will test that the **StoreManager** create view template perfo
    > - Data-val-required
    > - Data-val-length
    > - Data-val-length-max / Data-val-length-min
-   > 
+   >
    > All the data values are filled with model **Data Annotation**. Then, all the logic that works at server side can be run at client side. For example, Price attribute has the following data annotation in the model:
-   > 
+   >
    > [!code-csharp[Main](aspnet-mvc-4-helpers-forms-and-validation/samples/sample24.cs)]
-   > 
+   >
    > After using Unobtrusive jQuery, the generated code is:
-   > 
+   >
    > [!code-html[Main](aspnet-mvc-4-helpers-forms-and-validation/samples/sample25.html)]
 
 ---
@@ -842,4 +841,3 @@ With code snippets, you have all the code you need at your fingertips. The lab d
 ![Pick the relevant snippet from the list, by clicking on it](aspnet-mvc-4-helpers-forms-and-validation/_static/image32.png "Pick the relevant snippet from the list, by clicking on it")
 
 *Pick the relevant snippet from the list, by clicking on it*
-

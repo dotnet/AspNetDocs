@@ -3,7 +3,6 @@ uid: web-pages/overview/getting-started/introducing-aspnet-web-pages-2/updating-
 title: "Introducing ASP.NET Web Pages - Updating Database Data | Microsoft Docs"
 author: Rick-Anderson
 description: "This tutorial shows you how to update (change) an existing database entry when you use ASP.NET Web Pages (Razor). It assumes you have completed the series th..."
-ms.author: wpickett
 ms.date: 01/02/2018
 ms.assetid: ac86ec9c-6b69-485b-b9e0-8b9127b13e6b
 msc.legacyurl: /web-pages/overview/getting-started/introducing-aspnet-web-pages-2/updating-data
@@ -14,19 +13,19 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This tutorial shows you how to update (change) an existing database entry when you use ASP.NET Web Pages (Razor). It assumes you have completed the series through [Entering Data by Using Forms Using ASP.NET Web Pages](entering-data.md).
-> 
+>
 > What you'll learn:
-> 
+>
 > - How to select an individual record in the `WebGrid` helper.
 > - How to read a single record from a database.
 > - How to preload a form with values from the database record.
 > - How to update an existing record in a database.
 > - How to store information in the page without displaying it.
 > - How to use a hidden field to store information.
->   
-> 
+>
+>
 > Features/technologies discussed:
-> 
+>
 > - The `WebGrid` helper.
 > - The SQL `Update` command.
 > - The `Database.Execute` method.
@@ -99,27 +98,27 @@ Once you know about the `format` property, it's easier to understand how the new
 The column consists *only* of the markup that renders the link, plus some information (the ID) that's extracted from the database record for the row.
 
 > [!TIP]
-> 
+>
 > **Named Parameters and Positional Parameters for a Method**
-> 
+>
 > Many times when you've called a method and passed parameters to it, you've simply listed the parameter values separated by commas. Here are a couple of examples:
-> 
+>
 > `db.Execute(insertCommand, title, genre, year)`
-> 
+>
 > `Validation.RequireField("title", "You must enter a title")`
-> 
+>
 > We didn't mention the issue when you first saw this code, but in each case, you're passing parameters to the methods in a specific order &mdash; namely, the order in which the parameters are defined in that method. For `db.Execute` and `Validation.RequireFields`, if you mixed up the order of the values you pass, you'd get an error message when the page runs, or at least some strange results. Clearly, you have to know the order to pass the parameters in. (In WebMatrix, IntelliSense can help you learn figure out the name, type, and order of the parameters.)
-> 
+>
 > As an alternative to passing values in order, you can use *named parameters*. (Passing parameters in order is known as using *positional parameters*.) For named parameters, you explicitly include the name of the parameter when passing its value. You've used named parameters already a number of times in these tutorials. For example:
-> 
+>
 > [!code-csharp[Main](updating-data/samples/sample8.cs)]
-> 
+>
 > and
-> 
+>
 > [!code-css[Main](updating-data/samples/sample9.css)]
-> 
+>
 > Named parameters are handy for a couple of situations, especially when a method takes many parameters. One is when you want to pass only one or two parameters, but the values you want to pass are not among the first positions in the parameter list. Another situation is when you want to make your code more readable by passing the parameters in the order that makes the most sense to you.
-> 
+>
 > Obviously, to use named parameters, you have to know the names of the parameters. WebMatrix IntelliSense can *show* you the names, but it cannot currently fill them in for you.
 
 ## Creating the Edit Page
@@ -194,24 +193,24 @@ The really important difference between the *AddMovie* code and this code is tha
 
 You can specify any columns in any order, and you don't necessarily have to update every column during an `Update` operation. (You cannot update the ID itself, because that would in effect save the record as a new record, and that's not allowed for an `Update` operation.)
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > **Important** The `Where` clause with the ID is very important, because that's how the database knows which database record you want to update. If you left off the `Where` clause, the database would update *every* record in the database. In most cases, that would be a disaster.
 
 In the code, the values to update are passed to the SQL statement by using placeholders. To repeat what we've said before: for security reasons, *only* use placeholders to pass values to a SQL statement.
 
 After the code uses `db.Execute` to run the `Update` statement, it redirects back to the listing page, where you can see the changes.
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **Different SQL Statements, Different Methods**
-> 
+>
 > You might have noticed that you use slightly different methods to run different SQL statements. To run a `Select` query that potentially returns multiple records, you use the `Query` method. To run a `Select` query that you know will return only one database item, you use the `QuerySingle` method. To run commands that make changes but that don't return database items, you use the `Execute` method.
-> 
+>
 > You have to have different methods because each of them returns different results, as you saw already in the difference between `Query` and `QuerySingle`. (The `Execute` method actually returns a value also &mdash; namely, the number of database rows that were affected by the command &mdash; but you've been ignoring that so far.)
-> 
+>
 > Of course, the `Query` method might return only one database row. However, ASP.NET always treats the results of the `Query` method as a collection. Even if the method returns just one row, you have to extract that single row from the collection. Therefore, in situations where you *know* you'll get back only one row, it's a bit more convenient to use `QuerySingle`.
-> 
+>
 > There are a few other methods that perform specific types of database operations. You can find a listing of database methods in the [ASP.NET Web Pages API Quick Reference](../../api-reference/asp-net-web-pages-api-reference.md#Data).
 
 ## Making Validation for the ID More Robust
@@ -301,4 +300,3 @@ In the next tutorial, you'll see how to delete a movie record.
 > [!div class="step-by-step"]
 > [Previous](entering-data.md)
 > [Next](deleting-data.md)
-

@@ -3,7 +3,6 @@ uid: web-forms/overview/older-versions-getting-started/aspnet-ajax/understanding
 title: "Understanding ASP.NET AJAX UpdatePanel Triggers | Microsoft Docs"
 author: scottcate
 description: "When working in the markup editor in Visual Studio, you may notice (from IntelliSense) that there are two child elements of an UpdatePanel control. One of wh..."
-ms.author: wpickett
 ms.date: 03/12/2008
 ms.assetid: faab8503-2984-48a9-8a40-7728461abc50
 msc.legacyurl: /web-forms/overview/older-versions-getting-started/aspnet-ajax/understanding-asp-net-ajax-updatepanel-triggers
@@ -55,13 +54,13 @@ Similarly, the `<asp:PostBackTrigger>` element can be used to trigger a partial 
 1. Create a new ASP.NET page with a ScriptManager object set to enable partial rendering. Add two UpdatePanels to this page - in the first, include a Label control ( Label1 ) and two Button controls ( Button1 and Button2 ). Button1 should say Click to Update Both and Button2 should say Click to Update This, or something along those lines. In the second UpdatePanel, include only a Label control ( Label2 ), but set its ForeColor property to something other than the default to differentiate it.
 2. Set the UpdateMode property of both UpdatePanel tags to **Conditional**.
 
-**Listing 1: Markup for default.aspx:** 
+**Listing 1: Markup for default.aspx:**
 
 [!code-aspx[Main](understanding-asp-net-ajax-updatepanel-triggers/samples/sample1.aspx)]
 
 1. In the Click event handler for Button1, set Label1.Text and Label2.Text to something time-dependent (such as DateTime.Now.ToLongTimeString()). For the Click event handler for Button2, set only Label1.Text to the time-dependent value.
 
-**Listing 2: Codebehind (trimmed) in default.aspx.cs:** 
+**Listing 2: Codebehind (trimmed) in default.aspx.cs:**
 
 [!code-csharp[Main](understanding-asp-net-ajax-updatepanel-triggers/samples/sample2.cs)]
 
@@ -138,4 +137,3 @@ Scott Cate has been working with Microsoft Web technologies since 1997 and is th
 > [!div class="step-by-step"]
 > [Previous](understanding-partial-page-updates-with-asp-net-ajax.md)
 > [Next](understanding-asp-net-ajax-authentication-and-profile-application-services.md)
-

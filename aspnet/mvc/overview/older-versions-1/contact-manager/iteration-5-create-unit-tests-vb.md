@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/contact-manager/iteration-5-create-unit-tests
 title: "Iteration #5 – Create unit tests (VB) | Microsoft Docs"
 author: rick-anderson
 description: "In the fifth iteration, we make our application easier to maintain and modify by adding unit tests. We mock our data model classes and build unit tests for o... (VB)"
-ms.author: tdykstra
 ms.date: 02/20/2009
 ms.assetid: c6e5c036-2265-4fa7-a9eb-47f197bdc262
 msc.legacyurl: /mvc/overview/older-versions-1/contact-manager/iteration-5-create-unit-tests-vb
@@ -57,8 +56,8 @@ The unit tests for an application work just like a safety net. Whenever you modi
 
 In this iteration, we add unit tests to our Contact Manager application. That way, in the next iteration, we can add Contact Groups to our application without worrying about breaking existing functionality.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > There are a variety of unit testing frameworks including NUnit, xUnit.net, and MbUnit. In this tutorial, we use the unit testing framework included with Visual Studio. However, you could just as easily use one of these alternative frameworks.
 
 ## What Gets Tested
@@ -75,12 +74,12 @@ For a similar reason, you typically do not write unit tests for views. In order 
 
 If your view contains complicated logic then you should consider moving the logic into Helper methods. You can write unit tests for Helper methods that execute without spinning up a web server.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > While writing tests for data access logic or view logic is not a good idea when writing unit tests, these tests can be very valuable when building functional or integration tests.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > ASP.NET MVC is the Web Forms View Engine. While the Web Forms View Engine is dependent on a web server, other view engines might not be.
 
 ## Using a Mock Object Framework
@@ -118,8 +117,8 @@ Let s start by creating a set of unit tests for our Contact Manager application 
 
 Create a new folder named Models in the ContactManager.Tests project. Next, right-click the Models folder and select **Add, New Test**. The **Add New Test** dialog shown in Figure 3 appears. Select the **Unit Test** template and name your new test ContactManagerServiceTest.vb. Click the **OK** button to add your new test to your Test Project.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > In general, you want the folder structure of your Test Project to match the folder structure of your ASP.NET MVC project. For example, you place controller tests in a Controllers folder, model tests in a Models folder, and so on.
 
 [![Models\ContactManagerServiceTest.cs](iteration-5-create-unit-tests-vb/_static/image3.jpg)](iteration-5-create-unit-tests-vb/_static/image5.png)
@@ -150,8 +149,8 @@ Listing 1 contains a method named Initialize() that is decorated with the [TestI
 
 This line of code uses the Moq framework to generate a mock repository from the IContactManagerRepository interface. The mock repository is used instead of the actual EntityContactManagerRepository to avoid accessing the database when each unit test is run. The mock repository implements the methods of the IContactManagerRepository interface, but the methods don t actually do anything.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > When using the Moq framework, there is a distinction between \_mockRepository and \_mockRepository.Object. The former refers to the Mock(Of IContactManagerRepository) class that contains methods for specifying how the mock repository will behave. The latter refers to the actual mock repository that implements the IContactManagerRepository interface.
 
 The mock repository is used in the Initialize() method when creating an instance of the ContactManagerService class. All of the individual unit tests use this instance of the ContactManagerService class.
@@ -215,4 +214,3 @@ In the next iteration, we modify the Contact Manager application so that it supp
 > [!div class="step-by-step"]
 > [Previous](iteration-4-make-the-application-loosely-coupled-vb.md)
 > [Next](iteration-6-use-test-driven-development-vb.md)
-

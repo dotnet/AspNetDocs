@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/configuring-server-environments-for-web-deplo
 title: "Configuring a Web Server for Web Deploy Publishing (Offline Deployment) | Microsoft Docs"
 author: jrjlee
 description: "This topic describes how to configure an IIS web server to support offline web publishing and deployment. When you work with Internet Information Services (I..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: ba92788f-9f03-44b1-b6b2-af8413e6a35d
 msc.legacyurl: /web-forms/overview/deployment/configuring-server-environments-for-web-deployment/configuring-a-web-server-for-web-deploy-publishing-offline-deployment
@@ -15,13 +14,13 @@ ms.custom: sfi-image-nochange
 by [Jason Lee](https://github.com/jrjlee)
 
 > This topic describes how to configure an IIS web server to support offline web publishing and deployment.
-> 
+>
 > When you work with Internet Information Services (IIS) Web Deployment Tool (Web Deploy) 2.0 or later, there are three main approaches you can use to get your applications or sites onto a web server. You can:
-> 
+>
 > - Use the *Web Deploy Remote Agent Service*. This approach requires less configuration of the web server, but you need to provide the credentials of a local server administrator in order to deploy anything to the server.
 > - Use the *Web Deploy Handler*. This approach is a lot more complex and requires more initial effort to set up the web server. However, when you use this approach, you can configure IIS to allow non-administrator users to perform the deployment. The Web Deploy Handler is only available in IIS version 7 or later.
 > - Use *offline deployment*. This approach requires the least configuration of the web server, but a server administrator must manually copy the web package onto the server and import it through IIS Manager.
-> 
+>
 > For more information on the key features, advantages, and disadvantages of these approaches, see [Choosing the Right Approach to Web Deployment](choosing-the-right-approach-to-web-deployment.md).
 
 Yes, if your network infrastructure or security restrictions prevent remote deployment. This is most likely to be the case in Internet-facing production environments, where the web servers are isolated&#x2014;either physically or by firewalls and subnets&#x2014;from the rest of your server infrastructure.
@@ -214,4 +213,3 @@ At this point, your web server is ready for offline web package deployment. Befo
 > [!div class="step-by-step"]
 > [Previous](configuring-a-web-server-for-web-deploy-publishing-web-deploy-handler.md)
 > [Next](configuring-a-database-server-for-web-deploy-publishing.md)
-

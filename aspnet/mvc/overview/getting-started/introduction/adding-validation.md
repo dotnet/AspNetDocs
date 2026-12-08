@@ -3,7 +3,6 @@ uid: mvc/overview/getting-started/introduction/adding-validation
 title: "Adding Validation | Microsoft Docs"
 author: Rick-Anderson
 description: "In this section you'll add validation logic to the Movie model, and you'll ensure that the validation rules are enforced any time a user attempts to create or edit a movie using the application."
-ms.author: tdykstra
 ms.date: 01/06/2019
 ms.assetid: 9f35ca15-e216-4db6-9ebf-24380b0f31b4
 msc.legacyurl: /mvc/overview/getting-started/introduction/adding-validation
@@ -142,9 +141,9 @@ If you use the `DataType` attribute with a date field, you have to specify the `
 
 > [!NOTE]
 > jQuery validation does not work with the [Range](https://msdn.microsoft.com/library/system.componentmodel.dataannotations.rangeattribute.aspx) attribute and [DateTime](https://msdn.microsoft.com/library/system.datetime.aspx). For example, the following code will always display a client side validation error, even when the date is in the specified range:
-> 
+>
 > [!code-csharp[Main](adding-validation/samples/sample9.cs)]
-> 
+>
 > You will need to disable jQuery date validation to use the [Range](https://msdn.microsoft.com/library/system.componentmodel.dataannotations.rangeattribute.aspx) attribute with [DateTime](https://msdn.microsoft.com/library/system.datetime.aspx). It's generally not a good practice to compile hard dates in your models, so using the [Range](https://msdn.microsoft.com/library/system.componentmodel.dataannotations.rangeattribute.aspx) attribute and [DateTime](https://msdn.microsoft.com/library/system.datetime.aspx) is discouraged.
 
 The following code shows combining attributes on one line:
@@ -156,4 +155,3 @@ In the next part of the series, we'll review the application and make some impro
 > [!div class="step-by-step"]
 > [Previous](adding-a-new-field.md)
 > [Next](examining-the-details-and-delete-methods.md)
-

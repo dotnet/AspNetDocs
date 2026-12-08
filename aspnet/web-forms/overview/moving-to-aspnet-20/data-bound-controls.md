@@ -3,7 +3,6 @@ uid: web-forms/overview/moving-to-aspnet-20/data-bound-controls
 title: "Data Bound Controls | Microsoft Docs"
 author: rick-anderson
 description: "Most ASP.NET applications rely on some degree of data presentation from a back-end data source. Data-bound controls have been a pivotal part of interacting w..."
-ms.author: wpickett
 ms.date: 02/20/2005
 ms.assetid: 0e23ff32-646d-43f3-8bec-6b2313d3abd6
 msc.legacyurl: /web-forms/overview/moving-to-aspnet-20/data-bound-controls
@@ -636,7 +635,7 @@ Experiment with changing the StaticDisplayLevels and the MaximumDynamicDisplayLe
 This exercise assumes that you have SQL Server running locally and that the Northwind database is present on the SQL Server instance. If these conditions are not met, please change the connection string in the sample. Note that you may also need to specify SQL Server authentication instead of a trusted connection.
 
 1. Create a new Web site.
-2. Switch to Code view for Default.aspx and replace all code with the code listed below. 
+2. Switch to Code view for Default.aspx and replace all code with the code listed below.
 
     [!code-aspx[Main](data-bound-controls/samples/sample13.aspx)]
 3. Save the page as treeview.aspx.
@@ -649,7 +648,7 @@ This exercise assumes that you have SQL Server running locally and that the Nort
 
 1. Create a new Web site.
 2. Add a new web.config to the Web site.
-3. Add a connection string to the web.config file as shown below: 
+3. Add a connection string to the web.config file as shown below:
 
     [!code-xml[Main](data-bound-controls/samples/sample14.xml)]
 
@@ -660,7 +659,7 @@ This exercise assumes that you have SQL Server running locally and that the Nort
 6. Change the ID of the SqlDataSource control to **Products**.
 7. In the **SqlDataSource Tasks** menu, click **Configure Data Source**.
 8. Select **Northwind** in the connection dropdown and click Next.
-9. Select **Products** from the **Name** dropdown and check the **ProductID**, **ProductName**, **UnitPrice**, and **UnitsInStock** checkboxes as shown below. 
+9. Select **Products** from the **Name** dropdown and check the **ProductID**, **ProductName**, **UnitPrice**, and **UnitsInStock** checkboxes as shown below.
 
 ![A screenshot of the configure data source products screen.](data-bound-controls/_static/image3.jpg)
 
@@ -671,7 +670,7 @@ This exercise assumes that you have SQL Server running locally and that the Nort
 12. Switch to Source view and examine the code that was generated. Notice the **SelectCommand**, **DeleteCommand**, **InsertCommand**, and **UpdateCommand** that were added to the SqlDataSource control. Also notice the parameters that were added.
 13. Switch to Design view and add a new GridView control to the page.
 14. Select **Products** from the **Choose Data Source** dropdown.
-15. Check **Enable Paging** and **Enable Selection** as shown below. 
+15. Check **Enable Paging** and **Enable Selection** as shown below.
 
 ![A screenshot of the GridView Tasks menu.](data-bound-controls/_static/image4.jpg)
 
@@ -699,7 +698,7 @@ This exercise assumes that you have SQL Server running locally and that the Nort
 35. Click **Next** and click **Finish**.
 36. Add a DetailsView control to the page.
 37. In the **Choose Data Source** dropdown, choose **Details**.
-38. Check the **Enable Editing** checkbox as shown below. 
+38. Check the **Enable Editing** checkbox as shown below.
 
 ![A screenshot of the DetailsView Tasks menu.](data-bound-controls/_static/image1.gif)
 
@@ -708,4 +707,3 @@ This exercise assumes that you have SQL Server running locally and that the Nort
 40. Click the **Select** link next to different records to see the DetailsView update automatically.
 41. Click the **Edit** link in the DetailsView control.
 42. Make a change to the record and click **Update**.
-

@@ -3,7 +3,6 @@ uid: web-api/videos/getting-started/delete-and-update
 title: "ASP.NET Web API, Part 3: Delete and Update | Microsoft Docs"
 author: jongalloway
 description: "This video contains information for a pre-release version of ASP.NET Web API"
-ms.author: tdykstra
 ms.date: 02/15/2012
 ms.assetid: c7b6d27f-e2e9-481f-94e5-0ec7ceca9273
 msc.legacyurl: /web-api/videos/getting-started/delete-and-update

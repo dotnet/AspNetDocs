@@ -3,7 +3,6 @@ uid: web-forms/overview/data-access/displaying-data-with-the-datalist-and-repeat
 title: "Formatting the DataList and Repeater Based Upon Data (VB) | Microsoft Docs"
 author: rick-anderson
 description: "In this tutorial we'll step through examples of how we format the appearance of the DataList and Repeater controls, either by using formatting functions with... (VB)"
-ms.author: tdykstra
 ms.date: 09/13/2006
 ms.assetid: e2f401ae-37bb-4b19-aa97-d6b385d40f88
 msc.legacyurl: /web-forms/overview/data-access/displaying-data-with-the-datalist-and-repeater/formatting-the-datalist-and-repeater-based-upon-data-vb
@@ -38,9 +37,9 @@ When data is bound to a DataList, either from a data source control or through p
 The following steps outline the data binding process for the DataList control.
 
 1. The DataList s [`DataBinding` event](https://msdn.microsoft.com/library/system.web.ui.control.databinding.aspx) fires
-2. The data is bound to the DataList  
-  
-   For each record in the data source 
+2. The data is bound to the DataList
+
+   For each record in the data source
 
     1. Create a `DataListItem` object
     2. Fire the [`ItemCreated` event](https://msdn.microsoft.com/library/system.web.ui.webcontrols.datalist.itemcreated.aspx)
@@ -180,4 +179,3 @@ This tutorial series was reviewed by many helpful reviewers. Lead reviewers for 
 > [!div class="step-by-step"]
 > [Previous](displaying-data-with-the-datalist-and-repeater-controls-vb.md)
 > [Next](showing-multiple-records-per-row-with-the-datalist-control-vb.md)
-

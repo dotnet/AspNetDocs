@@ -3,7 +3,6 @@ uid: webhooks/index
 title: "ASP.NET WebHooks Overview | Microsoft Docs"
 author: rick-anderson
 description: "An introduction to ASP.NET WebHooks."
-ms.author: wpickett
 ms.date: 03/06/2026
 ms.assetid: 5e2843f0-f499-448f-a712-33d4e9858321
 ---
@@ -88,4 +87,3 @@ The two key concepts here are *Receivers* and *Handlers*:
 * *Handlers* are typically where user code runs processing the particular WebHook.
 
 In the following nodes these concepts are described in more details.
-

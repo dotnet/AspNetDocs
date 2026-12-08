@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/configuring-server-environments-for-web-deplo
 title: "Choosing the Right Approach to Web Deployment | Microsoft Docs"
 author: jrjlee
 description: "When you work with the Internet Information Services (IIS) Web Deployment Tool (Web Deploy) 2.0 or later, there are three main approaches you can use to get..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: 787a53fd-9901-4a11-9d58-61e0509cda45
 msc.legacyurl: /web-forms/overview/deployment/configuring-server-environments-for-web-deployment/choosing-the-right-approach-to-web-deployment
@@ -14,12 +13,12 @@ msc.type: authoredcontent
 by [Jason Lee](https://github.com/jrjlee)
 
 > When you work with the Internet Information Services (IIS) Web Deployment Tool (Web Deploy) 2.0 or later, there are three main approaches you can use to get your packaged web applications onto a web server. You can either:
-> 
+>
 > - Deploy the application from a remote location by targeting the *Web Deployment Agent Service* (also known as the "remote agent") on the destination server.
 > - Deploy the application from a remote location using Web Deploy On Demand (also known as the "temp agent").
 > - Deploy the application from a remote location by targeting the *IIS Web Deploy Handler* on the destination server.
 > - Deploy the application by manually copying the web package to the destination server and importing it through IIS Manager.
-> 
+>
 > How you configure your destination web servers will depend on which approach to deployment you want to use. This topic will help you decide which approach to deployment is right for you.
 
 This table shows the main advantages and disadvantages of each deployment approach, together with the scenarios that most typically suit each approach.
@@ -122,4 +121,3 @@ For more general guidance on the different ways in which you can deploy web pack
 > [!div class="step-by-step"]
 > [Previous](configuring-server-environments-for-web-deployment.md)
 > [Next](scenario-configuring-a-test-environment-for-web-deployment.md)
-

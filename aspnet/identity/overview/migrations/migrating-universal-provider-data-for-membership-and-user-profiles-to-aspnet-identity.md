@@ -3,7 +3,6 @@ uid: identity/overview/migrations/migrating-universal-provider-data-for-membersh
 title: "Migrating Universal Provider Data for Membership and User Profiles to ASP.NET Identity (C#) - ASP.NET 4.x"
 author: rustd
 description: "This tutorial describes the steps that are necessary to migrate user and role data and user profile data created using Universal Providers of an existing app..."
-ms.author: tdykstra
 ms.date: 04/26/2022
 ms.custom: devdivchpfy22
 ms.assetid: 2e260430-d13c-4658-bd05-e256fc0d63b8
@@ -37,11 +36,11 @@ After migrating the application to use the new ASP.NET Identity system, the prof
 
 ## Getting Started
 
-1. Create a new ASP.NET 4.5 Web Forms application in Visual Studio 2012. The current sample uses the Web Forms template, but you could use MVC Application as well.  
+1. Create a new ASP.NET 4.5 Web Forms application in Visual Studio 2012. The current sample uses the Web Forms template, but you could use MVC Application as well.
 
     :::image type="content" source="migrating-universal-provider-data-for-membership-and-user-profiles-to-aspnet-identity/_static/image1.jpg" alt-text="Screenshot of a newly created Web Forms application in Visual Studio 2012 using the Web Forms template.":::
 
-1. Create a new folder 'Models' to store profile information  
+1. Create a new folder 'Models' to store profile information
 
     :::image type="content" source="migrating-universal-provider-data-for-membership-and-user-profiles-to-aspnet-identity/_static/image1.png" alt-text="Screenshot of the new folder called Models created to store profile information.":::
 
@@ -60,7 +59,7 @@ After migrating the application to use the new ASP.NET Identity system, the prof
     [!code-csharp[Main](migrating-universal-provider-data-for-membership-and-user-profiles-to-aspnet-identity/samples/sample4.cs)]
 
    Add the namespace under which AppProfile class is defined to remove the compilation errors.
-6. Run the app and create a new user with username '**olduser'.** Navigate to the 'AddProfileData' page and add profile information for the user.  
+6. Run the app and create a new user with username '**olduser'.** Navigate to the 'AddProfileData' page and add profile information for the user.
 
     :::image type="content" source="migrating-universal-provider-data-for-membership-and-user-profiles-to-aspnet-identity/_static/image2.png" alt-text="Screenshot of the Add Profile Data page to add profile information for the user.":::
 
@@ -107,7 +106,7 @@ Copy the files in the **IdentityModels** and **IdentityAccount** folders from th
 
 As mentioned earlier, we need to deserialize the xml data in the Profiles tables and store it in the columns of the AspNetUsers table. The new columns were created in the users table in the previous step so all that is left is to populate those columns with the necessary data. To do this, we will use a console application which is run once to populate the newly created columns in the users table.
 
-1. Create a new console application in the exiting solution.  
+1. Create a new console application in the exiting solution.
 
     :::image type="content" source="migrating-universal-provider-data-for-membership-and-user-profiles-to-aspnet-identity/_static/image2.jpg" alt-text="Screenshot of creating a new console application in the exiting solution.":::
 
@@ -119,7 +118,7 @@ As mentioned earlier, we need to deserialize the xml data in the Profiles tables
 
    Some of the models used are defined in the 'IdentityModels' folder of the web application project, so you must include the corresponding namespaces.
 5. The above code works on the database file in the App\_Data folder of the web application project created in the previous steps. To reference that, update the connection string in the app.config file of the console application with the connection string in the web.config of the web application. Also provide the complete physical path in the 'AttachDbFilename' property.
-6. Open a command prompt and navigate to the bin folder of the above console application. Run the executable and review the log output as shown in the following image.  
+6. Open a command prompt and navigate to the bin folder of the above console application. Run the executable and review the log output as shown in the following image.
 
     :::image type="content" source="migrating-universal-provider-data-for-membership-and-user-profiles-to-aspnet-identity/_static/image3.jpg" alt-text="Screenshot of the executable in the command prompt to run and review the log output.":::
 
@@ -136,4 +135,3 @@ The Profile data for the old user and the new users should be retrieved and stor
 The article described the process of migrating web applications that used the provider model for membership to ASP.NET Identity. The article additionally outlined migrating profile data for users to be hooked into the Identity system. Please leave comments below for questions and issues encountered when you migrate your app.
 
 *Thanks to Rick Anderson and Robert McMurray for reviewing the article.*
-

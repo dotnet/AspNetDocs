@@ -3,7 +3,6 @@ uid: web-forms/what-is-web-forms
 title: "What is Web Forms | Microsoft Docs"
 author: rick-anderson
 description: This topic provides an overview of ASP.NET Web forms, which is one of the four programming models that can be used to create ASP.NET web applications.
-ms.author: tdykstra
 ms.date: 02/21/2014
 ms.assetid: 5fa1daf9-1161-4cfa-bd4c-658f48b2c229
 msc.legacyurl: /web-forms/what-is-web-forms
@@ -17,11 +16,11 @@ Web Forms are pages that your users request using their browser. These pages can
 
 Using Visual Studio, you can create ASP.NET Web Forms. The Visual Studio Integrated Development Environment (IDE) lets you drag and drop server controls to lay out your Web Forms page. You can then easily set properties, methods, and events for controls on the page or for the page itself. These properties, methods, and events are used to define the web page's behavior, look and feel, and so on. To write server code to handle the logic for the page, you can use a .NET language like Visual Basic or C#.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > ASP.NET and Visual Studio documentation spans several versions. Topics that highlight features from previous versions may be useful for your current tasks and scenarios using the latest versions.
 
-**ASP.NET Web Forms are:** 
+**ASP.NET Web Forms are:**
 
 - Based on Microsoft ASP.NET technology, in which code that runs on the server dynamically generates Web page output to the browser or client device.
 - Compatible with any browser or mobile device. An ASP.NET Web page automatically renders the correct browser-compliant HTML for features such as styles, layout, and so on.
@@ -29,7 +28,7 @@ Using Visual Studio, you can create ASP.NET Web Forms. The Visual Studio Integra
 - Built on the Microsoft .NET Framework. This provides all the benefits of the framework, including a managed environment, type safety, and inheritance.
 - Flexible because you can add user-created and third party controls to them.
 
-**ASP.NET Web Forms offer:** 
+**ASP.NET Web Forms offer:**
 
 - Separation of HTML and other UI code from application logic.
 - A rich suite of server controls for common tasks, including data access.
@@ -95,4 +94,3 @@ The ASP.NET MVC framework offers the following advantages:
 - It uses a Front Controller pattern that processes Web application requests through a single controller. This enables you to design an application that supports a rich routing infrastructure. For more information, see [Front Controller](https://www.martinfowler.com/eaaCatalog/frontController.html).
 - It provides better support for test-driven development (TDD).
 - It works well for Web applications that are supported by large teams of developers and Web designers who need a high degree of control over the application behavior.
-

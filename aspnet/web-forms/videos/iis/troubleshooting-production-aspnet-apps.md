@@ -3,7 +3,6 @@ uid: web-forms/videos/iis/troubleshooting-production-aspnet-apps
 title: "Troubleshooting Production ASP.NET Apps | Microsoft Docs"
 author: JoeStagner
 description: "This video provides you with a quick inventory of tools to troubleshoot your production ASP.NET applications."
-ms.author: wpickett
 ms.date: 03/09/2009
 ms.assetid: ee45ab78-bc04-45dc-bfac-5c0c023b3f17
 msc.legacyurl: /web-forms/videos/iis/troubleshooting-production-aspnet-apps
@@ -20,4 +19,3 @@ This video provides you with a quick inventory of tools to troubleshoot your pro
 > [!div class="step-by-step"]
 > [Previous](feature-specific-delegated-management.md)
 > [Next](creating-a-site-with-iis7-manager.md)
-

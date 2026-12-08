@@ -3,7 +3,6 @@ uid: whitepapers/ms03-32-issue
 title: "Fix for 'Server Application Unavailable' Error after Applying Security Update for IE | Microsoft Docs"
 author: rick-anderson
 description: "This paper describes the patch that fixes an issue with the MS03-32 Security Update for Internet Explorer that affects ASP.NET 1.0 applications running on Wi..."
-ms.author: wpickett
 ms.date: 02/10/2010
 ms.assetid: 1365eebb-bdf7-4a05-8d18-7f200531be55
 msc.legacyurl: /whitepapers/ms03-32-issue
@@ -12,7 +11,7 @@ msc.type: content
 # Fix for 'Server Application Unavailable' Error after Applying Security Update for IE
 
 > This paper describes the patch that fixes an issue with the MS03-32 Security Update for Internet Explorer that affects ASP.NET 1.0 applications running on Windows XP Professional.
-> 
+>
 > Applies to ASP.NET 1.0 and Windows XP Professional.
 
 Microsoft identified an issue with the MS03-32 Security Update for Internet Explorer security patch and ASP.NET 1.0 running on Windows XP. This patch can be installed manually or by obtaining recent critical updates from the Windows Update site.
@@ -64,6 +63,5 @@ The matrix below details platforms and versions impacted by this issue.
 | Version 1.1 | Windows Server 2003 | No |
 | Version 1.1 | Windows XP Home with Cassini | No |
 
-Thanks,   
+Thanks,
  The ASP.NET Team
-

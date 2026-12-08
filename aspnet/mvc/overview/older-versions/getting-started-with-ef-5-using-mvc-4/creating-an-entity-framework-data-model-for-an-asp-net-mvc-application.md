@@ -1,9 +1,7 @@
 ---
 uid: mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application
 title: "Creating an Entity Framework Data Model for an ASP.NET MVC Application (1 of 10) | Microsoft Docs"
-author: tdykstra
 description: "A newer version of this tutorial series is available, for Visual Studio 2013, Entity Framework 6, and MVC 5. The Contoso University sample web application de..."
-ms.author: tdykstra
 ms.date: 07/30/2013
 ms.assetid: 4ba029b6-ee7c-4e45-a0e7-b703c37e5d9a
 msc.legacyurl: /mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application
@@ -14,23 +12,23 @@ ms.custom: sfi-ropc-nochange
 
 by [Tom Dykstra](https://github.com/tdykstra)
 
-> > [!NOTE] 
-> > 
+> > [!NOTE]
+> >
 > > A [newer version of this tutorial series](../../getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application.md) is available, for Visual Studio 2013, Entity Framework 6, and MVC 5.
-> 
-> 
+>
+>
 > The Contoso University sample web application demonstrates how to create ASP.NET MVC 4 applications using the Entity Framework 5 and Visual Studio 2012. The sample application is a web site for a fictional Contoso University. It includes functionality such as student admission, course creation, and instructor assignments. This tutorial series explains how to build the Contoso University sample application.
-> 
+>
 > ## Code First
-> 
+>
 > There are three ways you can work with data in the Entity Framework: *Database First*, *Model First*, and *Code First*. This tutorial is for Code First. For information about the differences between these workflows and guidance on how to choose the best one for your scenario, see [Entity Framework Development Workflows](https://msdn.microsoft.com/library/ms178359.aspx#dbfmfcf).
-> 
+>
 > ## MVC
-> 
+>
 > The sample application is built on [ASP.NET MVC](../../../index.md). If you prefer to work with the ASP.NET Web Forms model, see the [Model Binding and Web Forms](../../../../web-forms/overview/presenting-and-managing-data/model-binding/retrieving-data.md) tutorial series and [ASP.NET Data Access Content Map](../../../../whitepapers/aspnet-data-access-content-map.md).
-> 
+>
 > ## Software versions
-> 
+>
 > | **Shown in the tutorial** | **Also works with** |
 > | --- | --- |
 > | Windows 8 | Windows 7 |
@@ -38,13 +36,13 @@ by [Tom Dykstra](https://github.com/tdykstra)
 > | .NET 4.5 | Most of the features shown will work in .NET 4, but some won't. For example, enum support in EF requires .NET 4.5. |
 > | Entity Framework 5 |  |
 > | [Windows Azure SDK 2.1](https://go.microsoft.com/fwlink/p/?linkid=323511) | If you skip the Windows Azure deployment steps, you don't need the SDK. When a new version of the SDK is released, the link will install the newer version. In that case, you might have to adapt some of the instructions to new UI and features. |
-> 
+>
 > ## Questions
-> 
+>
 > If you have questions that are not directly related to the tutorial, you can post them to the [ASP.NET Entity Framework forum](https://forums.asp.net/1227.aspx), the [Entity Framework and LINQ to Entities forum](https://social.msdn.microsoft.com/forums/adodotnetentityframework/threads/), or [StackOverflow.com](http://stackoverflow.com/).
-> 
+>
 > ## Acknowledgments
-> 
+>
 > See the last tutorial in the series for [acknowledgments and a note about VB](advanced-entity-framework-scenarios-for-an-mvc-web-application.md#acknowledgments).
 
 ## The Contoso University Web Application
@@ -224,7 +222,7 @@ In earlier versions of Code First, before Migrations was released, it was common
 
 For this tutorial, you'll be using Migrations for deployment, but your `Seed` method will insert test data anyway in order to make it easier to see how application functionality works without having to manually insert a lot of data.
 
-1. Replace the contents of the *Configuration.cs* file with the following code, which will load test data into the new database. 
+1. Replace the contents of the *Configuration.cs* file with the following code, which will load test data into the new database.
 
     [!code-csharp[Main](creating-an-entity-framework-data-model-for-an-asp-net-mvc-application/samples/sample11.cs)]
 
@@ -251,7 +249,7 @@ For this tutorial, you'll be using Migrations for deployment, but your `Seed` me
 
 ### Create and Execute the First Migration
 
-1. In the Package Manager Console window, enter the following commands: 
+1. In the Package Manager Console window, enter the following commands:
 
     [!code-powershell[Main](creating-an-entity-framework-data-model-for-an-asp-net-mvc-application/samples/sample14.ps1)]
 
@@ -275,15 +273,15 @@ You can use either **Server Explorer** or **SQL Server Object Explorer** (SSOX) 
 2. Click the **Add Connection** icon.
 
     ![Screenshot that shows the Database Explorer window. The Add Connection icon is highlighted.](creating-an-entity-framework-data-model-for-an-asp-net-mvc-application/_static/image15.png)
-3. If you are prompted with the **Choose Data Source** dialog, click **Microsoft SQL Server**, and then click **Continue**.  
-  
+3. If you are prompted with the **Choose Data Source** dialog, click **Microsoft SQL Server**, and then click **Continue**.
+
     ![Screenshot that shows the Choose Data Source dialog box. The Microsoft S Q L Server data source is selected.](creating-an-entity-framework-data-model-for-an-asp-net-mvc-application/_static/image16.png)
-4. In the **Add Connection** dialog box, enter **(localdb)\v11.0** for the **Server Name**. Under **Select or enter a database name**, select **ContosoUniversity.**  
-  
+4. In the **Add Connection** dialog box, enter **(localdb)\v11.0** for the **Server Name**. Under **Select or enter a database name**, select **ContosoUniversity.**
+
     ![Screenshot that shows the Add Connection dialog box. The sample Server name and Contoso University database are highlighted.](creating-an-entity-framework-data-model-for-an-asp-net-mvc-application/_static/image17.png)
 5. Click **OK.**
-6. Expand **SchoolContext** and then expand **Tables**.  
-  
+6. Expand **SchoolContext** and then expand **Tables**.
+
     ![Screenshot that shows the Server Explorer page. The School Context and Tables tabs are expanded.](creating-an-entity-framework-data-model-for-an-asp-net-mvc-application/_static/image18.png)
 7. Right-click the **Student** table and click **Show Table Data** to see the columns that were created and the rows that were inserted into the table.
 
@@ -293,7 +291,7 @@ You can use either **Server Explorer** or **SQL Server Object Explorer** (SSOX) 
 
 The next step is to create an ASP.NET MVC controller and views in your application that can work with one of these tables.
 
-1. To create a `Student` controller, right-click the **Controllers** folder in **Solution Explorer**, select **Add**, and then click **Controller**. In the **Add Controller** dialog box, make the following selections and then click **Add**: 
+1. To create a `Student` controller, right-click the **Controllers** folder in **Solution Explorer**, select **Add**, and then click **Controller**. In the **Add Controller** dialog box, make the following selections and then click **Add**:
 
    - Controller name: **StudentController**.
    - Template: **MVC controller with read/write actions and views, using Entity Framework**.
@@ -337,4 +335,3 @@ Links to other Entity Framework resources can be found in the [ASP.NET Data Acce
 
 > [!div class="step-by-step"]
 > [Next](implementing-basic-crud-functionality-with-the-entity-framework-in-asp-net-mvc-application.md)
-

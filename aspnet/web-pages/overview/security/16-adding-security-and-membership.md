@@ -3,7 +3,6 @@ uid: web-pages/overview/security/16-adding-security-and-membership
 title: "Adding Security and Membership to an ASP.NET Web Pages (Razor) Site | Microsoft Docs"
 author: Rick-Anderson
 description: "This chapter shows you how to secure your website so that some of the pages are available only to people who log in. (You'll also see how to create pages tha..."
-ms.author: wpickett
 ms.date: 02/24/2014
 ms.assetid: 7a77c2c0-deea-4290-a9c3-97958891758e
 msc.legacyurl: /web-pages/overview/security/16-adding-security-and-membership
@@ -15,25 +14,25 @@ ms.custom: sfi-image-nochange
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article explains how to secure an ASP.NET Web Pages (Razor) website so that some of the pages are available only to people who log in. (You'll also see how to create pages that anyone can access.)
-> 
-> **What you'll learn:** 
-> 
+>
+> **What you'll learn:**
+>
 > - How to create a website that has a registration page and a login page so that for some pages you can limit access to only members.
 > - How to create public and member-only pages.
 > - How to define roles, which are groups that have different security permissions on your site, and how to assign users to a role.
 > - How to use CAPTCHA to prevent automated programs (bots) from creating member accounts.
->   
-> 
+>
+>
 > These are the ASP.NET features introduced in the article:
-> 
+>
 > - The WebMatrix **Starter Site** template.
 > - The `WebSecurity` helper and `Roles` class.
 > - The `ReCaptcha` helper.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 2
 > - WebMatrix 3
 > - ASP.NET Web Helpers Library
@@ -83,8 +82,8 @@ The following procedure describes how to create the site and configure it.
    - Set `WebMail.Password` to the password for your SMTP server account.
    - Set `WebMail.From` to your own email address. This is the email address that the message is sent from.
 
-     > [!NOTE] 
-     > 
+     > [!NOTE]
+     >
      > **Tip** For additional information about the values for these properties, see [Configuring Email Settings](https://go.microsoft.com/fwlink/?LinkID=202906#configuring_email_settings) in [Customizing Site-Wide Behavior for ASP.NET Web Pages](https://go.microsoft.com/fwlink/?LinkID=202906).
 7. Save and close *\_AppStart.cshtml*.
 8. Run the *Default.cshtml* page in a browser.
@@ -93,9 +92,9 @@ The following procedure describes how to create the site and configure it.
 
    > [!NOTE]
    > If you see an error that tells you that a property must be an instance of `ExtendedMembershipProvider`, the site might not be configured to use the ASP.NET Web Pages membership system (SimpleMembership). This can sometimes occur if a hosting provider's server is configured differently than your local server. To fix this, add the following element to the site's *Web.config* file:
-   > 
+   >
    > [!code-xml[Main](16-adding-security-and-membership/samples/sample2.xml)]
-   > 
+   >
    > Add this element as a child of the `<configuration>` element and as a peer of the `<system.web>` element.
 9. In the upper-right corner of the page, click the **Register** link. The *Register.cshtml* page is displayed.
 10. Enter a user name and password and then click **Register**.
@@ -260,4 +259,3 @@ To manage roles, you can use the [Roles](https://msdn.microsoft.com/library/gg53
 - [WebSecurity Class API reference](https://msdn.microsoft.com/library/webmatrix.webdata.websecurity(v=vs.99)) (MSDN)
 - [SimpleRoleProvider Class API reference](https://msdn.microsoft.com/library/webmatrix.webdata.simpleroleprovider(v=vs.99)) (MSDN)
 - [SimpleMembershipProvider Class API reference](https://msdn.microsoft.com/library/webmatrix.webdata.simplemembershipprovider(v=vs.99)) (MSDN)
-

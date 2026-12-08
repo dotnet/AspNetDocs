@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/working-with-the-dropdownlist-box-and-jquery/ad
 title: "Adding a New Category to the DropDownList using jQuery UI | Microsoft Docs"
 author: Rick-Anderson
 description: This third part of a tutorial series describes how to add a new category to the DropDownList object using jQuery UI.
-ms.author: tdykstra
 ms.date: 01/12/2012
 ms.assetid: 44aa1ac4-6ea2-48a2-972d-52710c48eae5
 msc.legacyurl: /mvc/overview/older-versions/working-with-the-dropdownlist-box-and-jquery/adding-a-new-category-to-the-dropdownlist-using-jquery-ui
@@ -27,7 +26,7 @@ When a new genre name is entered and the **Save** button is pushed, the followin
 2. JavaScript adds the new genre data to the select list.
 3. JavaScript makes the new genre the selected item.
 
-   In the image below, **Opera** was added to the database and selected in the **Genre** drop down list. 
+   In the image below, **Opera** was added to the database and selected in the **Genre** drop down list.
 
 ![Image of drop down list selection](adding-a-new-category-to-the-dropdownlist-using-jquery-ui/_static/image3.png)
 
@@ -88,11 +87,11 @@ The [Html.BeginForm](https://msdn.microsoft.com/library/dd492714.aspx) helper ov
 The jQuery `$.post` line makes an AJAX call to the action attribute (`/StoreManager/Create`) and passes in the data from the **Create Genre** dialog box. The data consists of the name for the new genre and an optional description. If the AJAX call is successful, the new genre name and value are added to the Select markup, and the new genre is set to the selected value. Because this is dynamically generated markup, you can't see the new select option by viewing the source in the browser. You can see the new HTML with the IE 9 F12 developer tools. To view the new select option, in Internet Explorer 9, hit the F12 key to start the F12 developer tools. Navigate to the Create page and add a new genre so the new genre is selected in the genre select list. In the F12 developer tools:
 
 1. Select the HTML tab.
-2. Hit the refresh icon.  
+2. Hit the refresh icon.
     ![Image of refresh icon selection](adding-a-new-category-to-the-dropdownlist-using-jquery-ui/_static/image8.png)
 3. In the search box, enter GenreID.
-4. Using the next icon,   
-    ![Image of next icon selection](adding-a-new-category-to-the-dropdownlist-using-jquery-ui/_static/image9.png)  
+4. Using the next icon,
+    ![Image of next icon selection](adding-a-new-category-to-the-dropdownlist-using-jquery-ui/_static/image9.png)
    navigate to the following select tag:
 
     [!code-html[Main](adding-a-new-category-to-the-dropdownlist-using-jquery-ui/samples/sample9.html)]
@@ -132,4 +131,3 @@ In this section you have learned how to create a dialog that can be used to add 
 
 > [!div class="step-by-step"]
 > [Previous](examining-how-aspnet-mvc-scaffolds-the-dropdownlist-helper.md)
-

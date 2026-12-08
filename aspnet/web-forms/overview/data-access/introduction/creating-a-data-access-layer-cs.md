@@ -3,7 +3,6 @@ uid: web-forms/overview/data-access/introduction/creating-a-data-access-layer-cs
 title: "Creating a Data Access Layer (C#) | Microsoft Docs"
 author: rick-anderson
 description: "In this tutorial we'll start from the very beginning and create the Data Access Layer (DAL), using typed DataSets, to access the information in a database. (C#)"
-ms.author: wpickett
 ms.date: 04/05/2010
 ms.assetid: cfe2a6a0-1e56-4dc8-9537-c8ec76ba96a4
 msc.legacyurl: /web-forms/overview/data-access/introduction/creating-a-data-access-layer-cs
@@ -24,8 +23,8 @@ by [Scott Mitchell](https://twitter.com/ScottOnWriting)
 
 As web developers, our lives revolve around working with data. We create databases to store the data, code to retrieve and modify it, and web pages to collect and summarize it. This is the first tutorial in a lengthy series that will explore techniques for implementing these common patterns in ASP.NET 2.0. We'll start with creating a [software architecture](http://en.wikipedia.org/wiki/Software_architecture) composed of a Data Access Layer (DAL) using Typed DataSets, a Business Logic Layer (BLL) that enforces custom business rules, and a presentation layer composed of ASP.NET pages that share a common page layout. Once this backend groundwork has been laid, we'll move into reporting, showing how to display, summarize, collect, and validate data from a web application. These tutorials are geared to be concise and provide step-by-step instructions with plenty of screen shots to walk you through the process visually. Each tutorial is available in C# and Visual Basic versions and includes a download of the complete code used. (This first tutorial is quite lengthy, but the rest are presented in much more digestible chunks.)
 
-For these tutorials we'll be using a Microsoft SQL Server 2005 Express Edition version of the Northwind database placed in the **App\_Data** directory. In addition to the database file, the **App\_Data** folder also contains the SQL scripts for creating the database, in case you want to use a different database version. If you use a different SQL Server version of the Northwind database, you will need to update the **NORTHWNDConnectionString** setting in the application's **Web.config** file. The web application was built using Visual Studio 2005 Professional Edition as a file system-based Web site project. However, all of the tutorials will work equally well with the free version of Visual Studio 2005, [Visual Web Developer](https://msdn.microsoft.com/vstudio/express/vwd/).  
-  
+For these tutorials we'll be using a Microsoft SQL Server 2005 Express Edition version of the Northwind database placed in the **App\_Data** directory. In addition to the database file, the **App\_Data** folder also contains the SQL scripts for creating the database, in case you want to use a different database version. If you use a different SQL Server version of the Northwind database, you will need to update the **NORTHWNDConnectionString** setting in the application's **Web.config** file. The web application was built using Visual Studio 2005 Professional Edition as a file system-based Web site project. However, all of the tutorials will work equally well with the free version of Visual Studio 2005, [Visual Web Developer](https://msdn.microsoft.com/vstudio/express/vwd/).
+
 In this tutorial we'll start from the very beginning and create the Data Access Layer (DAL), followed by creating the Business Logic Layer (BLL) in the second tutorial, and working on page layout and navigation in the third. The tutorials after the third one will build upon the foundation laid in the first three. We've got a lot to cover in this first tutorial, so fire up Visual Studio and let's get started!
 
 ## Step 1: Creating a Web Project and Connecting to the Database
@@ -335,46 +334,46 @@ Take a few minutes to create the following TableAdapters and methods using the f
 
 - **ProductsTableAdapter**
 
-  - **GetProducts**: 
+  - **GetProducts**:
 
       [!code-sql[Main](creating-a-data-access-layer-cs/samples/sample10.sql)]
-  - **GetProductsByCategoryID**: 
+  - **GetProductsByCategoryID**:
 
       [!code-sql[Main](creating-a-data-access-layer-cs/samples/sample11.sql)]
-  - **GetProductsBySupplierID**: 
+  - **GetProductsBySupplierID**:
 
       [!code-sql[Main](creating-a-data-access-layer-cs/samples/sample12.sql)]
-  - **GetProductByProductID**: 
+  - **GetProductByProductID**:
 
       [!code-sql[Main](creating-a-data-access-layer-cs/samples/sample13.sql)]
 - **CategoriesTableAdapter**
 
-  - **GetCategories**: 
+  - **GetCategories**:
 
       [!code-sql[Main](creating-a-data-access-layer-cs/samples/sample14.sql)]
-  - **GetCategoryByCategoryID**: 
+  - **GetCategoryByCategoryID**:
 
       [!code-sql[Main](creating-a-data-access-layer-cs/samples/sample15.sql)]
 - **SuppliersTableAdapter**
 
-  - **GetSuppliers**: 
+  - **GetSuppliers**:
 
       [!code-sql[Main](creating-a-data-access-layer-cs/samples/sample16.sql)]
-  - **GetSuppliersByCountry**: 
+  - **GetSuppliersByCountry**:
 
       [!code-sql[Main](creating-a-data-access-layer-cs/samples/sample17.sql)]
-  - **GetSupplierBySupplierID**: 
+  - **GetSupplierBySupplierID**:
 
       [!code-sql[Main](creating-a-data-access-layer-cs/samples/sample18.sql)]
 - **EmployeesTableAdapter**
 
-  - **GetEmployees**: 
+  - **GetEmployees**:
 
       [!code-sql[Main](creating-a-data-access-layer-cs/samples/sample19.sql)]
-  - **GetEmployeesByManager**: 
+  - **GetEmployeesByManager**:
 
       [!code-sql[Main](creating-a-data-access-layer-cs/samples/sample20.sql)]
-  - **GetEmployeeByEmployeeID**: 
+  - **GetEmployeeByEmployeeID**:
 
       [!code-sql[Main](creating-a-data-access-layer-cs/samples/sample21.sql)]
 
@@ -465,4 +464,3 @@ This tutorial series was reviewed by many helpful reviewers. Lead reviewers for 
 
 > [!div class="step-by-step"]
 > [Next](creating-a-business-logic-layer-cs.md)
-

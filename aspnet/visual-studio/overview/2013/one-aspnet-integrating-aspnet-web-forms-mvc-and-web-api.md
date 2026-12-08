@@ -3,7 +3,6 @@ uid: visual-studio/overview/2013/one-aspnet-integrating-aspnet-web-forms-mvc-and
 title: "Hands On Lab: One ASP.NET: Integrating ASP.NET Web Forms, MVC and Web API | Microsoft Docs"
 author: rick-anderson
 description: "ASP.NET is a framework for building Web sites, apps and services using specialized technologies such as MVC, Web API and others. With the expansion ASP.NET h..."
-ms.author: tdykstra
 ms.date: 07/16/2014
 ms.assetid: 4fe2558d-67cc-4d12-a5c1-6fb9f6f16137
 msc.legacyurl: /visual-studio/overview/2013/one-aspnet-integrating-aspnet-web-forms-mvc-and-web-api
@@ -17,9 +16,9 @@ by [Web Camps Team](https://twitter.com/webcamps)
 [Download Web Camps Training Kit](https://aka.ms/webcamps-training-kit)
 
 > ASP.NET is a framework for building Web sites, apps and services using specialized technologies such as MVC, Web API and others. With the expansion ASP.NET has seen since its creation and the expressed need to have these technologies integrated, there have been recent efforts in working towards **One ASP.NET**.
-> 
+>
 > Visual Studio 2013 introduces a new unified project system which lets you build an application and use all the ASP.NET technologies in one project. This feature eliminates the need to pick one technology at the start of a project and stick with it, and instead encourages the use of multiple ASP.NET frameworks within one project.
-> 
+>
 > All sample code and snippets are included in the Web Camps Training Kit, available at [https://aka.ms/webcamps-training-kit](https://aka.ms/webcamps-training-kit).
 
 <a id="Overview"></a>
@@ -124,7 +123,7 @@ In this task you will start creating a new Web site in Visual Studio based on th
 
     > [!NOTE]
     > The **Page** directive at the top of the file defines the attributes of the Web Forms page. For example, the **MasterPageFile** attribute specifies the path to the master page -in this case, the *Site.Master* page- and the **Inherits** attribute defines the code-behind class for the page to inherit. This class is located in the file determined by the **CodeBehind** attribute.
-    > 
+    >
     > The **asp:Content** control holds the actual content of the page (text, markup and controls) and is mapped to a **asp:ContentPlaceHolder** control on the master page. In this case, the page content will be rendered inside the *MainContent* control defined in the *Site.Master* page.
 6. Expand the **App\_Start** folder and notice the **WebApiConfig.cs** file. Visual Studio included that file in the generated solution because you included Web API when configuring your project with the One ASP.NET template.
 7. Open the **WebApiConfig.cs** file. In the *WebApiConfig* class you will find the configuration associated with Web API, which maps HTTP routes to **Web API controllers**.
@@ -328,9 +327,9 @@ In this task you will use the Internet Explorer **F12 developer tools** to inspe
 
 > [!NOTE]
 > Make sure that **Internet Explorer** is selected in the **Start** button located on the Visual Studio toolbar.
-> 
+>
 > ![Internet Explorer option](one-aspnet-integrating-aspnet-web-forms-mvc-and-web-api/_static/image27.png)
-> 
+>
 > The **F12 developer tools** have a wide set of functionality that is not covered in this hands-on-lab. If you want to learn more about it, refer to [Using the F12 developer tools](https://msdn.microsoft.com/library/ie/bg182326(v=vs.85)).
 
 1. Press **F5** to run the solution.
@@ -403,7 +402,7 @@ When you create a Web API, it is useful to create a help page so that other deve
 
     > [!NOTE]
     > The main content of the page is a table of APIs, grouped by controller. The table entries are generated dynamically, using the **IApiExplorer** interface. If you add or update an API controller, the table will be automatically updated the next time you build the application.
-    > 
+    >
     > The **API** column lists the HTTP method and relative URI. The **Description** column contains information that has been extracted from the method's documentation.
 12. Note that the description you added above the method definition is displayed in the description column.
 
@@ -428,4 +427,3 @@ By completing this hands-on lab you have learned how to:
 - Generate MVC controllers and views from your model classes using ASP.NET Scaffolding
 - Generate Web API controllers, which use features such as Async Programming and data access through Entity Framework
 - Automatically generate Web API Help Pages for your controllers
-

@@ -3,7 +3,6 @@ uid: web-forms/overview/presenting-and-managing-data/model-binding/updating-dele
 title: "Updating, deleting, and creating data with model binding and web forms | Microsoft Docs"
 author: Rick-Anderson
 description: "This tutorial series demonstrates basic aspects of using model binding with an ASP.NET Web Forms project. Model binding makes data interaction more straight-forward."
-ms.author: wpickett
 ms.date: 02/27/2014
 ms.assetid: 602baa94-5a4f-46eb-a717-7a9e539c1db4
 msc.legacyurl: /web-forms/overview/presenting-and-managing-data/model-binding/updating-deleting-and-creating-data
@@ -14,17 +13,17 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This tutorial series demonstrates basic aspects of using model binding with an ASP.NET Web Forms project. Model binding makes data interaction more straight-forward than dealing with data source objects (such as ObjectDataSource or SqlDataSource). This series starts with introductory material and moves to more advanced concepts in later tutorials.
-> 
+>
 > This tutorial shows how to create, update, and delete data with model binding. You will set the following properties:
-> 
+>
 > - DeleteMethod
 > - InsertMethod
 > - UpdateMethod
-> 
+>
 > These properties receive the name of the method that handles the corresponding operation. Within that method, you provide the logic for interacting with the data.
-> 
+>
 > This tutorial builds on the project created in the first [part](retrieving-data.md) of the series.
-> 
+>
 > You can [download](https://go.microsoft.com/fwlink/?LinkId=286116) the complete project in C# or VB. The downloadable code works with either Visual Studio 2012 or Visual Studio 2013. It uses the Visual Studio 2012 template, which is slightly different than the Visual Studio 2013 template shown in this tutorial.
 
 ## What you'll build
@@ -67,7 +66,7 @@ The **TryUpdateModel** method applies the matching data-bound values from the we
 
 The validation attributes that you applied to the FirstName, LastName, and Year properties in the Student class are automatically enforced when updating the data. The DynamicField controls add client and server validators based on the validation attributes. The FirstName and LastName properties are both required. FirstName cannot exceed 20 characters in length, and LastName cannot exceed 40 characters. Year must be a valid value for the AcademicYear enumeration.
 
-If the user violates one of the validation requirements, the update does not proceed. To see the error message, add a ValidationSummary control above the GridView. To display the validation errors from model binding, set the **ShowModelStateErrors** property set to **true**. 
+If the user violates one of the validation requirements, the update does not proceed. To see the error message, add a ValidationSummary control above the GridView. To display the validation errors from model binding, set the **ShowModelStateErrors** property set to **true**.
 
 [!code-aspx[Main](updating-deleting-and-creating-data/samples/sample4.aspx)]
 
@@ -126,4 +125,3 @@ In the next [tutorial](sorting-paging-and-filtering-data.md) in this series, you
 > [!div class="step-by-step"]
 > [Previous](retrieving-data.md)
 > [Next](sorting-paging-and-filtering-data.md)
-

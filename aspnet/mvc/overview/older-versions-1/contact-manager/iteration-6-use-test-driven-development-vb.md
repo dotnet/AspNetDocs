@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/contact-manager/iteration-6-use-test-driven-d
 title: "Iteration #6 – Use test-driven development (VB) | Microsoft Docs"
 author: rick-anderson
 description: "In this sixth iteration, we add new functionality to our application by writing unit tests first and writing code against the unit tests. In this iteration,... (VB)"
-ms.author: tdykstra
 ms.date: 02/20/2009
 ms.assetid: e1fd226f-3f8e-4575-a179-5c75b240333d
 msc.legacyurl: /mvc/overview/older-versions-1/contact-manager/iteration-6-use-test-driven-development-vb
@@ -61,8 +60,8 @@ Second, a "test first" design methodology forces you to write code from the pers
 
 Finally, test-driven development forces you to write unit tests as part of the normal process of writing an application. As a project deadline approaches, testing is typically the first thing that goes out the window. When practicing test-driven development, on the other hand, you are more likely to be virtuous about writing unit tests because test-driven development makes unit tests central to the process of building an application.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > To learn more about test-driven development, I recommend that you read Michael Feathers book **Working Effectively with Legacy Code**.
 
 In this iteration, we add a new feature to our Contact Manager application. We add support for Contact Groups. You can use Contact Groups to organize your contacts into categories such as Business and Friend groups.
@@ -332,4 +331,3 @@ In the next iteration -- the final iteration -- we rewrite our application to ta
 > [!div class="step-by-step"]
 > [Previous](iteration-5-create-unit-tests-vb.md)
 > [Next](iteration-7-add-ajax-functionality-vb.md)
-

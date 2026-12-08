@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/advanced-enterprise-web-deployment/customizin
 title: "Customizing Database Deployments for Multiple Environments | Microsoft Docs"
 author: jrjlee
 description: "This topic describes how to tailor the properties of a database to specific target environments as part of the deployment process. Note: The topic assumes th..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: a172979a-1318-4318-a9c6-4f9560d26267
 msc.legacyurl: /web-forms/overview/deployment/advanced-enterprise-web-deployment/customizing-database-deployments-for-multiple-environments
@@ -14,13 +13,13 @@ msc.type: authoredcontent
 by [Jason Lee](https://github.com/jrjlee)
 
 > This topic describes how to tailor the properties of a database to specific target environments as part of the deployment process.
-> 
+>
 > > [!NOTE]
 > > The topic assumes that you're deploying a Visual Studio 2010 database project using MSBuild.exe and VSDBCMD.exe. For more information on why you might choose this approach, see [Web Deployment in the Enterprise](../web-deployment-in-the-enterprise/web-deployment-in-the-enterprise.md) and [Deploying Database Projects](../web-deployment-in-the-enterprise/deploying-database-projects.md).
-> 
-> 
+>
+>
 > When you deploy a database project to multiple destinations, you'll often want to customize the database deployment properties for each target environment. For example, in test environments you'd typically recreate the database on every deployment, whereas in staging or production environments you'd be a lot more likely to make incremental updates to preserve your data.
-> 
+>
 > In a Visual Studio 2010 database project, deployment settings are contained within a deployment configuration (.sqldeployment) file. This topic will show you how to create environment-specific deployment configuration files and specify the one you want to use as a VSDBCMD parameter.
 
 This topic forms part of a series of tutorials based around the enterprise deployment requirements of a fictional company named Fabrikam, Inc. This tutorial series uses a sample solution&#x2014;the [Contact Manager solution](../web-deployment-in-the-enterprise/the-contact-manager-solution.md)&#x2014;to represent a web application with a realistic level of complexity, including an ASP.NET MVC 3 application, a Windows Communication Foundation (WCF) service, and a database project.
@@ -130,4 +129,3 @@ These articles on MSDN provide more general guidance on database deployment:
 > [!div class="step-by-step"]
 > [Previous](performing-a-what-if-deployment.md)
 > [Next](deploying-database-role-memberships-to-test-environments.md)
-

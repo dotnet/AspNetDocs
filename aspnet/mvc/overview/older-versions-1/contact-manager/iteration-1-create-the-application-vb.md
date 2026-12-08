@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/contact-manager/iteration-1-create-the-applic
 title: "Iteration #1 – Create the Application (VB) | Microsoft Docs"
 author: rick-anderson
 description: "In the first iteration, we create the Contact Manager in the simplest way possible. We add support for basic database operations: Create, Read, Update, and D... (VB)"
-ms.author: tdykstra
 ms.date: 02/20/2009
 ms.assetid: 5b033582-1646-42c2-b20d-7edc8814e970
 msc.legacyurl: /mvc/overview/older-versions-1/contact-manager/iteration-1-create-the-application-vb
@@ -60,8 +59,8 @@ In ASP.NET MVC applications, you must have either Visual Studio 2008 or Visual W
 
 [https://www.asp.net/downloads/essential/](https://www.asp.net/downloads/essential)
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > For ASP.NET MVC applications with Visual Web Developer, you must have Visual Web Developer Service Pack 1 installed. Without Service Pack 1, you cannot create Web Application Projects.
 
 ASP.NET MVC framework. You can download the ASP.NET MVC framework from the following address:
@@ -88,8 +87,8 @@ Make sure that you have .NET Framework 3.5 selected from the dropdown list at th
 
 ASP.NET MVC application, the **Create Unit Test Project** dialog appears. You can use this dialog to indicate that you want to create and add a unit test project to your solution when you create your ASP.NET MVC application. Although we won't be building unit tests in this iteration, you should select the option **Yes, create a unit test project** because we plan to add unit tests in a later iteration. Adding a Test project when you first create a new ASP.NET MVC project is much easier than adding a Test project after the ASP.NET MVC project has been created.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > Because Visual Web Developer does not support Test projects, you do not get the Create Unit Test Project dialog when using Visual Web Developer.
 
 [![Screenshot shows the Create Unit Test Project dialog box.](iteration-1-create-the-application-vb/_static/image2.jpg)](iteration-1-create-the-application-vb/_static/image3.png)
@@ -132,8 +131,8 @@ Create a new database by right-clicking the App\_Data folder in the Solution Exp
 
 After you create the new database, the database appears in the App\_Data folder in the Solution Explorer window. Double-click the ContactManager.mdf file to open the Server Explorer window and connect to the database.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > The Server Explorer window is called the Database Explorer window in the case of Microsoft Visual Web Developer.
 
 You can use the Server Explorer window to create new database objects such as database tables, views, triggers, and stored procedures. Right-click the Tables folder and select the menu option **Add New Table**. The Database Table Designer appears (see Figure 5).
@@ -168,8 +167,8 @@ The ASP.NET MVC application consists of Models, Views, and Controllers. We start
 
 In this tutorial, we use the Microsoft Entity Framework to generate a model class from the database automatically.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > The ASP.NET MVC framework is not tied to the Microsoft Entity Framework in any way. You can use ASP.NET MVC with alternative database access technologies including NHibernate, LINQ to SQL, or ADO.NET.
 
 Follow these steps to create the data model classes:
@@ -348,8 +347,8 @@ When you click the Add button, a new Edit view is generated automatically. The H
 
 If you want to delete contacts then you need to add two Delete() actions to the Home controller class. The first Delete() action displays a delete confirmation form. The second Delete() action performs the actual delete.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > Later, in Iteration #7, we modify the Contact Manager so that it supports a one step Ajax delete.
 
 The two new Delete() methods are contained in Listing 8.
@@ -431,4 +430,3 @@ Finally, and most importantly, the current iteration of the Contact Manager appl
 > [!div class="step-by-step"]
 > [Previous](iteration-7-add-ajax-functionality-cs.md)
 > [Next](iteration-2-make-the-application-look-nice-vb.md)
-

@@ -3,7 +3,6 @@ uid: web-pages/overview/ui-layouts-and-themes/3-creating-a-consistent-look
 title: "Creating a Consistent Layout in ASP.NET Web Pages (Razor) Sites | Microsoft Docs"
 author: Rick-Anderson
 description: "To make it more efficient to create web pages for your site, you can create reusable blocks of content (like headers and footers) for your website, and you c..."
-ms.author: wpickett
 ms.date: 03/10/2014
 ms.assetid: d7bd001b-6db2-4422-9b78-f3d08b743b00
 msc.legacyurl: /web-pages/overview/ui-layouts-and-themes/3-creating-a-consistent-look
@@ -14,27 +13,27 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article explains how you can use layout pages in an ASP.NET Web Pages (Razor) website to create reusable blocks of content (like headers and footers) and to create a consistent look for all the pages in the site.
-> 
-> **What you'll learn:** 
-> 
+>
+> **What you'll learn:**
+>
 > - How to create reusable blocks of content like headers and footers.
 > - How to create a consistent look for all the pages in your site using a layout.
 > - How to pass data at run time to a layout page.
-> 
+>
 > These are the ASP.NET features introduced in the article:
-> 
+>
 > - Content blocks, which are files that contain HTML-formatted content to be inserted in multiple pages.
 > - Layout pages, which are pages that contain HTML-formatted content that can be shared by pages on the website.
 > - The `RenderPage`, `RenderBody`, and `RenderSection` methods, which tell ASP.NET where to insert page elements.
 > - The `PageData` dictionary that lets you share data between content blocks and layout pages.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 3
->   
-> 
+>
+>
 > This tutorial also works with ASP.NET Web Pages 2.
 
 ## About Layout Pages
@@ -213,4 +212,3 @@ The following procedure shows how to pass data from a content page to a layout p
 ## Additional Resources
 
 [Customizing Site-Wide Behavior for ASP.NET Web Pages](https://go.microsoft.com/fwlink/?LinkId=202906)
-

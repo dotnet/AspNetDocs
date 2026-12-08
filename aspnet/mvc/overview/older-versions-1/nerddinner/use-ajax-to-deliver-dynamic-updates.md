@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/nerddinner/use-ajax-to-deliver-dynamic-update
 title: "Use AJAX to Deliver Dynamic Updates | Microsoft Docs"
 author: rick-anderson
 description: "Step 10 implements support for logged-in users to RSVP their interest in attending a dinner, using an Ajax-based approach integrated within the dinner detail..."
-ms.author: tdykstra
 ms.date: 07/27/2010
 ms.assetid: 18700815-8e6c-4489-91af-7ea9dab6529e
 msc.legacyurl: /mvc/overview/older-versions-1/nerddinner/use-ajax-to-deliver-dynamic-updates
@@ -16,9 +15,9 @@ by [Microsoft](https://github.com/microsoft)
 [Download PDF](http://aspnetmvcbook.s3.amazonaws.com/aspnetmvc-nerdinner_v1.pdf)
 
 > This is step 10 of a free ["NerdDinner" application tutorial](introducing-the-nerddinner-tutorial.md) that walks-through how to build a small, but complete, web application using ASP.NET MVC 1.
-> 
+>
 > Step 10 implements support for logged-in users to RSVP their interest in attending a dinner, using an Ajax-based approach integrated within the dinner details page.
-> 
+>
 > If you are using ASP.NET MVC 3, we recommend you follow the [Getting Started With MVC 3](../../older-versions/getting-started-with-aspnet-mvc3/cs/intro-to-aspnet-mvc-3.md) or [MVC Music Store](../../older-versions/mvc-music-store/mvc-music-store-part-1.md) tutorials.
 
 ## NerdDinner Step 10: AJAX Enabling RSVPs Accepts
@@ -144,4 +143,3 @@ Let's now look at how we can use AJAX even further and add interactive mapping s
 > [!div class="step-by-step"]
 > [Previous](secure-applications-using-authentication-and-authorization.md)
 > [Next](use-ajax-to-implement-mapping-scenarios.md)
-

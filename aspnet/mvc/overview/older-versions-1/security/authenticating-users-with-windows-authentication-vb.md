@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/security/authenticating-users-with-windows-au
 title: "Authenticating Users with Windows Authentication (VB) | Microsoft Docs"
 author: rick-anderson
 description: "Learn how to use Windows authentication in the context of an MVC application. You learn how to enable Windows authentication within your application's web co... (VB)"
-ms.author: tdykstra
 ms.date: 01/27/2009
 ms.assetid: 532fa051-7d5c-4d6d-87f6-339ce4b84c44
 msc.legacyurl: /mvc/overview/older-versions-1/security/authenticating-users-with-windows-authentication-vb
@@ -39,8 +38,8 @@ For a production web application, on the hand, you use IIS as your web server. I
 
 - Basic Authentication – Defined as part of the HTTP 1.0 protocol. Sends user names and passwords in clear text (Base64 encoded) across the Internet. - Digest Authentication – Sends a hash of a password, instead of the password itself, across the internet. - Integrated Windows (NTLM) Authentication – The best type of authentication to use in intranet environments using windows. - Certificate Authentication – Enables authentication using a client-side certificate. The certificate maps to a Windows user account.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > For a more detailed overview of these different types of authentication, see [https://msdn.microsoft.com/library/aa292114(VS.71).aspx](https://msdn.microsoft.com/library/aa292114(VS.71).aspx).
 
 You can use Internet Information Services Manager to enable a particular type of authentication. Be aware that all types of authentication are not available in the case of every operating system. Furthermore, if you are using IIS 7.0 with Windows Vista, you will need to enable the different types of Windows authentication before they appear in the Internet Information Services Manager. Open **Control Panel, Programs, Programs and Features, Turn Windows features on or off**, and expand the Internet Information Services node (see Figure 2).
@@ -83,4 +82,3 @@ This tutorial explained how you can use Windows authentication in the context of
 > [!div class="step-by-step"]
 > [Previous](authenticating-users-with-forms-authentication-vb.md)
 > [Next](preventing-javascript-injection-attacks-vb.md)
-

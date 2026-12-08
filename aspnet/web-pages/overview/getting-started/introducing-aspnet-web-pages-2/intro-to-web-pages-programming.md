@@ -3,7 +3,6 @@ uid: web-pages/overview/getting-started/introducing-aspnet-web-pages-2/intro-to-
 title: Introducing ASP.NET Web Pages - Programming Basics | Microsoft Docs
 author: Rick-Anderson
 description: "This tutorial gives you an overview of how to program in ASP.NET Web Pages with Razor syntax. What you'll learn: The basic 'Razor' syntax that you use for pr..."
-ms.author: wpickett
 ms.date: 06/17/2015
 ms.assetid: 7526ed45-a97d-4e8a-8301-01324ef0eff9
 msc.legacyurl: /web-pages/overview/getting-started/introducing-aspnet-web-pages-2/intro-to-web-pages-programming
@@ -14,18 +13,18 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This tutorial gives you an overview of how to program in ASP.NET Web Pages with Razor syntax.
-> 
+>
 > What you'll learn:
-> 
+>
 > - The basic "Razor" syntax that you use for programming in ASP.NET Web Pages.
 > - Some basic C#, which is the programming language you'll use.
 > - Some fundamental programming concepts for Web Pages.
 > - How to install packages (components that contain prebuilt code) to use with your site.
 > - How to use *helpers* to perform common programming tasks.
->   
-> 
+>
+>
 > Features/technologies discussed:
-> 
+>
 > - NuGet and the package manager.
 > - The `Gravatar` helper.
 
@@ -108,14 +107,14 @@ Look at the source in the browser.
 
 As you expect from your experience in the previous tutorial, none of the Razor code is in the page. All you see are the actual display values. When you run a page, you're actually making a request to the web server that's built into WebMatrix. When the request is received, ASP.NET resolves all the values and expressions and renders their values into the page. It then sends the page to the browser.
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **Razor and C#**
-> 
+>
 > Up to now we've said that you're working with Razor syntax. That's true, but it's not the complete story. The actual programming language you're using is called *C#*. C# was created by Microsoft over a decade ago and has become one of the primary programming languages for creating Windows apps. All the rules you've seen about how to name a variable and how to create statements and so on are actually all rules of the C# language.
-> 
+>
 > Razor refers more specifically to the small set of conventions for how you embed this code into a page. For example, the convention of using @ to mark code in the page and using @{ } to embed a code block is the Razor aspect of a page. Helpers are also considered to be part of Razor. Razor syntax is used in more places than just in ASP.NET Web Pages. (For example, it's used in ASP.NET MVC views as well.)
-> 
+>
 > We mention this because if you look for information about programming ASP.NET Web Pages, you'll find lots of references to Razor. However, a lot of those references don't apply to what you're doing and might therefore be confusing. And in fact, many of your programming questions are really going to be about either working with C# or working with ASP.NET. So if you look specifically for information about Razor, you might not find the answers you need.
 
 ## Adding Some Conditional Logic
@@ -216,10 +215,10 @@ The test itself looks at the QueryString property of the Request object. If the 
 
 There's a trick here, as you can see. Like the name says, the query string is a string. However, you can only test for true and false if the value you're testing is a Boolean (true/false) value. Before you can test the value of the show variable in the query string, you have to convert it to a Boolean value. That's what the AsBool method does — it takes a string as input and converts it to a Boolean value. Clearly, if the string is "true", the AsBool method converts that value to true. If the value of the string is anything else, AsBool returns false.
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **Data Types and As() Methods**
-> 
+>
 > We've only said so far that when you create a variable, you use the keyword var. That's not the entire story, though. In order to manipulate values — to add numbers, or concatenate strings, or compare dates, or test for true/false — C# has to work with an appropriate internal representation of the value. C# can *usually* figure out what that representation should be (that is, what *type* the data is) based on what you're doing with the values. Now and then, though, it can't do that. If not, you have to help out by explicitly indicating how C# should represent the data. The AsBool method does that — it tells C# that a string value of "true" or "false" should be treated as a Boolean value. Similar methods exist to represent strings as other types as well, like AsInt (treat as an integer), AsDateTime (treat as a date/time), AsFloat (treat as a floating-point number), and so on. When you use these As( ) methods, if C# can't represent the string value as requested, you'll see an error.
 
 In the markup of the page, remove or comment out this element (here it's shown commented out):
@@ -349,4 +348,3 @@ The next tutorial introduces you to working with a database. In that tutorial, y
 > [!div class="step-by-step"]
 > [Previous](getting-started.md)
 > [Next](displaying-data.md)
-

@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/configuring-team-foundation-server-for-web-de
 title: "Configuring Team Foundation Server for Web Deployment | Microsoft Docs"
 author: jrjlee
 description: "This tutorial will show you how to configure Team Foundation Server (TFS) 2010 to build solutions and deploy web content to various target environments. This..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: ff55233a-e795-4007-a4fc-861fe1bb590b
 msc.legacyurl: /web-forms/overview/deployment/configuring-team-foundation-server-for-web-deployment/configuring-team-foundation-server-for-web-deployment
@@ -14,13 +13,13 @@ msc.type: authoredcontent
 by [Jason Lee](https://github.com/jrjlee)
 
 > This tutorial will show you how to configure Team Foundation Server (TFS) 2010 to build solutions and deploy web content to various target environments. This includes continuous integration (CI) scenarios, where you deploy content automatically every time a developer makes a change. It can also include manual trigger scenarios, where an administrator may want to trigger deployment of a specific build to a staging environment once the build has been verified and validated in the test environment. The topics in this tutorial will guide you through the entire configuration process, including:
-> 
+>
 > - How to create a new team project in TFS.
 > - How to add content to source control.
 > - How to configure a build server to support CI and deployment.
 > - How to create a build definition that includes deployment logic.
 > - How to configure permissions for automated deployment.
-> 
+>
 > For an Italian translation of these tutorials, visit [http://www.lucamorelli.it](http://www.lucamorelli.it).
 
 This tutorial assumes that you have installed TFS 2010 and created a team project collection as part of the initial configuration process. The [Team Foundation Installation Guide for Visual Studio 2010](https://go.microsoft.com/?linkid=9805132) provides comprehensive guidance on these tasks.
@@ -67,4 +66,3 @@ This forms part of a series of five tutorials on enterprise-scale web deployment
 
 > [!div class="step-by-step"]
 > [Next](creating-a-team-project-in-tfs.md)
-
