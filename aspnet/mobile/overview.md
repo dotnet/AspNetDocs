@@ -3,7 +3,6 @@ uid: mobile/overview
 title: "Mobile Apps & Sites with ASP.NET | Microsoft Docs"
 author: rick-anderson
 description: "Learn how ASP.NET makes it easy to build mobile Web applications"
-ms.author: tdykstra
 ms.date: 01/28/2011
 ms.assetid: 1febce65-cdd4-47da-bdb5-1e6022ccd20a
 msc.legacyurl: /mobile
@@ -37,9 +36,9 @@ Use Azure Mobile Services to send push notifications to a mobile device.
 
 ## Develop Mobile Sites
 
-### [Deploy an Mobile-Friendly ASP.NET MVC 5 Web Application on Windows Azure Web Sites](/azure/app-service-web/web-sites-dotnet-deploy-aspnet-mvc-mobile-app)
+### [Deploy an ASP.NET app with Azure SQL database to Azure](/azure/app-service/app-service-web-tutorial-dotnet-sqldatabase)
 
-This tutorial will teach you the basics of how to deploy an MVC 5 application to a Windows Azure web site and create mobile-friendly views using responsive Bootstrap design.
+This tutorial shows you how to deploy a data-driven ASP.NET app in App Service and connect it to Azure SQL Database.
 
 ### [Add mobile pages to your ASP.NET Web Forms / MVC application](../whitepapers/add-mobile-pages-to-your-aspnet-web-forms-mvc-application.md)
 
@@ -56,4 +55,3 @@ In this talk presented at the Microsoft MIX conference, Scott Hanselman discusse
 ### [Develop iPhone applications with ASP.NET](https://www.componentsource.com/product/componentone-studio-for-iphone)
 
 ComponentOne Studio for iPhone is a suite of ASP.NET controls that mimic the look and feel of the iPhone and iPod touch user interfaces when rendered in Mobile Safari.
-
