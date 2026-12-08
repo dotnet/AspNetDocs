@@ -18,7 +18,7 @@ by [Scott Mitchell](https://twitter.com/ScottOnWriting)
 
 [Download Code](https://download.microsoft.com/download/2/F/7/2F705A34-F9DE-4112-BBDE-60098089645E/ASPNET_Security_Tutorial_02_CS.zip) or [Download PDF](https://download.microsoft.com/download/2/F/7/2F705A34-F9DE-4112-BBDE-60098089645E/aspnet_tutorial02_FormsAuth_cs.pdf)
 
-> This tutorial look at implementing forms authentication. The web application you start constructing in this tutorial will continue to be built upon in subsequent tutorials, as the series moves from simple forms authentication to membership and roles. For more information on this topic, see the video [Using Basic Forms Authentication in ASP.NET](../../../videos/authentication/using-basic-forms-authentication-in-aspnet.md).
+> This tutorial looks at implementing forms authentication. The web application you start constructing in this tutorial will continue to be built upon in subsequent tutorials, as the series moves from simple forms authentication to membership and roles. For more information on this topic, see the video [Using Basic Forms Authentication in ASP.NET](../../../videos/authentication/using-basic-forms-authentication-in-aspnet.md).
 
 ## Introduction
 
