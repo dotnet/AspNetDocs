@@ -1,9 +1,7 @@
 ---
 uid: web-forms/overview/older-versions-getting-started/deployment-to-a-hosting-provider/deployment-to-a-hosting-provider-web-config-file-transformations-3-of-12
 title: "Deploying an ASP.NET Web Application with SQL Server Compact using Visual Studio or Visual Web Developer: Web.Config File Transformations - 3 of 12 | Microsoft Docs"
-author: tdykstra
 description: "This series of tutorials shows you how to deploy (publish) an ASP.NET web application project that includes a SQL Server Compact database by using Visual Stu... (3 of 12)"
-ms.author: wpickett
 ms.date: 11/17/2011
 ms.assetid: 2b0df3d9-450b-4ea6-b315-4c9650722cad
 msc.legacyurl: /web-forms/overview/older-versions-getting-started/deployment-to-a-hosting-provider/deployment-to-a-hosting-provider-web-config-file-transformations-3-of-12
@@ -17,7 +15,7 @@ by [Tom Dykstra](https://github.com/tdykstra)
 [Download Starter Project](https://code.msdn.microsoft.com/Deploying-an-ASPNET-Web-4e31366b)
 
 > This series of tutorials shows you how to deploy (publish) an ASP.NET web application project that includes a SQL Server Compact database by using Visual Studio 2012 RC or Visual Studio Express 2012 RC for Web. You can also use Visual Studio 2010 if you install the Web Publish Update. For an introduction to the series, see [the first tutorial in the series](deployment-to-a-hosting-provider-introduction-1-of-12.md).
-> 
+>
 > For a tutorial that shows deployment features introduced after the RC release of Visual Studio 2012, shows how to deploy SQL Server editions other than SQL Server Compact, and shows how to deploy to Azure App Service Web Apps, see [ASP.NET Web Deployment using Visual Studio](../../deployment/visual-studio-web-deployment/introduction.md).
 
 ## Overview
@@ -86,8 +84,8 @@ The `Transform` attribute value of "Insert" causes this `location` element to be
 
 You don't have to restrict error log access in the test environment, so you don't have to add this code to the *Web.Test.config* file.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > **Security Note** Never display error details to the public in a production application, or store that information in a public location. Attackers can use error information to discover vulnerabilities in a site. If you use ELMAH in your own application, be sure to investigate ways in which ELMAH can be configured to minimize security risks. The ELMAH example in this tutorial should not be considered a recommended configuration. It is an example that was chosen in order to illustrate how to handle a folder that the application must be able to create files in.
 
 ## Setting an Environment Indicator
@@ -141,4 +139,3 @@ For more information about topics covered by this tutorial, see the Web.config t
 > [!div class="step-by-step"]
 > [Previous](deployment-to-a-hosting-provider-deploying-sql-server-compact-databases-2-of-12.md)
 > [Next](deployment-to-a-hosting-provider-configuring-project-properties-4-of-12.md)
-

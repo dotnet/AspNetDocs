@@ -3,7 +3,6 @@ uid: web-pages/overview/api-reference/asp-net-web-pages-api-reference
 title: "ASP.NET Web Pages (Razor) API Quick Reference | Microsoft Docs"
 author: Rick-Anderson
 description: "This page contains a list with brief examples of the most commonly used objects, properties, and methods for programming ASP.NET Web Pages with Razor syntax."
-ms.author: wpickett
 ms.date: 02/10/2014
 ms.assetid: 4001cb9b-3bfd-4ace-8a89-1561d8421e2c
 msc.legacyurl: /web-pages/overview/api-reference/asp-net-web-pages-api-reference
@@ -15,17 +14,17 @@ ms.custom: sfi-ropc-nochange
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This page contains a list with brief examples of the most commonly used objects, properties, and methods for programming ASP.NET Web Pages with Razor syntax.
-> 
+>
 > Descriptions marked with "(v2)" were introduced in ASP.NET Web Pages version 2.
-> 
+>
 > For API reference documentation, see the [ASP.NET Web Pages Reference Documentation](https://go.microsoft.com/fwlink/?LinkId=208659) on MSDN.
-> 
+>
 > ## Software versions
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 3
->   
-> 
+>
+>
 > This tutorial also works with ASP.NET Web Pages 2 and ASP.NET Web Pages 1.0 (except for features marked v2).
 
 This page contains reference information for the following:
@@ -122,7 +121,7 @@ Contains data shared between the page, layout pages, and partial pages in the cu
 
 [!code-csharp[Main](asp-net-web-pages-api-reference/samples/sample14.cs)]
 
-### `RenderPage(path, values)`  
+### `RenderPage(path, values)`
 `RenderPage(path[,param1 [, param2]])`
 
 Renders a content page using the specified path and optional extra data. You can get the values of the extra parameters from `PageData` by position (example 1) or key (example 2).
@@ -159,7 +158,7 @@ Gets data that was specified in the URL query string. `Request[key]` checks both
 
 [!code-csharp[Main](asp-net-web-pages-api-reference/samples/sample20.cs)]
 
-### `Request.Unvalidated(key)`  
+### `Request.Unvalidated(key)`
 `Request.Unvalidated().QueryString|Form|Cookies|Headers[key]`
 
 Selectively disables request validation for a form element, query-string value, cookie, or header value. Request validation is enabled by default and prevents users from posting markup or other potentially dangerous content.
@@ -268,7 +267,7 @@ Confirms an account using the account confirmation token.
 
 [!code-csharp[Main](asp-net-web-pages-api-reference/samples/sample38.cs)]
 
-### `WebSecurity.CreateAccount(userName, password`  
+### `WebSecurity.CreateAccount(userName, password`
  `[, requireConfirmationToken = true|false])`
 
 Creates a new user account with the specified user name and password. To require a confirmation token, pass true for *requireConfirmationToken.*
@@ -287,7 +286,7 @@ Gets the name for the currently logged-in user.
 
 [!code-csharp[Main](asp-net-web-pages-api-reference/samples/sample41.cs)]
 
-### `WebSecurity.GeneratePasswordResetToken(username`  
+### `WebSecurity.GeneratePasswordResetToken(username`
  `[, tokenExpirationInMinutesFromNow])`
 
 Generates a password-reset token that can be sent in email to a user so that the user can reset the password.
@@ -342,7 +341,7 @@ If the current user is not a member of one of the specified roles, sets the HTTP
 
 [!code-html[Main](asp-net-web-pages-api-reference/samples/sample50.html)]
 
-### `WebSecurity.RequireUser(userId)`  
+### `WebSecurity.RequireUser(userId)`
 `WebSecurity.RequireUser(userName)`
 
 If the current user is not the user specified by *username*, sets the HTTP status to 401 (Unauthorized).
@@ -370,7 +369,7 @@ Returns the identity column from the most recently inserted row.
 
 [!code-sql[Main](asp-net-web-pages-api-reference/samples/sample54.sql)]
 
-### `Database.Open(filename)`  
+### `Database.Open(filename)`
 `Database.Open(connectionStringName)`
 
 Opens either the specified database file or the database specified using a named connection string from the *Web.config* file.
@@ -442,29 +441,29 @@ Adds a legend to a chart.
 
 [!code-cshtml[Main](asp-net-web-pages-api-reference/samples/sample66.cshtml)]
 
-### `Chart.AddSeries([name] [, chartType] [, chartArea]`  
- `[, axisLabel] [, legend] [, markerStep] [, xValue]`  
+### `Chart.AddSeries([name] [, chartType] [, chartArea]`
+ `[, axisLabel] [, legend] [, markerStep] [, xValue]`
  `[, xField] [, yValues] [, yFields] [, options])`
 
 Adds a series of values to the chart.
 
 [!code-cshtml[Main](asp-net-web-pages-api-reference/samples/sample67.cshtml)]
 
-### `Crypto.Hash(string [, algorithm])`  
+### `Crypto.Hash(string [, algorithm])`
 `Crypto.Hash(bytes [, algorithm])`
 
 Returns a hash for the specified data. The default algorithm is `sha256`.
 
 [!code-html[Main](asp-net-web-pages-api-reference/samples/sample68.html)]
 
-### `Facebook.LikeButton(href [, buttonLayout] [, showFaces] [, width] [, height]`   
+### `Facebook.LikeButton(href [, buttonLayout] [, showFaces] [, width] [, height]`
  `[, action] [, font] [, colorScheme] [, refLabel])`
 
 Lets Facebook users make a connection to pages.
 
 [!code-javascript[Main](asp-net-web-pages-api-reference/samples/sample69.js)]
 
-### `FileUpload.GetHtml([initialNumberOfFiles] [, allowMoreFilesToBeAdded]`  
+### `FileUpload.GetHtml([initialNumberOfFiles] [, allowMoreFilesToBeAdded]`
  `[, includeFormTag] [, addText] [, uploadText])`
 
 Renders UI for uploading files.
@@ -477,7 +476,7 @@ Renders the specified Xbox gamer tag.
 
 [!code-javascript[Main](asp-net-web-pages-api-reference/samples/sample71.js)]
 
-### `Gravatar.GetHtml(email [, imageSize] [, defaultImage] [, rating]`  
+### `Gravatar.GetHtml(email [, imageSize] [, defaultImage] [, rating]`
  `[, imageExtension] [, attributes])`
 
 Renders the Gravatar image for the specified email address.
@@ -496,7 +495,7 @@ Converts a JSON-encoded input string to a data object that you can iterate over 
 
 [!code-csharp[Main](asp-net-web-pages-api-reference/samples/sample74.cs)]
 
-### `LinkShare.GetHtml(pageTitle[, pageLinkBack] [, twitterUserName]`  
+### `LinkShare.GetHtml(pageTitle[, pageLinkBack] [, twitterUserName]`
  `[, additionalTweetText] [, linkSites])`
 
 Renders social networking links using the specified title and optional URL.
@@ -533,7 +532,7 @@ Renders the reCAPTCHA verification test.
 
 [!code-css[Main](asp-net-web-pages-api-reference/samples/sample80.css)]
 
-### `ReCaptcha.PublicKey`  
+### `ReCaptcha.PublicKey`
  `ReCaptcha.PrivateKey`
 
 Sets public and private keys for the reCAPTCHA service. Normally you set these properties in the *\_AppStart* page.
@@ -636,7 +635,7 @@ Adds the specified text to the image.
 
 [!code-csharp[Main](asp-net-web-pages-api-reference/samples/sample97.cs)]
 
-### `WebImage.FlipHorizontal()`  
+### `WebImage.FlipHorizontal()`
 `WebImage.FlipVertical()`
 
 Flips the image horizontally or vertically.
@@ -655,7 +654,7 @@ Resizes an the image.
 
 [!code-css[Main](asp-net-web-pages-api-reference/samples/sample100.css)]
 
-### `WebImage.RotateLeft()`  
+### `WebImage.RotateLeft()`
 `WebImage.RotateRight()`
 
 Rotates the image to the left or the right.
@@ -674,7 +673,7 @@ Sets the password for the SMTP server. Normally you set this property in the *\_
 
 [!code-csharp[Main](asp-net-web-pages-api-reference/samples/sample103.cs)]
 
-### `WebMail.Send(to, subject, body [, from] [, cc] [, filesToAttach] [, isBodyHtml]`  
+### `WebMail.Send(to, subject, body [, from] [, cc] [, filesToAttach] [, isBodyHtml]`
  `[, additionalHeaders])`
 
 Sends an email message.
@@ -744,18 +743,17 @@ Sets the user name for the SMTP server. Normally you should set this property in
 
 [!code-html[Main](asp-net-web-pages-api-reference/samples/sample114.html)]
 
-### `Validator.DateTime ([error message])`  
-`Validator.Decimal([error message])`  
-`Validator.EqualsTo(otherField,[error message])`  
-`Validator.Float([error message])`  
-`Validator.Integer([error message])`  
-`Validator.Range(min,max [, error message])`  
-`Validator.RegEx(pattern[, error message])`  
-`Validator.Required([error message])`  
-`Validator.StringLength(length)`  
+### `Validator.DateTime ([error message])`
+`Validator.Decimal([error message])`
+`Validator.EqualsTo(otherField,[error message])`
+`Validator.Float([error message])`
+`Validator.Integer([error message])`
+`Validator.Range(min,max [, error message])`
+`Validator.RegEx(pattern[, error message])`
+`Validator.Required([error message])`
+`Validator.StringLength(length)`
 `Validator.Url([error message])`
 
 (v2) Specifies a validation test when you use the `Validation.Add` method.
 
 [!code-javascript[Main](asp-net-web-pages-api-reference/samples/sample115.js)]
-

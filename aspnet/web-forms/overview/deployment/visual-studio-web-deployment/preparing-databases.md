@@ -1,9 +1,7 @@
 ---
 uid: web-forms/overview/deployment/visual-studio-web-deployment/preparing-databases
 title: "ASP.NET Web Deployment using Visual Studio: Preparing for Database Deployment | Microsoft Docs"
-author: tdykstra
 description: "This tutorial series shows you how to deploy (publish) an ASP.NET web application to Azure App Service Web Apps or a third-party hosting provider, by usin..."
-ms.author: wpickett
 ms.date: 02/15/2013
 ms.assetid: ae4def81-fa37-4883-a13e-d9896cbf6c36
 msc.legacyurl: /web-forms/overview/deployment/visual-studio-web-deployment/preparing-databases
@@ -123,9 +121,9 @@ The project is now ready to deploy the *ContosoUniversity* database. After you d
 
 > [!NOTE]
 > Adding code to the `Seed` method is one of many ways that you can insert fixed data into the database. An alternative is to add code to the `Up` and `Down` methods of each migration class. The `Up` and `Down` methods contain code that implements database changes. You'll see examples of them in the [Deploying a Database Update](deploying-a-database-update.md) tutorial.
-> 
+>
 > You can also write code that executes SQL statements by using the `Sql` method. For example, if you were adding a Budget column to the Department table and wanted to initialize all department budgets to $1,000.00 as part of a migration, you could add the following line of code to the `Up` method for that migration:
-> 
+>
 > `Sql("UPDATE Department SET Budget = 1000");`
 
 ## Create scripts for membership database deployment
@@ -222,4 +220,3 @@ For more information on NuGet, see [Manage Project Libraries with NuGet](https:/
 > [!div class="step-by-step"]
 > [Previous](introduction.md)
 > [Next](web-config-transformations.md)
-

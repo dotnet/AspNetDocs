@@ -3,7 +3,6 @@ uid: web-forms/overview/older-versions-security/introduction/an-overview-of-form
 title: "An Overview of Forms Authentication (C#) | Microsoft Docs"
 author: rick-anderson
 description: "Creating Custom Routes"
-ms.author: wpickett
 ms.date: 01/14/2008
 ms.assetid: de2d65b9-aadc-42ba-abe1-4e87e66521a0
 msc.legacyurl: /web-forms/overview/older-versions-security/introduction/an-overview-of-forms-authentication-cs
@@ -19,7 +18,7 @@ by [Scott Mitchell](https://twitter.com/ScottOnWriting)
 [Download Code](https://download.microsoft.com/download/2/F/7/2F705A34-F9DE-4112-BBDE-60098089645E/ASPNET_Security_Tutorial_02_CS.zip) or [Download PDF](https://download.microsoft.com/download/2/F/7/2F705A34-F9DE-4112-BBDE-60098089645E/aspnet_tutorial02_FormsAuth_cs.pdf)
 
 > In this tutorial we will turn from mere discussion to implementation; in particular, we will look at implementing forms authentication. The web application we start constructing in this tutorial will continue to be built upon in subsequent tutorials, as we move from simple forms authentication to membership and roles.
-> 
+>
 > Please see this video for more information on this topic: [Using Basic Forms Authentication in ASP.NET](../../../videos/authentication/using-basic-forms-authentication-in-aspnet.md).
 
 ## Introduction
@@ -426,4 +425,3 @@ This tutorial series was reviewed by many helpful reviewers. Lead reviewer for t
 > [!div class="step-by-step"]
 > [Previous](security-basics-and-asp-net-support-cs.md)
 > [Next](forms-authentication-configuration-and-advanced-topics-cs.md)
-

@@ -3,7 +3,6 @@ uid: web-api/overview/odata-support-in-aspnet-web-api/odata-v3/working-with-enti
 title: "Supporting Entity Relations in OData v3 with Web API 2 | Microsoft Docs"
 author: rick-anderson
 description: "The majority of data sets define relations between entities: Customers have orders; books have authors; products have suppliers, etc."
-ms.author: tdykstra
 ms.date: 02/26/2014
 ms.assetid: 1e4c2eb4-b6cf-42ff-8a65-4d71ddca0394
 msc.legacyurl: /web-api/overview/odata-support-in-aspnet-web-api/odata-v3/working-with-entity-relations
@@ -16,12 +15,12 @@ by Mike Wasson
 [Download Completed Project](https://code.msdn.microsoft.com/ASPNET-Web-API-OData-cecdb524)
 
 > Most data sets define relations between entities: Customers have orders; books have authors; products have suppliers. Using OData, clients can navigate over entity relations. Given a product, you can find the supplier. You can also create or remove relationships. For example, you can set the supplier for a product.
-> 
+>
 > This tutorial shows how to support these operations in ASP.NET Web API. The tutorial builds on the tutorial [Creating an OData v3 Endpoint with Web API 2](creating-an-odata-endpoint.md).
-> 
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - Web API 2
 > - OData Version 3
 > - Entity Framework 6
@@ -107,4 +106,3 @@ This request removes order 1 from customer 1. In this case, the DeleteLink metho
 [!code-csharp[Main](working-with-entity-relations/samples/sample13.cs)]
 
 The *relatedKey* parameter gives the key for the related entity. So in your `DeleteLink` method, look up the primary entity by the *key* parameter, find the related entity by the *relatedKey* parameter, and then remove the association. Depending on your data model, you might need to implement both versions of `DeleteLink`. Web API will call the correct version based on the request URI.
-

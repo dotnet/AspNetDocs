@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/controllers-and-routing/creating-custom-route
 title: "Creating Custom Routes (VB) | Microsoft Docs"
 author: rick-anderson
 description: "Learn how to add custom routes to an ASP.NET MVC application. In this tutorial, you learn how to modify the default route table in the Global.asax file. (VB)"
-ms.author: tdykstra
 ms.date: 02/16/2009
 ms.assetid: 6ac5758b-6199-42af-adcb-21954b864951
 msc.legacyurl: /mvc/overview/older-versions-1/controllers-and-routing/creating-custom-routes-vb
@@ -64,4 +63,3 @@ The goal of this tutorial was to demonstrate how you can create a custom route. 
 > [!div class="step-by-step"]
 > [Previous](asp-net-mvc-controller-overview-vb.md)
 > [Next](creating-a-route-constraint-vb.md)
-

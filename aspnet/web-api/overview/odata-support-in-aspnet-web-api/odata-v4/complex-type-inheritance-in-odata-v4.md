@@ -3,7 +3,6 @@ uid: web-api/overview/odata-support-in-aspnet-web-api/odata-v4/complex-type-inhe
 title: "Complex Type Inheritance in OData v4 with ASP.NET Web API | Microsoft Docs"
 author: rick-anderson
 description: "According to the OData v4 specification, a complex type can inherit from another complex type. (A complex type is a structured type without a key.) Web API..."
-ms.author: tdykstra
 ms.date: 09/16/2014
 ms.assetid: a00d3600-9c2a-41bc-9460-06cc527904e2
 msc.legacyurl: /web-api/overview/odata-support-in-aspnet-web-api/odata-v4/complex-type-inheritance-in-odata-v4
@@ -14,12 +13,12 @@ msc.type: authoredcontent
 by [Microsoft](https://github.com/microsoft)
 
 > According to the OData v4 [specification](https://www.odata.org/documentation/), a complex type can inherit from another complex type. (A *complex* type is a structured type without a key.) Web API OData 5.3 supports complex type inheritance.
-> 
-> This topic shows how to build an entity data model (EDM) with complex inheritance types. 
-> 
+>
+> This topic shows how to build an entity data model (EDM) with complex inheritance types.
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - Web API OData 5.3
 > - OData v4
 
@@ -68,4 +67,3 @@ Casting on complex types is now supported. For example, the following query cast
 Here's the response payload:
 
 [!code-console[Main](complex-type-inheritance-in-odata-v4/samples/sample6.cmd)]
-

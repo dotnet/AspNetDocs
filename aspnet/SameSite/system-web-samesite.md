@@ -2,7 +2,6 @@
 title: Work with SameSite cookies in ASP.NET
 author: rick-anderson
 description: Learn how to use to SameSite cookies in ASP.NET
-ms.author: tdykstra
 ms.date: 2/15/2019
 uid: samesite/system-web-samesite
 ---
@@ -52,7 +51,7 @@ ASP.Net also issues four specific cookies of its own for these features: Anonymo
   <roleManager cookieRequireSSL="false" /> <!-- No config attribute for SameSite -->
  <system.web>
 <configuration>
-```  
+```
 
 **Note**: 'Unspecified' is only available to `system.web/httpCookies@sameSite` at the moment. We hope to add similar syntax to the previously shown cookieSameSite attributes in future updates. Setting `(SameSiteMode)(-1)` in code still works on instances of these cookies.*
 
@@ -286,17 +285,17 @@ You can revert the updated sameSite behavior in .NET Framework apps to its previ
 Update *web.config* to include the following configuration settings:
 
 ```xml
-<configuration> 
+<configuration>
   <appSettings>
     <add key="aspnet:SuppressSameSiteNone" value="true" />
   </appSettings>
- 
-  <system.web> 
-    <authentication> 
-      <forms cookieSameSite="None" /> 
-    </authentication> 
-    <sessionState cookieSameSite="None" /> 
-  </system.web> 
+
+  <system.web>
+    <authentication>
+      <forms cookieSameSite="None" />
+    </authentication>
+    <sessionState cookieSameSite="None" />
+  </system.web>
 </configuration>
 ```
 
@@ -310,4 +309,3 @@ Update *web.config* to include the following configuration settings:
 * [.NET SameSite Patches](/aspnet/samesite/kbs-samesite)
 * [Azure Web Applications Same Site Information](https://azure.microsoft.com/updates/app-service-samesite-cookie-update/)
 * [Azure ActiveDirectory Same Site Information](/azure/active-directory/develop/howto-handle-samesite-cookie-changes-chrome-browser)
-

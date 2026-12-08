@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/mvc-music-store/mvc-music-store-part-6
 title: "Part 6: Using Data Annotations for Model Validation | Microsoft Docs"
 author: jongalloway
 description: This tutorial series details all of the steps taken to build the ASP.NET MVC Music Store sample application. Part 6 covers Using Data Annotations for Model V...
-ms.author: tdykstra
 ms.date: 04/21/2011
 ms.assetid: b3193d33-2d0b-4d98-9712-58bd897c62ec
 msc.legacyurl: /mvc/overview/older-versions/mvc-music-store/mvc-music-store-part-6
@@ -13,10 +12,10 @@ msc.type: authoredcontent
 
 by [Jon Galloway](https://github.com/jongalloway)
 
-> The MVC Music Store is a tutorial application that introduces and explains step-by-step how to use ASP.NET MVC and Visual Studio for web development.  
->   
-> The MVC Music Store is a lightweight sample store implementation which sells music albums online, and implements basic site administration, user sign-in, and shopping cart functionality.  
->   
+> The MVC Music Store is a tutorial application that introduces and explains step-by-step how to use ASP.NET MVC and Visual Studio for web development.
+>
+> The MVC Music Store is a lightweight sample store implementation which sells music albums online, and implements basic site administration, user sign-in, and shopping cart functionality.
+>
 > This tutorial series details all of the steps taken to build the ASP.NET MVC Music Store sample application. Part 6 covers Using Data Annotations for Model Validation.
 
 We have a major issue with our Create and Edit forms: they're not doing any validation. We can do things like leave required fields blank or type letters in the Price field, and the first error we'll see is from the database.
@@ -73,4 +72,3 @@ Typing a single letter in the Title field satisfies the validation requirements,
 > [!div class="step-by-step"]
 > [Previous](mvc-music-store-part-5.md)
 > [Next](mvc-music-store-part-7.md)
-

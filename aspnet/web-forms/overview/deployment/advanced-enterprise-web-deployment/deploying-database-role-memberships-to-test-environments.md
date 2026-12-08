@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/advanced-enterprise-web-deployment/deploying-
 title: "Deploying Database Role Memberships to Test Environments | Microsoft Docs"
 author: jrjlee
 description: "This topic describes how to add user accounts to database roles as part of a solution deployment to a test environment. When you deploy a solution containing..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: 9b2af539-7ad9-47aa-b66e-873bd9906e79
 msc.legacyurl: /web-forms/overview/deployment/advanced-enterprise-web-deployment/deploying-database-role-memberships-to-test-environments
@@ -14,15 +13,15 @@ msc.type: authoredcontent
 by [Jason Lee](https://github.com/jrjlee)
 
 > This topic describes how to add user accounts to database roles as part of a solution deployment to a test environment.
-> 
+>
 > When you deploy a solution containing a database project to a staging or production environment, you typically don't want the developer to automate the addition of user accounts to database roles. In most cases, the developer won't know which user accounts need to be added to which database roles, and these requirements could change at any time. However, when you deploy a solution containing a database project to a development or test environment, the situation is usually rather different:
-> 
+>
 > - The developer typically re-deploys the solution on a regular basis, often several times a day.
 > - The database is typically re-created on every deployment, which means that database users must be created and added to roles after every deployment.
 > - The developer typically has full control over the target development or test environment.
-> 
+>
 > In this scenario, it's often beneficial to automatically create database users and assign database role memberships as part of the deployment process.
-> 
+>
 > The key factor is that this operation needs to be conditional based on the target environment. If you're deploying to a staging or a production environment, you want to skip the operation. If you're deploying to a developer or test environment, you want to deploy role memberships without further intervention. This topic describes one approach you can use to address this challenge.
 
 This topic forms part of a series of tutorials based around the enterprise deployment requirements of a fictional company named Fabrikam, Inc. This tutorial series uses a sample solution&#x2014;the [Contact Manager solution](../web-deployment-in-the-enterprise/the-contact-manager-solution.md)&#x2014;to represent a web application with a realistic level of complexity, including an ASP.NET MVC 3 application, a Windows Communication Foundation (WCF) service, and a database project.
@@ -114,4 +113,3 @@ For more information on using VSDBCMD to deploy database projects, see [Deployin
 > [!div class="step-by-step"]
 > [Previous](customizing-database-deployments-for-multiple-environments.md)
 > [Next](deploying-membership-databases-to-enterprise-environments.md)
-

@@ -3,7 +3,6 @@ uid: web-forms/overview/getting-started/getting-started-with-aspnet-45-web-forms
 title: "Create the Data Access Layer | Microsoft Docs"
 author: Erikre
 description: "This tutorial series teaches the basics of building an ASP.NET Web Forms application by using ASP.NET 4.5 and Microsoft Visual Studio Express 2013 for We..."
-ms.author: wpickett
 ms.date: 09/08/2014
 ms.assetid: 0bbf7a6e-d7eb-4091-91e4-fff892777f32
 msc.legacyurl: /web-forms/overview/getting-started/getting-started-with-aspnet-45-web-forms/create_the_data_access_layer
@@ -53,21 +52,21 @@ The classes you create to define the schema of the data are called entity classe
 
 In this tutorial, you'll start out by adding simple entity classes representing the schemas for products and categories. The products class will contain definitions for each product. The name of each of the members of the product class will be `ProductID`, `ProductName`, `Description`, `ImagePath`, `UnitPrice`, `CategoryID`, and `Category`. The category class will contain definitions for each category that a product can belong to, such as Car, Boat, or Plane. The name of each of the members of the category class will be `CategoryID`, `CategoryName`, `Description`, and `Products`. Each product will belong to one of the categories. These entity classes will be added to the project's existing *Models* folder.
 
-1. In **Solution Explorer**, right-click the *Models* folder and then select **Add** -&gt; **New Item**. 
+1. In **Solution Explorer**, right-click the *Models* folder and then select **Add** -&gt; **New Item**.
 
     ![Screenshot of the Solution Explorer window with the Models folder highlighted and the dropdown menus Add and New Item selected.](create_the_data_access_layer/_static/image1.png)
 
    The **Add New Item** dialog box is displayed.
-2. Under **Visual C#** from the **Installed** pane on the left, select **Code**. 
+2. Under **Visual C#** from the **Installed** pane on the left, select **Code**.
 
     ![Screenshot of the Add New Item window showing the Installed pane on the left with Visual C# open and Code selected.](create_the_data_access_layer/_static/image2.png)
 3. Select **Class** from the middle pane and name this new class *Product.cs*.
-4. Click **Add**.  
+4. Click **Add**.
    The new class file is displayed in the editor.
-5. Replace the default code with the following code:   
+5. Replace the default code with the following code:
 
     [!code-csharp[Main](create_the_data_access_layer/samples/sample1.cs)]
-6. Create another class by repeating steps 1 through 4, however, name the new class *Category.cs* and replace the default code with the following code:  
+6. Create another class by repeating steps 1 through 4, however, name the new class *Category.cs* and replace the default code with the following code:
 
     [!code-csharp[Main](create_the_data_access_layer/samples/sample2.cs)]
 
@@ -83,10 +82,10 @@ To start using the classes for data access, you must define a context class. As 
 
 This procedure adds a new C# context class to the *Models* folder.
 
-1. Right-click the *Models* folder and then select **Add** -&gt; **New Item**.   
+1. Right-click the *Models* folder and then select **Add** -&gt; **New Item**.
    The **Add New Item** dialog box is displayed.
 2. Select **Class** from the middle pane, name it *ProductContext.cs* and click **Add**.
-3. Replace the default code contained in the class with the following code:   
+3. Replace the default code contained in the class with the following code:
 
     [!code-csharp[Main](create_the_data_access_layer/samples/sample3.cs)]
 
@@ -101,14 +100,14 @@ You will need to run some custom logic to initialize the database the first time
 This procedure adds a new C# initializer class to the *Models* folder.
 
 1. Create another `Class` in the *Models* folder and name it *ProductDatabaseInitializer.cs*.
-2. Replace the default code contained in the class with the following code:   
+2. Replace the default code contained in the class with the following code:
 
     [!code-csharp[Main](create_the_data_access_layer/samples/sample4.cs)]
 
 As you can see from the above code, when the database is created and initialized, the `Seed` property is overridden and set. When the `Seed` property is set, the values from the categories and products are used to populate the database. If you attempt to update the seed data by modifying the above code after the database has been created, you won't see any updates when you run the Web application. The reason is the above code uses an implementation of the `DropCreateDatabaseIfModelChanges` class to recognize if the model (schema) has changed before resetting the seed data. If no changes are made to the `Category` and `Product` entity classes, the database will not be reinitialized with the seed data.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > If you wanted the database to be recreated every time you ran the application, you could use the `DropCreateDatabaseAlways` class instead of the `DropCreateDatabaseIfModelChanges` class. However for this tutorial series, use the `DropCreateDatabaseIfModelChanges` class.
 
 At this point in this tutorial, you will have a *Models* folder with four new classes and one default class:
@@ -123,26 +122,26 @@ Now that you've created the classes that represent the data, you must configure 
 
 To initialize the data models when the application starts, you will update the `Application_Start` handler in the *Global.asax.cs* file.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > In Solution Explorer, you can select either the *Global.asax* file or the *Global.asax.cs* file to edit the *Global.asax.cs* file.
 
-1. Add the following code highlighted in yellow to the `Application_Start` method in the *Global.asax.cs* file.   
+1. Add the following code highlighted in yellow to the `Application_Start` method in the *Global.asax.cs* file.
 
     [!code-csharp[Main](create_the_data_access_layer/samples/sample5.cs?highlight=9-10,22-23)]
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > Your browser must support HTML5 to view the code highlighted in yellow when viewing this tutorial series in a browser.
 
 As shown in the above code, when the application starts, the application specifies the initializer that will run during the first time the data is accessed. The two additional namespaces are required to access the `Database` object and the `ProductDatabaseInitializer` object.
 
- Modifying the Web.Config File 
+ Modifying the Web.Config File
 
 Although Entity Framework Code First will generate a database for you in a default location when the database is populated with seed data, adding your own connection information to your application gives you control of the database location. You specify this database connection using a connection string in the application's *Web.config* file at the root of the project. By adding a new connection string, you can direct the location of the database (*wingtiptoys.mdf*) to be built in the application's data directory (*App\_Data*), rather than its default location. Making this change will allow you to find and inspect the database file later in this tutorial.
 
 1. In **Solution Explorer**, find and open the *Web.config* file.
-2. Add the connection string highlighted in yellow to the `<connectionStrings>` section of the *Web.config* file as follows:  
+2. Add the connection string highlighted in yellow to the `<connectionStrings>` section of the *Web.config* file as follows:
 
     [!code-xml[Main](create_the_data_access_layer/samples/sample6.xml?highlight=4-7)]
 
@@ -152,8 +151,8 @@ When the application is run for the first time, it will build the database at th
 
 To make sure that all the classes and changes to your Web application work, you should build the application.
 
-1. From the **Debug** menu, select **Build WingtipToys**.  
- The **Output** window is displayed, and if all went well, you see a *succeeded* message.  
+1. From the **Debug** menu, select **Build WingtipToys**.
+ The **Output** window is displayed, and if all went well, you see a *succeeded* message.
 
     ![Create the Data Access Layer - Output Windows](create_the_data_access_layer/_static/image4.png)
 
@@ -167,14 +166,13 @@ In the next tutorial, you'll update the UI, add navigation, and retrieve data fr
 
 ## Additional Resources
 
-[Entity Framework Overview](https://msdn.microsoft.com/library/bb399567.aspx)   
-[Beginner's Guide to the ADO.NET Entity Framework](https://msdn.microsoft.com/data/ee712907)   
+[Entity Framework Overview](https://msdn.microsoft.com/library/bb399567.aspx)
+[Beginner's Guide to the ADO.NET Entity Framework](https://msdn.microsoft.com/data/ee712907)
 [Code First Development with Entity Framework](https://sd.blackball.lv/library/code-first_development_with_entity_framework_(2015).pdf)
-[Code First Relationships Fluent API](https://msdn.microsoft.com/data/hh134698)   
-[Code First Data Annotations](https://msdn.microsoft.com/data/gg193958)  
+[Code First Relationships Fluent API](https://msdn.microsoft.com/data/hh134698)
+[Code First Data Annotations](https://msdn.microsoft.com/data/gg193958)
 [Productivity Improvements for the Entity Framework](/archive/blogs/efdesign/productivity-improvements-for-the-entity-framework)
 
 > [!div class="step-by-step"]
 > [Previous](create-the-project.md)
 > [Next](ui_and_navigation.md)
-

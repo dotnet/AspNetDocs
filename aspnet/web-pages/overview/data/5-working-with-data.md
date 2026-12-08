@@ -3,7 +3,6 @@ uid: web-pages/overview/data/5-working-with-data
 title: "Introduction to Working with a Database in ASP.NET Web Pages (Razor) Sites | Microsoft Docs"
 author: Rick-Anderson
 description: "This chapter describes how to access data from a database and display it using ASP.NET Web Pages."
-ms.author: wpickett
 ms.date: 02/18/2014
 ms.assetid: 673d502f-2c16-4a6f-bb63-dbfd9a77ef47
 msc.legacyurl: /web-pages/overview/data/5-working-with-data
@@ -15,28 +14,28 @@ ms.custom: sfi-ropc-nochange
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article describes how to use Microsoft WebMatrix tools to create a database in an ASP.NET Web Pages (Razor) website, and how to create pages that let you display, add, edit, and delete data.
-> 
-> **What you'll learn:** 
-> 
+>
+> **What you'll learn:**
+>
 > - How to create a database.
 > - How to connect to a database.
 > - How to display data in a web page.
 > - How to insert, update, and delete database records.
-> 
+>
 > These are the features introduced in the article:
-> 
+>
 > - Working with a Microsoft SQL Server Compact Edition database.
 > - Working with SQL queries.
 > - The `Database` class.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 2
 > - WebMatrix 2
->   
-> 
+>
+>
 > This tutorial also works with WebMatrix 3. You can use ASP.NET Web Pages 3 and Visual Studio 2013 (or Visual Studio Express 2013 for Web); however, the user interface will be different.
 
 ## Introduction to Databases
@@ -54,12 +53,12 @@ For most database tables, the table has to have a column that contains a unique 
 
 With this basic understanding of databases, you're ready to learn how to create a simple database and perform operations such as adding, modifying, and deleting data.
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **Relational Databases**
-> 
+>
 > You can store data in lots of ways, including text files and spreadsheets. For most business uses, though, data is stored in a relational database.
-> 
+>
 > This article doesn't go very deeply into databases. However, you might find it useful to understand a little about them. In a relational database, information is logically divided into separate tables. For example, a database for a school might contain separate tables for students and for class offerings. The database software (such as SQL Server) supports powerful commands that let you dynamically establish relationships between the tables. For example, you can use the relational database to establish a logical relationship between students and classes in order to create a schedule. Storing data in separate tables reduces the complexity of the table structure and reduces the need to keep redundant data in tables.
 
 ## Creating a Database
@@ -142,28 +141,28 @@ Once you've got a database with data in it, you can display the data in an ASP.N
 
     ![[Screenshot shows the list the page will display in the browser.]](5-working-with-data/_static/image4.jpg)
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **Structured Query Language (SQL)**
-> 
+>
 > SQL is a language that's used in most relational databases for managing data in a database. It includes commands that let you retrieve data and update it, and that let you create, modify, and manage database tables. SQL is different than a programming language (like the one you're using in WebMatrix) because with SQL, the idea is that you tell the database what you want, and it's the database's job to figure out how to get the data or perform the task. Here are examples of some SQL commands and what they do:
-> 
+>
 > `SELECT Id, Name, Price FROM Product WHERE Price > 10.00 ORDER BY Name`
-> 
+>
 > This fetches the *Id*, *Name*, and *Price* columns from records in the *Product* table if the value of *Price* is more than 10, and returns the results in alphabetical order based on the values of the *Name* column. This command will return a result set that contains the records that meet the criteria, or an empty set if no records match.
-> 
+>
 > `INSERT INTO Product (Name, Description, Price) VALUES ("Croissant", "A flaky delight", 1.99)`
-> 
+>
 > This inserts a new record into the *Product* table, setting the *Name* column to &quot;Croissant&quot;, the *Description* column to &quot;A flaky delight&quot;, and the price to 1.99.
-> 
+>
 > `DELETE FROM Product WHERE ExpirationDate < "01/01/2008"`
-> 
+>
 > This command deletes records in the *Product* table whose expiration date column is earlier than January 1, 2008. (This assumes that the *Product* table has such a column, of course.) The date is entered here in MM/DD/YYYY format, but it should be entered in the format that's used for your locale.
-> 
+>
 > The `Insert Into` and `Delete` commands don't return result sets. Instead, they return a number that tells you how many records were affected by the command.
-> 
+>
 > For some of these operations (like inserting and deleting records), the process that's requesting the operation has to have appropriate permissions in the database. This is why for production databases you often have to supply a username and password when you connect to the database.
-> 
+>
 > There are dozens of SQL commands, but they all follow a pattern like this. You can use SQL commands to create database tables, count the number of records in a table, calculate prices, and perform many more operations.
 
 ## Inserting Data in a Database
@@ -227,8 +226,8 @@ The page includes validation to make sure that the data that the user enters is 
 
 After data has been entered into a table, you might need to update it. This procedure shows you how to create two pages that are similar to the ones you created for data insertion earlier. The first page displays products and lets users select one to change. The second page lets the users actually make the edits and save them.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > **Important** In a production website, you typically restrict who's allowed to make changes to the data. For information about how to set up membership and about ways to authorize users to perform tasks on the site, see [Adding Security and Membership to an ASP.NET Web Pages Site](https://go.microsoft.com/fwlink/?LinkId=202904).
 
 1. In the website, create a new CSHTML file named *EditProducts.cshtml*.
@@ -308,8 +307,8 @@ After data has been entered into a table, you might need to update it. This proc
 
 This section shows how to let users delete a product from the *Product* database table. The example consists of two pages. In the first page, users select a record to delete. The record to be deleted is then displayed in a second page that lets them confirm that they want to delete the record.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > **Important** In a production website, you typically restrict who's allowed to make changes to the data. For information about how to set up membership and about ways to authorize user to perform tasks on the site, see [Adding Security and Membership to an ASP.NET Web Pages Site](https://go.microsoft.com/fwlink/?LinkId=202904).
 
 1. In the website, create a new CSHTML file named *ListProductsForDelete.cshtml*.
@@ -349,30 +348,30 @@ This section shows how to let users delete a product from the *Product* database
 7. Click the **Delete** button. The product record is deleted and the page is refreshed with an updated product listing.
 
 > [!TIP]
-> 
+>
 > <a id="SB_ConnectingToADatabase"></a>
 > ### Connecting to a Database
-> 
+>
 > You can connect to a database in two ways. The first is to use the `Database.Open` method and to specify the name of the database file (less the *.sdf* extension):
-> 
+>
 > `var db = Database.Open("SmallBakery");`
-> 
+>
 > The `Open` method assumes that the .*sdf* file is in the website's *App\_Data* folder. This folder is designed specifically for holding data. For example, it has appropriate permissions to allow the website to read and write data, and as a security measure, WebMatrix does not allow access to files from this folder.
-> 
+>
 > The second way is to use a connection string. A connection string contains information about how to connect to a database. This can include a file path, or it can include the name of a SQL Server database on a local or remote server, along with a user name and password to connect to that server. (If you keep data in a centrally managed version of SQL Server, such as on a hosting provider's site, you always use a connection string to specify the database connection information.)
-> 
+>
 > In WebMatrix, connection strings are usually stored in an XML file named *Web.config*. As the name implies, you can use a *Web.config* file in the root of your website to store the site's configuration information, including any connection strings that your site might require. An example of a connection string in a *Web.config* file might look like the following. Note `$CREDENTIAL_PLACEHOLDER$` is a placeholder for the password key/value pair:
-> 
+>
 > [!code-xml[Main](5-working-with-data/samples/sample27.xml)]
-> 
+>
 > In the example, the connection string points to a database in an instance of SQL Server that's running on a server somewhere (as opposed to a local *.sdf* file). You would need to substitute the appropriate names for `myServer` and `myDatabase`, and specify SQL Server login values for `username` and `password`. (The username and password values are not necessarily the same as your Windows credentials or as the values that your hosting provider has given you for logging in to their servers. Check with the administrator for the exact values you need.)
-> 
+>
 > The `Database.Open` method is flexible, because it lets you pass either the name of a database *.sdf* file or the name of a connection string that's stored in the *Web.config* file. The following example shows how to connect to the database using the connection string illustrated in the previous example:
-> 
+>
 > [!code-cshtml[Main](5-working-with-data/samples/sample28.cshtml)]
-> 
+>
 > As noted, the `Database.Open` method lets you pass either a database name or a connection string, and it'll figure out which to use. This is very useful when you deploy (publish) your website. You can use an *.sdf* file in the *App\_Data* folder when you're developing and testing your site. Then when you move your site to a production server, you can use a connection string in the *Web.config* file that has the same name as your *.sdf* file but that points to the hosting provider's database &#8212; all without having to change your code.
-> 
+>
 > Finally, if you want to work directly with a connection string, you can call the `Database.OpenConnectionString` method and pass it the actual connection string instead of just the name of one in the *Web.config* file. This might be useful in situations where for some reason you don't have access to the connection string (or values in it, such as the *.sdf* file name) until the page is running. However, for most scenarios, you can use `Database.Open` as described in this article.
 
 ## Additional Resources
@@ -380,4 +379,3 @@ This section shows how to let users delete a product from the *Product* database
 - [SQL Server Compact](https://www.microsoft.com/sqlserver/2008/en/us/compact.aspx)
 - [Connecting to a SQL Server or MySQL Database in WebMatrix](https://go.microsoft.com/fwlink/?LinkId=208661)
 - [Validating User Input in ASP.NET Web Pages Sites](https://go.microsoft.com/fwlink/?LinkId=253002)
-

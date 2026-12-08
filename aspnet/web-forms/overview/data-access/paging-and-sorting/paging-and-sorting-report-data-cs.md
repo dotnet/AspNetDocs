@@ -3,7 +3,6 @@ uid: web-forms/overview/data-access/paging-and-sorting/paging-and-sorting-report
 title: "Paging and Sorting Report Data (C#) | Microsoft Docs"
 author: rick-anderson
 description: "Paging and sorting are two very common features when displaying data in an online application. In this tutorial we'll take a first look at adding sorting and... (C#)"
-ms.author: wpickett
 ms.date: 08/15/2006
 ms.assetid: 811a6ef2-ec66-4c8e-a089-6f795056e288
 msc.legacyurl: /web-forms/overview/data-access/paging-and-sorting/paging-and-sorting-report-data-cs
@@ -90,7 +89,7 @@ Both the DetailsView and FormView controls only show a single record per page. T
 This GridView, DetailsView, and FormView s paging interface can be customized using the following properties:
 
 - `PagerStyle` indicates the style information for the paging interface; can specify settings like `BackColor`, `ForeColor`, `CssClass`, `HorizontalAlign`, and so on.
-- `PagerSettings` contains a bevy of properties that can customize the functionality of the paging interface; `PageButtonCount` indicates the maximum number of numeric page numbers displayed in the paging interface (the default is 10); the [`Mode` property](https://msdn.microsoft.com/library/system.web.ui.webcontrols.pagersettings.mode.aspx) indicates how the paging interface operates and can be set to: 
+- `PagerSettings` contains a bevy of properties that can customize the functionality of the paging interface; `PageButtonCount` indicates the maximum number of numeric page numbers displayed in the paging interface (the default is 10); the [`Mode` property](https://msdn.microsoft.com/library/system.web.ui.webcontrols.pagersettings.mode.aspx) indicates how the paging interface operates and can be set to:
 
     - `NextPrevious` shows a Next and Previous buttons, allowing the user to step forwards or backwards one page at a time
     - `NextPreviousFirstLast` in addition to Next and Previous buttons, First and Last buttons are also included, allowing the user to quickly move to the first or last page of data
@@ -258,4 +257,3 @@ Scott Mitchell, author of seven ASP/ASP.NET books and founder of 4GuysFromRolla.
 
 > [!div class="step-by-step"]
 > [Next](efficiently-paging-through-large-amounts-of-data-cs.md)
-

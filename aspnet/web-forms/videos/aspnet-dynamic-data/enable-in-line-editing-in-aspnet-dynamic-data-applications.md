@@ -3,7 +3,6 @@ uid: web-forms/videos/aspnet-dynamic-data/enable-in-line-editing-in-aspnet-dynam
 title: "Enable In-Line Editing in ASP.NET Dynamic Data Applications | Microsoft Docs"
 author: JoeStagner
 description: "This video will demonstrate using URL Routing to enable In-Line editing in your ASP.NET Dynamic Data Application."
-ms.author: wpickett
 ms.date: 10/23/2008
 ms.assetid: a22201df-c031-4505-b3bf-9a0a9667d62b
 msc.legacyurl: /web-forms/videos/aspnet-dynamic-data/enable-in-line-editing-in-aspnet-dynamic-data-applications
@@ -20,4 +19,3 @@ This video will demonstrate using URL Routing to enable In-Line editing in your 
 > [!div class="step-by-step"]
 > [Previous](begin-modifying-dynamic-data-applications-with-url-routing.md)
 > [Next](how-to-enable-table-specific-routing-in-dynamic-data-applications.md)
-

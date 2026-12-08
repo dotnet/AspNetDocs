@@ -1,9 +1,7 @@
 ---
 uid: mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application
 title: "Sorting, Filtering, and Paging with the Entity Framework in an ASP.NET MVC Application (3 of 10) | Microsoft Docs"
-author: tdykstra
 description: "The Contoso University sample web application tutorial explains how to create ASP.NET MVC 4 applications using the Entity Framework 5 Code First and Visual Studio."
-ms.author: tdykstra
 ms.date: 07/30/2013
 ms.assetid: 8af630e0-fffa-4110-9eca-c96e201b2724
 msc.legacyurl: /mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application
@@ -17,9 +15,9 @@ ms.custom:
 by [Tom Dykstra](https://github.com/tdykstra)
 
 > The Contoso University sample web application demonstrates how to create ASP.NET MVC 4 applications using the Entity Framework 5 Code First and Visual Studio 2012. For information about the tutorial series, see [the first tutorial in the series](creating-an-entity-framework-data-model-for-an-asp-net-mvc-application.md).
-> 
-> > [!NOTE] 
-> > 
+>
+> > [!NOTE]
+> >
 > > If you run into a problem you can't resolve, [download the completed chapter](building-the-ef5-mvc4-chapter-downloads.md) and try to reproduce your problem. You can generally find the solution to the problem by comparing your code to the completed code. For some common errors and how to solve them, see [Errors and Workarounds.](advanced-entity-framework-scenarios-for-an-mvc-web-application.md#errors)
 
 In the previous tutorial you implemented a set of web pages for basic CRUD operations for `Student` entities. In this tutorial you'll add sorting, filtering, and paging functionality to the **Students** Index page. You'll also create a page that does simple grouping.
@@ -283,23 +281,23 @@ Windows Azure SQL Database is a cloud-based relational database service that is 
 9. In the **Server** box, select **New SQL Database server**. Alternatively, if you previously created a server, you can select that server from the drop-down list.
 10. Enter an administrator **LOGIN NAME** and **PASSWORD**. If you selected **New SQL Database server** you aren't entering an existing name and password here, you're entering a new name and password that you're defining now to use later when you access the database. If you selected a server that you created previously, you'll enter credentials for that server. For this tutorial, you won't select the ***Advanced*** check box. The ***Advanced*** options enable you to set the database [collation](https://msdn.microsoft.com/library/aa174903(v=SQL.80).aspx).
 11. Choose the same **Region** that you chose for the web site.
-12. Click the check mark at the bottom right of the box to indicate that you're finished.   
-  
-    ![Screenshot that shows the Specify database settings dialog box with all settings selected and a sample password included in text fields. The check mark button is highlighted.](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image16.png)  
+12. Click the check mark at the bottom right of the box to indicate that you're finished.
 
-    The following image shows using an existing SQL Server and Login.   
-  
-    ![Database Settings step of New Web Site - Create with Database wizard](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image17.png)  
-  
+    ![Screenshot that shows the Specify database settings dialog box with all settings selected and a sample password included in text fields. The check mark button is highlighted.](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image16.png)
+
+    The following image shows using an existing SQL Server and Login.
+
+    ![Database Settings step of New Web Site - Create with Database wizard](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image17.png)
+
     The Management Portal returns to the Web Sites page, and the **Status** column shows that the site is being created. After a while (typically less than a minute), the **Status** column shows that the site was successfully created. In the navigation bar at the left, the number of sites you have in your account appears next to the **Web Sites** icon, and the number of databases appears next to the **SQL Databases** icon.
 
 ## Deploy the application to Windows Azure
 
-1. In Visual Studio, right-click the project in **Solution Explorer** and select **Publish** from the context menu.  
-  
+1. In Visual Studio, right-click the project in **Solution Explorer** and select **Publish** from the context menu.
+
     ![Publish in project context menu](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image18.png)
-2. In the **Profile** tab of the **Publish Web** wizard, click **Import**.  
-  
+2. In the **Profile** tab of the **Publish Web** wizard, click **Import**.
+
     ![Import publish settings](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image19.png)
 3. If you have not previously added your Windows Azure subscription in Visual Studio, perform the following steps. In these steps you add your subscription so that the drop-down list under **Import from a Windows Azure web site** will include your web site.
 
@@ -325,36 +323,36 @@ Windows Azure SQL Database is a cloud-based relational database service that is 
     e. Click **Import**.
 
     ![import](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image24.png)
-4. In the **Import Publish Profile** dialog box, select **Import from a Windows Azure web site**, select your web site from the drop-down list, and then click **OK**.  
-  
+4. In the **Import Publish Profile** dialog box, select **Import from a Windows Azure web site**, select your web site from the drop-down list, and then click **OK**.
+
     ![Import Publish Profile](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image25.png)
-5. In the **Connection** tab, click **Validate Connection** to make sure that the settings are correct.  
-  
+5. In the **Connection** tab, click **Validate Connection** to make sure that the settings are correct.
+
     ![Validate connection](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image26.png)
-6. When the connection has been validated, a green check mark is shown next to the **Validate Connection** button. Click **Next**.  
-  
+6. When the connection has been validated, a green check mark is shown next to the **Validate Connection** button. Click **Next**.
+
     ![Successfully validated connection](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image27.png)
 7. Open the **Remote connection string** drop-down list under **SchoolContext** and select the connection string for the database you created.
 8. Select **Execute Code First Migrations (runs on application start)**.
-9. Uncheck **Use this connection string at runtime** for the **UserContext (DefaultConnection)**, since this application is not using the membership database.   
-  
+9. Uncheck **Use this connection string at runtime** for the **UserContext (DefaultConnection)**, since this application is not using the membership database.
+
     ![Settings tab](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image28.png)
 10. Click **Next**.
-11. In the **Preview** tab, click **Start Preview**.  
-  
-    ![StartPreview button in the Preview tab](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image29.png)  
-  
-    The tab displays a list of the files that will be copied to the server. Displaying the preview isn't required to publish the application but is a useful function to be aware of. In this case, you don't need to do anything with the list of files that is displayed. The next time you deploy this application, only the files that have changed will be in this list.  
-  
+11. In the **Preview** tab, click **Start Preview**.
+
+    ![StartPreview button in the Preview tab](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image29.png)
+
+    The tab displays a list of the files that will be copied to the server. Displaying the preview isn't required to publish the application but is a useful function to be aware of. In this case, you don't need to do anything with the list of files that is displayed. The next time you deploy this application, only the files that have changed will be in this list.
+
     ![StartPreview file output](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image30.png)
-12. Click **Publish**.  
+12. Click **Publish**.
     Visual Studio begins the process of copying the files to the Windows Azure server.
-13. The **Output** window shows what deployment actions were taken and reports successful completion of the deployment.  
-  
+13. The **Output** window shows what deployment actions were taken and reports successful completion of the deployment.
+
     ![Output window reporting successful deployment](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image31.png)
-14. Upon successful deployment, the default browser automatically opens to the URL of the deployed web site.  
-    The application you created is now running in the cloud. Click the Students tab.  
-  
+14. Upon successful deployment, the default browser automatically opens to the URL of the deployed web site.
+    The application you created is now running in the cloud. Click the Students tab.
+
     ![Students_index_page_with_paging](sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image32.png)
 
 At this point your *SchoolContext* database has been created in the Windows Azure SQL Database because you selected **Execute Code First Migrations (runs on app start)**. The *Web.config* file in the deployed web site has been changed so that the [MigrateDatabaseToLatestVersion](https://msdn.microsoft.com/library/hh829476(v=vs.103).aspx) initializer would run the first time your code reads or writes data in the database (which happened when you selected the **Students** tab):
@@ -387,4 +385,3 @@ Links to other Entity Framework resources can be found in the [ASP.NET Data Acce
 > [!div class="step-by-step"]
 > [Previous](implementing-basic-crud-functionality-with-the-entity-framework-in-asp-net-mvc-application.md)
 > [Next](creating-a-more-complex-data-model-for-an-asp-net-mvc-application.md)
-

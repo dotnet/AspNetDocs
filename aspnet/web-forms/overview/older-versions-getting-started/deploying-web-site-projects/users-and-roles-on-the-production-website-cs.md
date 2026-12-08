@@ -3,7 +3,6 @@ uid: web-forms/overview/older-versions-getting-started/deploying-web-site-projec
 title: "Users and Roles On The Production Website (C#) | Microsoft Docs"
 author: rick-anderson
 description: "The ASP.NET Website Administration Tool (WSAT) provides a web-based user interface for configuring Membership and Roles settings and for creating, editing, a..."
-ms.author: wpickett
 ms.date: 06/09/2009
 ms.assetid: dbc54313-5d05-4285-98b3-726edea6d0c9
 msc.legacyurl: /web-forms/overview/older-versions-getting-started/deploying-web-site-projects/users-and-roles-on-the-production-website-cs
@@ -40,7 +39,7 @@ The Security section (shown in **Figure 1**) includes links for creating new use
 
 [![Screenshot that shows the options for managing users and roles.](users-and-roles-on-the-production-website-cs/_static/image2.png)](users-and-roles-on-the-production-website-cs/_static/image1.png)
 
-**Figure 1**: The WSAT Security Section Includes Options for Managing Users and Roles  
+**Figure 1**: The WSAT Security Section Includes Options for Managing Users and Roles
 ([Click to view full-size image](users-and-roles-on-the-production-website-cs/_static/image3.png))
 
 Unfortunately, the WSAT is only accessible locally. You cannot visit the WSAT on your remote production website; if you visit `www.yoursite.com/asp.netwebadminfiles/default.aspx` you get a 404 Not Found response. The code that powers the WSAT uses the `Membership` and `Roles` classes in the .NET Framework to create, edit, and delete users and roles. These classes consult the web application's configuration information to determine what provider to use; back in the [*Configuring a Website That Uses Application Services* tutorial](configuring-a-website-that-uses-application-services-cs.md) we setup the Book Reviews website to use the `SqlMembershipProvider` and `SqlRoleProvider` providers. This entailed adding `<membership>` and `<roleManager>` sections to `Web.config`.
@@ -55,21 +54,21 @@ To illustrate this functionality, open the `databaseConnectionStrings.config` fi
 
 [![Screenshot that shows the new user created in the production environment.](users-and-roles-on-the-production-website-cs/_static/image5.png)](users-and-roles-on-the-production-website-cs/_static/image4.png)
 
-**Figure 2**: Create a New User Named Sam In the Production Environment  
+**Figure 2**: Create a New User Named Sam In the Production Environment
 ([Click to view full-size image](users-and-roles-on-the-production-website-cs/_static/image6.png))
 
 Because we changed the connection string in `databaseConnectionStrings.config` to point to the production database server, Sam was added as a user in the production environment. To verify this, change the connection string in the `databaseConnectionStrings.config` file back to the development database and then visit the `Login.aspx` page in the development environment. Try to sign in as Sam (see **Figure 3**).
 
 [![Screenshot that shows that you cannot sign in as Sam in the development environment.](users-and-roles-on-the-production-website-cs/_static/image8.png)](users-and-roles-on-the-production-website-cs/_static/image7.png)
 
-**Figure 3**: You Cannot Sign In As Sam in the Development Environment  
+**Figure 3**: You Cannot Sign In As Sam in the Development Environment
 ([Click to view full-size image](users-and-roles-on-the-production-website-cs/_static/image9.png))
 
 You cannot sign in as Sam in the development environment because the user account information does not exist in the local database. Rather, is was added to the production database. To verify this, view the contents of the `aspnet_Users` table in both the development and production databases. In the development environment there should be only three records for users Scott, Jisun, and Alice. However, the `aspnet_Users` table in the production database has four records: Scott, Jisun, Alice, and Sam. Consequently, Sam can sign in through the website in production, but not through the development environment.
 
 [![Screenshot that shows that Sam can sign in to the production web site.](users-and-roles-on-the-production-website-cs/_static/image11.png)](users-and-roles-on-the-production-website-cs/_static/image10.png)
 
-**Figure 4**: Sam Can Sign In On the Production Website  
+**Figure 4**: Sam Can Sign In On the Production Website
 ([Click to view full-size image](users-and-roles-on-the-production-website-cs/_static/image12.png))
 
 > [!NOTE]
@@ -85,7 +84,7 @@ In the [*Configuring a Website That Uses Application Services* tutorial](configu
 
 [![Screenshot that shows that administrators can create new user accounts.](users-and-roles-on-the-production-website-cs/_static/image14.png)](users-and-roles-on-the-production-website-cs/_static/image13.png)
 
-**Figure 5**: Administrators Can Create New User Accounts  
+**Figure 5**: Administrators Can Create New User Accounts
 ([Click to view full-size image](users-and-roles-on-the-production-website-cs/_static/image15.png))
 
 For a more detailed look at building user and role administration pages, along with step-by-step instructions on using the `Membership` and `Roles` classes and the Login-related ASP.NET Web controls, be sure to read my [Website Security Tutorials](../../older-versions-security/introduction/security-basics-and-asp-net-support-cs.md). There you'll find guidance on how to build web pages for creating new accounts, creating and managing roles, assigning users to roles, and other common administrative tasks.
@@ -112,4 +111,3 @@ For more information on the topics discussed in this tutorial, refer to the foll
 > [!div class="step-by-step"]
 > [Previous](precompiling-your-website-cs.md)
 > [Next](asp-net-hosting-options-vb.md)
-

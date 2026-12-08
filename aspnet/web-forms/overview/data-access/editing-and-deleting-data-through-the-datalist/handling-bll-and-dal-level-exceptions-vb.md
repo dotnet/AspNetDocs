@@ -3,7 +3,6 @@ uid: web-forms/overview/data-access/editing-and-deleting-data-through-the-datali
 title: "Handling BLL- and DAL-Level Exceptions (VB) | Microsoft Docs"
 author: rick-anderson
 description: "In this tutorial, we'll see how to tactfully handle exceptions raised during an editable DataList's updating workflow. (VB)"
-ms.author: wpickett
 ms.date: 10/30/2006
 ms.assetid: ca665073-b379-4239-9404-f597663ca65e
 msc.legacyurl: /web-forms/overview/data-access/editing-and-deleting-data-through-the-datalist/handling-bll-and-dal-level-exceptions-vb
@@ -130,4 +129,3 @@ This tutorial series was reviewed by many helpful reviewers. Lead reviewer for t
 > [!div class="step-by-step"]
 > [Previous](performing-batch-updates-vb.md)
 > [Next](adding-validation-controls-to-the-datalist-s-editing-interface-vb.md)
-

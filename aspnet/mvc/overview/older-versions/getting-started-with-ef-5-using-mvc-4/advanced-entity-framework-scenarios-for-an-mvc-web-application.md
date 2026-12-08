@@ -1,9 +1,7 @@
 ---
 uid: mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/advanced-entity-framework-scenarios-for-an-mvc-web-application
 title: "Advanced Entity Framework Scenarios for an MVC Web Application (10 of 10) | Microsoft Docs"
-author: tdykstra
 description: "The Contoso University sample web application explains how to create ASP.NET MVC 4 applications using the Entity Framework 5 Code First and Visual Studio."
-ms.author: tdykstra
 ms.date: 07/30/2013
 ms.assetid: 64906a1d-f734-41cf-9615-ee95f8740996
 msc.legacyurl: /mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/advanced-entity-framework-scenarios-for-an-mvc-web-application
@@ -14,9 +12,9 @@ msc.type: authoredcontent
 by [Tom Dykstra](https://github.com/tdykstra)
 
 > The Contoso University sample web application demonstrates how to create ASP.NET MVC 4 applications using the Entity Framework 5 Code First and Visual Studio 2012. For information about the tutorial series, see [the first tutorial in the series](creating-an-entity-framework-data-model-for-an-asp-net-mvc-application.md).
-> 
-> > [!NOTE] 
-> > 
+>
+> > [!NOTE]
+> >
 > > If you run into a problem you can't resolve, [download the completed chapter](building-the-ef5-mvc4-chapter-downloads.md) and try to reproduce your problem. You can generally find the solution to the problem by comparing your code to the completed code. For some common errors and how to solve them, see [Errors and Workarounds.](advanced-entity-framework-scenarios-for-an-mvc-web-application.md#errors)
 
 In the previous tutorial you implemented the repository and unit of work patterns. This tutorial covers the following topics:
@@ -307,7 +305,7 @@ One cause of this problem is validation errors when the `Seed` method runs. See 
 
 Error Message:
 
-*HTTP Error 500.19 - Internal Server Error  
+*HTTP Error 500.19 - Internal Server Error
 The requested page cannot be accessed because the related configuration data for the page is invalid.*
 
 Solution:
@@ -327,4 +325,3 @@ Check connection string. If you have manually deleted the database, change the n
 > [!div class="step-by-step"]
 > [Previous](implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application.md)
 > [Next](building-the-ef5-mvc4-chapter-downloads.md)
-

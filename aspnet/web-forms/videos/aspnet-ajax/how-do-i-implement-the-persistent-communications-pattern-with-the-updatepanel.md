@@ -3,7 +3,6 @@ uid: web-forms/videos/aspnet-ajax/how-do-i-implement-the-persistent-communicatio
 title: "[How Do I:] Implement the Persistent Communications Pattern with the UpdatePanel? | Microsoft Docs"
 author: JoeStagner
 description: "In a traditional Web site the browser and the server do not maintain an ongoing communication, but communicate only in response to the user performing an act..."
-ms.author: wpickett
 ms.date: 08/01/2007
 ms.assetid: 49c7a74d-dce7-4d5c-8282-c7846f478e11
 msc.legacyurl: /web-forms/videos/aspnet-ajax/how-do-i-implement-the-persistent-communications-pattern-with-the-updatepanel
@@ -17,4 +16,3 @@ In a traditional Web site the browser and the server do not maintain an ongoing 
 > [!div class="step-by-step"]
 > [Previous](how-do-i-use-the-conditional-updatemode-of-the-updatepanel.md)
 > [Next](/shows/asp-net-site-videos/how-do-i-localize-aspnet-ajax-application)
-

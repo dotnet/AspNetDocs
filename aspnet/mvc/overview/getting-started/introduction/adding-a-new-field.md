@@ -3,7 +3,6 @@ uid: mvc/overview/getting-started/introduction/adding-a-new-field
 title: "Adding a New Field | Microsoft Docs"
 author: Rick-Anderson
 description: "In this section you'll use Entity Framework Code First Migrations to migrate some changes to the model classes so the change is applied to the database."
-ms.author: tdykstra
 ms.date: 10/17/2013
 ms.assetid: 4085de68-d243-4378-8a64-86236ea8d2da
 msc.legacyurl: /mvc/overview/getting-started/introduction/adding-a-new-field
@@ -54,23 +53,23 @@ Doing so adds the following using statement:
 [!code-csharp[Main](adding-a-new-field/samples/sample2.cs)]
 
 > [!NOTE]
-> 
+>
 > Code First Migrations calls the `Seed` method after every migration (that is, calling **update-database** in the Package Manager Console), and this method updates rows that have already been inserted, or inserts them if they don't exist yet.
-> 
+>
 > The [AddOrUpdate](https://msdn.microsoft.com/library/system.data.entity.migrations.idbsetextensions.addorupdate(v=vs.103).aspx) method in the following code performs an "upsert" operation:
-> 
+>
 > [!code-csharp[Main](adding-a-new-field/samples/sample3.cs)]
-> 
-> Because the [Seed](https://msdn.microsoft.com/library/hh829453(v=vs.103).aspx) method runs with every migration, you can't just insert data, because the rows you are trying to add will already be there after the first migration that creates the database. The "[upsert](http://en.wikipedia.org/wiki/Upsert)" operation prevents errors that would happen if you try to insert a row that already exists, but it overrides any changes to data that you may have made while testing the application. With test data in some tables you might not want that to happen: in some cases when you change data while testing you want your changes to remain after database updates. In that case you want to do a conditional insert operation: insert a row only if it doesn't already exist.   
-> 
+>
+> Because the [Seed](https://msdn.microsoft.com/library/hh829453(v=vs.103).aspx) method runs with every migration, you can't just insert data, because the rows you are trying to add will already be there after the first migration that creates the database. The "[upsert](http://en.wikipedia.org/wiki/Upsert)" operation prevents errors that would happen if you try to insert a row that already exists, but it overrides any changes to data that you may have made while testing the application. With test data in some tables you might not want that to happen: in some cases when you change data while testing you want your changes to remain after database updates. In that case you want to do a conditional insert operation: insert a row only if it doesn't already exist.
+>
 > The first parameter passed to the [AddOrUpdate](https://msdn.microsoft.com/library/system.data.entity.migrations.idbsetextensions.addorupdate(v=vs.103).aspx) method specifies the property to use to check if a row already exists. For the test movie data that you are providing, the `Title` property can be used for this purpose since each title in the list is unique:
-> 
+>
 > [!code-csharp[Main](adding-a-new-field/samples/sample4.cs)]
-> 
-> This code assumes that titles are unique. If you manually add a duplicate title, you'll get the following exception the next time you perform a migration.   
-> 
-> *Sequence contains more than one element*  
-> 
+>
+> This code assumes that titles are unique. If you manually add a duplicate title, you'll get the following exception the next time you perform a migration.
+>
+> *Sequence contains more than one element*
+>
 > For more information about the [AddOrUpdate](https://msdn.microsoft.com/library/system.data.entity.migrations.idbsetextensions.addorupdate(v=vs.103).aspx) method, see [Take care with EF 4.3 AddOrUpdate Method](http://thedatafarm.com/blog/data-access/take-care-with-ef-4-3-addorupdate-method/)..
 
 **Press CTRL-SHIFT-B to build the project.**(The following steps will fail if you don't build at this point.)
@@ -123,8 +122,8 @@ You've now updated the application code to support the new `Rating` property.
 
 Run the application and navigate to the */Movies* URL. When you do this, though, you'll see one of the following errors:
 
-![Screenshot that shows an Exception User Unhandled Error.](adding-a-new-field/_static/image9.png)  
-  
+![Screenshot that shows an Exception User Unhandled Error.](adding-a-new-field/_static/image9.png)
+
 The model backing the 'MovieDBContext' context has changed since the database was created. Consider using Code First Migrations to update the database (https://go.microsoft.com/fwlink/?LinkId=238269).
 
 ![Screenshot that shows a browser with the notification Server Error in Application.](adding-a-new-field/_static/image10.png)
@@ -182,4 +181,3 @@ In this section you saw how you can modify model objects and keep the database i
 > [!div class="step-by-step"]
 > [Previous](adding-search.md)
 > [Next](adding-validation.md)
-

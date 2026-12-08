@@ -3,7 +3,6 @@ uid: web-forms/overview/getting-started/hands-on-labs/whats-new-in-web-forms-in-
 title: "What's New in Web Forms in ASP.NET 4.5 | Microsoft Docs"
 author: rick-anderson
 description: "The new version of ASP.NET Web Forms introduces a number of improvements focused on improving user experience when working with data. In previous versions of..."
-ms.author: wpickett
 ms.date: 02/18/2013
 ms.assetid: 0a1f88bd-97da-4ed1-86f1-605199dc75a4
 msc.legacyurl: /web-forms/overview/getting-started/hands-on-labs/whats-new-in-web-forms-in-aspnet-45
@@ -15,25 +14,25 @@ ms.custom: sfi-image-nochange
 by [Web Camps Team](https://twitter.com/webcamps)
 
 > The new version of ASP.NET Web Forms introduces a number of improvements focused on improving user experience when working with data.
-> 
+>
 > In previous versions of Web Forms, when using data-binding to emit the value of an object member, you used the data-binding expressions Bind() or Eval(). In the new version of ASP.NET, you are able to declare what type of data a control is going to be bound to by using a new ItemType property. Setting this property will enable you to use a strongly-typed variable to receive the full benefits of the Visual Studio development experience, such as IntelliSense, member navigation, and compile-time checking.
-> 
+>
 > With the data-bound controls, you can now also specify your own custom methods for selecting, updating, deleting and inserting data, simplifying the interaction between the page controls and your application logic. Additionally, model binding capabilities have been added to ASP.NET, which means you can map data from the page directly into method type parameters.
-> 
+>
 > Validating user input should also be easier with the latest version of Web Forms. You can now annotate your model classes with validation attributes from the **System.ComponentModel.DataAnnotations** namespace and request that all your site controls validate user input using that information. Client-side validation in Web Forms is now integrated with jQuery, providing cleaner client-side code and unobtrusive JavaScript features.
-> 
+>
 > In the request validation area, improvements have been made to make it easier to selectively turn off request validation for specific parts of your applications or read invalidated request data.
-> 
+>
 > Some improvements have been made to Web Forms server controls to take advantage of new features of HTML5:
-> 
+>
 > - The TextMode property of the TextBox control has been updated to support the new HTML5 input types like email, datetime, and so on.
 > - The FileUpload control now supports multiple file uploads from browsers that support this HTML5 feature.
 > - Validator controls now support validating HTML5 input elements.
 > - New HTML5 elements that have attributes that represent a URL now support runat=&quot;server&quot;. As a result, you can use ASP.NET conventions in URL paths, like the ~ operator to represent the application root (for example, &lt;video runat=&quot;server&quot; src=&quot;~/myVideo.wmv&quot;&gt;&lt;/video&gt;).
 > - The UpdatePanel control has been fixed to support posting HTML5 input fields.
-> 
+>
 > In the official ASP.NET portal you can find more examples of the new features in ASP.NET WebForms 4.5: [What's New in ASP.NET 4.5 and Visual Studio 2012](../../../../whitepapers/whats-new-in-aspnet-45-and-visual-studio-2012.md#_Toc318097385)
-> 
+>
 > All sample code and snippets are included in the [Web Camps Training Kit](https://github.com/Microsoft-Web/WebCampTrainingKit).
 
 <a id="Objectives"></a>
@@ -390,15 +389,15 @@ ASP.NET 4.5 introduces data annotations validation for Web Forms. Instead of hav
 
     > [!NOTE]
     > .NET Framework 4.5 has extended the existing data annotation collection. These are some of the data annotations you can use: [CreditCard], [Phone], [EmailAddress], [Range], [Compare], [Url], [FileExtensions], [Required], [Key], [RegularExpression].
-    > 
+    >
     > Some usage examples:
-    > 
+    >
     > [Key]: Specifies that an attribute is the unique identifier
-    > 
+    >
     > [Range(0.4, 0.5, ErrorMessage=&quot;{Write an error message}&quot;]: Double range
-    > 
+    >
     > [EmailAddress(ErrorMessage=&quot;Invalid Email&quot;), MaxLength(56)]: Two annotations in the same line.
-    > 
+    >
     > You can also define your own error messages within each attribute.
 3. Open **CustomerDetails.aspx** and remove all the RequiredFieldValidators for the first and last name fields in the in EditItemTemplate and InsertItemTemplate sections of the FormView control.
 
@@ -838,4 +837,3 @@ With code snippets, you have all the code you need at your fingertips. The lab d
 ![Pick the relevant snippet from the list, by clicking on it](whats-new-in-web-forms-in-aspnet-45/_static/image55.png "Pick the relevant snippet from the list, by clicking on it")
 
 *Pick the relevant snippet from the list, by clicking on it*
-

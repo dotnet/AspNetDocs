@@ -3,7 +3,6 @@ uid: web-pages/overview/ui-layouts-and-themes/4-working-with-forms
 title: "Working with HTML Forms in ASP.NET Web Pages (Razor) Sites | Microsoft Docs"
 author: Rick-Anderson
 description: "A form is a section of an HTML document where you put user-input controls, like text boxes, check boxes, radio buttons, and pull-down lists. You use forms wh..."
-ms.author: wpickett
 ms.date: 02/10/2014
 ms.assetid: f3f4b8c8-e8f6-4474-ad94-69228a6c01ee
 msc.legacyurl: /web-pages/overview/ui-layouts-and-themes/4-working-with-forms
@@ -14,27 +13,27 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article describes how to process an HTML form (with text boxes and buttons) when you are working in an ASP.NET Web Pages (Razor) website.
-> 
-> **What you'll learn:** 
-> 
+>
+> **What you'll learn:**
+>
 > - How to create an HTML form.
 > - How to read user input from the form.
 > - How to validate user input.
 > - How to restore form values after the page is submitted.
-> 
+>
 > These are the ASP.NET programming concepts introduced in the article:
-> 
+>
 > - The `Request` object.
 > - Input validation.
 > - HTML encoding.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 3
->   
-> 
+>
+>
 > This tutorial also works with ASP.NET Web Pages 2.
 
 ## Creating a Simple HTML Form
@@ -70,17 +69,17 @@ To process the form, you add code that reads the submitted field values and does
     Form values are stored in the `Request.Form` object as strings. Therefore, when you have to work with a value as a number or a date or some other type, you have to convert it from a string to that type. In the example, the `AsInt` method of the `Request.Form` is used to convert the value of the employees field (which contains an employee count) to an integer.
 2. Launch the page in your browser, fill in the form fields, and click **Submit**. The page displays the values you entered.
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > <a id="SB_HTMLEncoding"></a>
 > ### HTML Encoding for Appearance and Security
-> 
+>
 > HTML has special uses for characters like `<`, `>`, and `&`. If these special characters appear where they're not expected, they can ruin the appearance and functionality of your web page. For example, the browser interprets the `<` character (unless it's followed by a space) as the beginning of an HTML element, like `<b>` or `<input ...>`. If the browser doesn't recognize the element, it simply discards the string that begins with `<` until it reaches something that it again recognizes. Obviously, this can result in some weird rendering in the page.
-> 
+>
 > HTML encoding replaces these reserved characters with a code that browsers interpret as the correct symbol. For example, the `<` character is replaced with `&lt;` and the `>` character is replaced with `&gt;`. The browser renders these replacement strings as the characters that you want to see.
-> 
+>
 > It's a good idea to use HTML encoding any time you display strings (input) that you got from a user. If you don't, a user can try to get your web page to run a malicious script or do something else that compromises your site security or that's just not what you intend. (This is particularly important if you take user input, store it someplace, and then display it later &#8212; for example, as a blog comment, user review, or something like that.)
-> 
+>
 > To help prevent these problems, ASP.NET Web Pages automatically HTML-encodes any text content that you output from your code. For example, when you display the content of a variable or an expression using code such as `@MyVar`, ASP.NET Web Pages automatically encodes the output.
 
 ## Validating User Input
@@ -89,7 +88,7 @@ Users make mistakes. You ask them to fill in a field, and they forget to, or you
 
 This procedure shows how to validate all three form fields to make sure the user didn't leave them blank. You also check that the employee count value is a number. If there are errors, you'll display an error message that tells the user what values didn't pass validation.
 
-1. In the *Form.cshtml* file, replace the first block of code with the following code: 
+1. In the *Form.cshtml* file, replace the first block of code with the following code:
 
     [!code-cshtml[Main](4-working-with-forms/samples/sample3.cshtml)]
 
@@ -116,7 +115,7 @@ When you tested the page in the previous section, you might have noticed that if
 
 You can fix this easily, however. You have access to the values that were submitted (in the `Request.Form` object, so you can fill those values back into the form fields when the page is rendered.
 
-1. In the *Form.cshtml* file, replace the `value` attributes of the `<input>` elements using the `value` attribute.: 
+1. In the *Form.cshtml* file, replace the `value` attributes of the `<input>` elements using the `value` attribute.:
 
     [!code-cshtml[Main](4-working-with-forms/samples/sample5.cshtml?highlight=13,19,25)]
 
@@ -132,4 +131,3 @@ You can fix this easily, however. You have access to the values that were submit
 - [Using Forms and Processing User Input](https://msdn.microsoft.com/library/ms525182(VS.90).aspx)
 - [Validating User Input in ASP.NET Web Pages Sites](https://go.microsoft.com/fwlink/?LinkId=253002)
 - [Using AutoComplete in HTML Forms](https://msdn.microsoft.com/library/ms533032(VS.85).aspx)
-

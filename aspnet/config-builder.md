@@ -3,7 +3,6 @@ uid: config-builder
 title: Configuration builders for ASP.NET
 author: rick-anderson
 description: Learn how to get configuration data from sources other than web.config values from external sources.
-ms.author: tdykstra
 ms.date: 7/17/2020
 msc.type: content
 ms.custom:
@@ -109,7 +108,7 @@ For example, using the previous *web.config* file, the keys/values in the previo
 
 ### stripPrefix
 
-`stripPrefix`: boolean, defaults to `false`. 
+`stripPrefix`: boolean, defaults to `false`.
 
 The preceding XML markup separates app settings from connection strings but requires all the keys in the *web.config* file to use the specified prefix. For example, the prefix `AppSetting` must be added to the `ServiceID` key ("AppSetting_ServiceID"). With `stripPrefix`, the prefix is not used in the *web.config* file. The prefix is required in the configuration builder source (for example, in the environment.) We anticipate most developers will use `stripPrefix`.
 
@@ -158,7 +157,7 @@ The `Expand` behavior of the builders searches the raw XML for tokens that look 
 
 ```xml
 <add name="Environment"
-    [mode|prefix|stripPrefix|tokenPattern] 
+    [mode|prefix|stripPrefix|tokenPattern]
     type="Microsoft.Configuration.ConfigurationBuilders.EnvironmentConfigBuilder,
     Microsoft.Configuration.ConfigurationBuilders.Environment" />
 ```
@@ -197,7 +196,7 @@ Configuration attributes for `UserSecretsConfigBuilder`:
 
 * `userSecretsId` - This is the preferred method for identifying an XML secrets file. It works similar to .NET Core, which uses a `UserSecretsId` project property to store this identifier. The string must be unique, it doesn't need to be a GUID. With this attribute, the `UserSecretsConfigBuilder` look in a well-known local location (`%APPDATA%\Microsoft\UserSecrets\<UserSecrets Id>\secrets.xml`) for a secrets file belonging to this identifier.
 * `userSecretsFile` - An optional attribute specifying the file containing the secrets. The `~` character can be used at the start to reference the application root. Either this attribute or the `userSecretsId` attribute is required. If both are specified, `userSecretsFile` takes precedence.
-* `optional`: boolean, default value `true` - Prevents an exception if the secrets file cannot be found. 
+* `optional`: boolean, default value `true` - Prevents an exception if the secrets file cannot be found.
 * The `name` attribute value is arbitrary.
 
 The secrets file has the following format:
@@ -313,4 +312,3 @@ The `KeyValueConfigBuilder` base class provides much of the work and consistent 
 
 * [Configuration Builders GitHub repository](https://github.com/aspnet/MicrosoftConfigurationBuilders)
 * [Service-to-service authentication to Azure Key Vault using .NET](/azure/key-vault/service-to-service-authentication#connection-string-support)
-

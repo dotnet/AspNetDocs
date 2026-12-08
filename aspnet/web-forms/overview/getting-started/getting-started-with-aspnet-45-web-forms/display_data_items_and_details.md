@@ -3,7 +3,6 @@ uid: web-forms/overview/getting-started/getting-started-with-aspnet-45-web-forms
 title: "Display Data Items and Details | Microsoft Docs"
 author: Erikre
 description: "This tutorial series will show you the basics of building an ASP.NET Web Forms application with ASP.NET 4.7 and Microsoft Visual Studio 2017"
-ms.author: wpickett
 ms.date: 1/04/2019
 ms.assetid: 64a491a8-0ed6-4c2f-9c1c-412962eb6006
 msc.legacyurl: /web-forms/overview/getting-started/getting-started-with-aspnet-45-web-forms/display_data_items_and_details
@@ -49,7 +48,7 @@ Coding by hand involves:
 2. Checking if it's null
 3. Converting it to an appropriate type
 4. Checking conversion success
-5. Using the value in the query 
+5. Using the value in the query
 
 This approach lets you have full control over your data-access logic.
 
@@ -62,7 +61,7 @@ Model binding lets you bind results with far less code and gives you the ability
 In this tutorial, you'll use model binding to bind data. To configure a data control to use model binding to select data, you set the control's `SelectMethod` property to a method name in the page's code. The data control calls the method at the appropriate time in the page life cycle and automatically binds the returned data. There's no need to explicitly call the `DataBind` method.
 
 1. In **Solution Explorer**, open *ProductList.aspx*.
-2. Replace the existing markup with this markup:   
+2. Replace the existing markup with this markup:
 
     [!code-aspx-csharp[Main](display_data_items_and_details/samples/sample1.aspx)]
 
@@ -83,7 +82,7 @@ You're also using model binding to specify a `SelectMethod` value. This value (`
 In this step, you'll add code to populate the **ListView** control with product data from the database. The code supports showing all products and  individual category products.
 
 1. In **Solution Explorer**, right-click *ProductList.aspx* and then select **View Code**.
-2. Replace the existing code in the *ProductList.aspx.cs* file with this:   
+2. Replace the existing code in the *ProductList.aspx.cs* file with this:
 
     [!code-csharp[Main](display_data_items_and_details/samples/sample3.cs)]
 
@@ -103,16 +102,16 @@ The sources of values for these methods are referred to as *value providers* (su
 
 Run the application now to view all products or a category's products.
 
-1. Press **F5** while in Visual Studio to run the application.  
+1. Press **F5** while in Visual Studio to run the application.
    The browser opens and shows the *Default.aspx* page.
 
-2. Select **Cars** from the product category navigation menu.  
-   The *ProductList.aspx* page displays showing only **Cars** category products. Later in this tutorial, you'll display product details.  
+2. Select **Cars** from the product category navigation menu.
+   The *ProductList.aspx* page displays showing only **Cars** category products. Later in this tutorial, you'll display product details.
 
     ![Display Data Items and Details - Cars](display_data_items_and_details/_static/image2.png)
 
-3. Select **Products** from the navigation menu at the top.  
-   Again, the *ProductList.aspx* page is displayed, however this time it shows the entire list of products.   
+3. Select **Products** from the navigation menu at the top.
+   Again, the *ProductList.aspx* page is displayed, however this time it shows the entire list of products.
 
     ![Screenshot of the ProductList.aspx page showing the entire list of products.](display_data_items_and_details/_static/image3.png)
 
@@ -126,16 +125,16 @@ Next, you'll modify the markup in the *ProductDetails.aspx* page that you added 
 
 2. Replace the existing markup with this markup:
 
-    [!code-aspx-csharp[Main](display_data_items_and_details/samples/sample5.aspx)] 
+    [!code-aspx-csharp[Main](display_data_items_and_details/samples/sample5.aspx)]
 
     This code uses a **FormView** control to display specific product details. This markup uses methods like the methods used to display data in the *ProductList.aspx* page. The **FormView** control is used to display a single record at a time from a data source. When you use the **FormView** control, you create templates to display and edit data-bound values. These templates contain controls, binding expressions, and formatting that define the form's look and functionality.
 
 Connecting the previous markup to the database requires additional code.
 
-1. In **Solution Explorer**, right-click *ProductDetails.aspx* and then click **View Code**.  
+1. In **Solution Explorer**, right-click *ProductDetails.aspx* and then click **View Code**.
    The *ProductDetails.aspx.cs* file is displayed.
 
-2. Replace the existing code with this code:   
+2. Replace the existing code with this code:
 
     [!code-csharp[Main](display_data_items_and_details/samples/sample6.cs)]
 
@@ -145,17 +144,17 @@ This code checks for a "`productID`" query-string value. If a valid query-string
 
 Now you can run the application to see an individual product displayed based on product ID.
 
-1. Press **F5** while in Visual Studio to run the application.  
+1. Press **F5** while in Visual Studio to run the application.
    The browser opens and shows the *Default.aspx* page.
 
-2. Select **Boats** from the category navigation menu.  
+2. Select **Boats** from the category navigation menu.
    The *ProductList.aspx* page is displayed.
 
 3. Select **Paper Boat** from the product list.
    The *ProductDetails.aspx* page is displayed.
 
     ![Screenshot of the Paper Boat Product Details page.](display_data_items_and_details/_static/image4.png)
-    
+
 4. Close the browser.
 
 ## Additional resources
@@ -164,9 +163,8 @@ Now you can run the application to see an individual product displayed based on 
 
 ## Next steps
 
-In this tutorial, you added markup and code to display products and product details. You learned about strongly typed data controls, model binding, and value providers. In the next tutorial, you'll add a shopping cart to the Wingtip Toys sample application. 
+In this tutorial, you added markup and code to display products and product details. You learned about strongly typed data controls, model binding, and value providers. In the next tutorial, you'll add a shopping cart to the Wingtip Toys sample application.
 
 > [!div class="step-by-step"]
 > [Previous](ui_and_navigation.md)
 > [Next](shopping-cart.md)
-

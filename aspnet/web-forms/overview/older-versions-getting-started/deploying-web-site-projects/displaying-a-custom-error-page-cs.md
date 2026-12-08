@@ -3,7 +3,6 @@ uid: web-forms/overview/older-versions-getting-started/deploying-web-site-projec
 title: "Displaying a Custom Error Page (C#) | Microsoft Docs"
 author: rick-anderson
 description: "What does the user see when a runtime error occurs in an ASP.NET web application? The answer depends on how the website's &lt;customErrors&gt; configuration.... (C#)"
-ms.author: wpickett
 ms.date: 06/09/2009
 ms.assetid: cb061642-faf3-41b2-9372-69e13444d458
 msc.legacyurl: /web-forms/overview/older-versions-getting-started/deploying-web-site-projects/displaying-a-custom-error-page-cs
@@ -42,7 +41,7 @@ Note the exception information presented in **Figure 1**. The exception message,
 
 [![Screenshot that shows the exception details YSOD that include information about the exception.](displaying-a-custom-error-page-cs/_static/image2.png)](displaying-a-custom-error-page-cs/_static/image1.png)
 
-**Figure 1**: The Exception Details YSOD Includes Information About the Exception  
+**Figure 1**: The Exception Details YSOD Includes Information About the Exception
  ([Click to view full-size image](displaying-a-custom-error-page-cs/_static/image3.png))
 
 The other type of YSOD is the Runtime Error YSOD, and is shown in **Figure 2**. The Runtime Error YSOD informs the visitor that a run-time error has occurred, but it does not include any information about the exception that was thrown. (It does, however, provide instructions on how to make the error details viewable by modifying the `Web.config` file, which is part of what makes such a YSOD look unprofessional.)
@@ -54,14 +53,14 @@ By default, the Runtime Error YSOD is shown to users visiting remotely (through 
 
 [![Screenshot that shows the runtime error YSOD doesn't include any error details.](displaying-a-custom-error-page-cs/_static/image5.png)](displaying-a-custom-error-page-cs/_static/image4.png)
 
-**Figure 2**: The Runtime Error YSOD Does Not Include Any Error Details  
+**Figure 2**: The Runtime Error YSOD Does Not Include Any Error Details
  ([Click to view full-size image](displaying-a-custom-error-page-cs/_static/image6.png))
 
 The third type of error page is the custom error page, which is a web page that you create. The benefit of a custom error page is that you have complete control over the information that is displayed to the user along with the page's look and feel; the custom error page can use the same master page and styles as your other pages. The "Using a Custom Error Page" section walks through creating a custom error page and configuring it to display in the event of an unhandled exception. **Figure 3** offers a sneak peak of this custom error page. As you can see, the look and feel of the error page is much more professional-looking than either of the Yellow Screens of Death shown in Figures 1 and 2.
 
 [![Screenshot that shows a custom error page that demonstrates a more tailored look and feel.](displaying-a-custom-error-page-cs/_static/image8.png)](displaying-a-custom-error-page-cs/_static/image7.png)
 
-**Figure 3**: A Custom Error Page Offers a More Tailored Look and Feel  
+**Figure 3**: A Custom Error Page Offers a More Tailored Look and Feel
  ([Click to view full-size image](displaying-a-custom-error-page-cs/_static/image9.png))
 
 Take a moment to inspect the browser's Address bar in **Figure 3**. Note that the Address bar shows the URL of the custom error page (`/ErrorPages/Oops.aspx`). In Figures 1 and 2 the Yellow Screens of Death are shown in the same page that the error originated from (`Genre.aspx`). The custom error page is passed the URL of the page where the error occurred via the `aspxerrorpath` querystring parameter.
@@ -93,7 +92,7 @@ Next, spend a few minutes creating the content for the error page. I've created 
 
 [![Screenshot that shows the custom error page and associated message.](displaying-a-custom-error-page-cs/_static/image13.png)](displaying-a-custom-error-page-cs/_static/image12.png)
 
-**Figure 5**: Design Your Custom Error Page  
+**Figure 5**: Design Your Custom Error Page
  ([Click to view full-size image](displaying-a-custom-error-page-cs/_static/image14.png))
 
 With the error page completed, configure the web application to use the custom error page in lieu of the Runtime Error YSOD. This is accomplished by specifying the URL of the error page in the `<customErrors>` section's `defaultRedirect` attribute. Add the following markup to your application's `Web.config` file:
@@ -118,7 +117,7 @@ What this means for the web application in production is that if a user requests
 
 [![Screenshot that shows how the A S P dot NET runtime displays the configured error page.](displaying-a-custom-error-page-cs/_static/image16.png)](displaying-a-custom-error-page-cs/_static/image15.png)
 
-**Figure 6**: The ASP.NET Runtime Displays the Configured Error Page In Response to an Invalid Request 
+**Figure 6**: The ASP.NET Runtime Displays the Configured Error Page In Response to an Invalid Request
 ([Click to view full-size image](displaying-a-custom-error-page-cs/_static/image17.png))
 
 By default, all types of errors cause the same custom error page to be displayed. However, you can specify a different custom error page for a specific HTTP status code using `<error>` children elements within the `<customErrors>` section. For example, to have a different error page displayed in the event of a page not found error, which has an HTTP status code of 404, update the `<customErrors>` section to include the following markup:
@@ -132,8 +131,8 @@ With this change in place, whenever a user visiting remotely requests an ASP.NET
 
 [![Screenshot that shows the custom 4 O 4 error page.](displaying-a-custom-error-page-cs/_static/image19.png)](displaying-a-custom-error-page-cs/_static/image18.png)
 
-**Figure 7**: The Custom 404 Error Page Displays a More Targeted Message Than `Oops.aspx`  
-([Click to view full-size image](displaying-a-custom-error-page-cs/_static/image20.png)) 
+**Figure 7**: The Custom 404 Error Page Displays a More Targeted Message Than `Oops.aspx`
+([Click to view full-size image](displaying-a-custom-error-page-cs/_static/image20.png))
 
 Because you know that the `404.aspx` page is only reached when the user makes a request for a page that was not found, you can enhance this custom error page to include functionality to help the user address this specific type of error. For example, you could build a database table that maps known bad URLs to good URLs, and then have the `404.aspx` custom error page run a query against that table and suggest pages the user may be trying to reach.
 
@@ -164,4 +163,3 @@ For more information on the topics discussed in this tutorial, refer to the foll
 > [!div class="step-by-step"]
 > [Previous](strategies-for-database-development-and-deployment-cs.md)
 > [Next](processing-unhandled-exceptions-cs.md)
-

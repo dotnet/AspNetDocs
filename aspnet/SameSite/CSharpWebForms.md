@@ -2,7 +2,6 @@
 title: SameSite cookie sample for ASP.NET 4.7.2 C# WebForms
 author: blowdart
 description: SameSite cookie sample for ASP.NET 4.7.2 C# WebForms
-ms.author: tdykstra
 ms.date: 2/15/2019
 uid: samesite/CSharpWebForms
 ---
@@ -42,7 +41,7 @@ Response.Cookies.Add(sameSiteCookie);
 
 [!INCLUDE[](~/includes/MTcomments.md)]
 
-The default sameSite attribute for a forms authentication cookie is set in the `cookieSameSite` parameter of the forms authentication settings in `web.config` 
+The default sameSite attribute for a forms authentication cookie is set in the `cookieSameSite` parameter of the forms authentication settings in `web.config`
 
 ```xml
 <system.web>
@@ -57,13 +56,13 @@ The default sameSite attribute for session state is also set in the 'cookieSameS
 
 ```xml
 <system.web>
-  <sessionState cookieSameSite="None">     
+  <sessionState cookieSameSite="None">
   </sessionState>
 </system.web>
 ```
 
 The November 2019 update to .NET changed the default settings for Forms Authentication and Session to `lax` as is the most compatible setting, however if you embed pages
-into iframes you may need to revert this setting to None, and then add the [interception](#interception) code shown below to adjust the `none` 
+into iframes you may need to revert this setting to None, and then add the [interception](#interception) code shown below to adjust the `none`
 behavior depending on browser capability.
 
 ### Running the sample
@@ -122,11 +121,11 @@ public static void AdjustSpecificCookieSettings()
         var cookies = context.Response.Cookies;
         for (var i = 0; i < cookies.Count; i++)
         {
-            var cookie = cookies[i]; 
+            var cookie = cookies[i];
             // Forms auth: ".ASPXAUTH"
             // Session: "ASP.NET_SessionId"
             if (string.Equals(".ASPXAUTH", cookie.Name, StringComparison.Ordinal))
-            { 
+            {
                 if (SameSite.BrowserDetection.DisallowsSameSiteNone(userAgent))
                 {
                     cookie.SameSite = -1;

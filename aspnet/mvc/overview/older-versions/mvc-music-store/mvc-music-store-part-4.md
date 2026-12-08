@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/mvc-music-store/mvc-music-store-part-4
 title: "Part 4: Models and Data Access | Microsoft Docs"
 author: jongalloway
 description: "This tutorial series details all of the steps taken to build the ASP.NET MVC Music Store sample application. Part 4 covers Models and Data Access."
-ms.author: tdykstra
 ms.date: 05/04/2022
 ms.assetid: ab55ca81-ab9b-44a0-8700-dc6da2599335
 msc.legacyurl: /mvc/overview/older-versions/mvc-music-store/mvc-music-store-part-4
@@ -16,10 +15,10 @@ ms.custom:
 
 by [Jon Galloway](https://github.com/jongalloway)
 
-> The MVC Music Store is a tutorial application that introduces and explains step-by-step how to use ASP.NET MVC and Visual Studio for web development.  
->   
+> The MVC Music Store is a tutorial application that introduces and explains step-by-step how to use ASP.NET MVC and Visual Studio for web development.
+>
 > The MVC Music Store is a lightweight sample store implementation which sells music albums online, and implements basic site administration, user sign-in, and shopping cart functionality.
-> 
+>
 > This tutorial series details all of the steps taken to build the ASP.NET MVC Music Store sample application. Part 4 covers Models and Data Access.
 
 So far, we've just been passing "dummy data" from our Controllers to our View templates. Now we're ready to hook up a real database. In this tutorial we'll be covering how to use SQL Server Compact Edition (often called SQL CE) as our database engine. SQL CE is a free, embedded, file based database that doesn't require any installation or configuration, which makes it really convenient for local development.
@@ -151,4 +150,3 @@ We're now able to browse from our Store page to a Genre page, which lists the av
 > [!div class="step-by-step"]
 > [Previous](mvc-music-store-part-3.md)
 > [Next](mvc-music-store-part-5.md)
-

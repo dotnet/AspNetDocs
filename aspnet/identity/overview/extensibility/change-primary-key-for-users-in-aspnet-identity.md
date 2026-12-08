@@ -3,7 +3,6 @@ uid: identity/overview/extensibility/change-primary-key-for-users-in-aspnet-iden
 title: "Change Primary Key for Users in ASP.NET Identity - ASP.NET 4.x"
 author: Rick-Anderson
 description: "In Visual Studio 2013, the default web application uses a string value for the key for user accounts. ASP.NET Identity enables you to change the type of the..."
-ms.author: tdykstra
 ms.date: 09/30/2014
 ms.assetid: 44925849-5762-4504-a8cd-8f0cd06f6dc3
 msc.legacyurl: /identity/overview/extensibility/change-primary-key-for-users-in-aspnet-identity
@@ -15,12 +14,12 @@ ms.custom: sfi-image-nochange
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > In Visual Studio 2013, the default web application uses a string value for the key for user accounts. ASP.NET Identity enables you to change the type of the key to meet your data requirements. For example, you can change the type of the key from a string to an integer.
-> 
+>
 > This topic shows how to start with the default web application and change the user account key to an integer. You can use the same modifications to implement any type of key in your project. It shows how to make these changes in the default web application, but you could apply similar modifications to a customized application. It shows the changes needed when working with MVC or Web Forms.
-> 
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - Visual Studio 2013 with Update 2 (or later)
 > - ASP.NET Identity 2.1 or later
 
@@ -270,4 +269,3 @@ If you have previously created the ASP.NET Identity tables with a different prim
 - [Migrating an Existing Website from SQL Membership to ASP.NET Identity](../migrations/migrating-an-existing-website-from-sql-membership-to-aspnet-identity.md)
 - [Migrating Universal Provider Data for Membership and User Profiles to ASP.NET Identity](../migrations/migrating-universal-provider-data-for-membership-and-user-profiles-to-aspnet-identity.md)
 - [Sample application](https://github.com/aspnet/samples/tree/master/samples/aspnet/Identity/ChangePK) with changed primary key
-

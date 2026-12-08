@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/contact-manager/iteration-4-make-the-applicat
 title: "Iteration #4 – Make the application loosely coupled (VB) | Microsoft Docs"
 author: rick-anderson
 description: "In this fourth iteration, we take advantage of several software design patterns to make it easier to maintain and modify the Contact Manager application. For... (VB)"
-ms.author: tdykstra
 ms.date: 02/20/2009
 ms.assetid: 92c70297-4430-4e4e-919a-9c2333a8d09a
 msc.legacyurl: /mvc/overview/older-versions-1/contact-manager/iteration-4-make-the-application-loosely-coupled-vb
@@ -43,8 +42,8 @@ In this fourth iteration of the Contact Manager application, we refactor the app
 
 Currently, all of the data access and validation logic used by the Contact Manager application is contained in the controller classes. This is a bad idea. Whenever you need to modify one part of your application, you risk introducing bugs into another part of your application. For example, if you modify your validation logic, you risk introducing new bugs into your data access or controller logic.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > (SRP), a class should never have more than one reason to change. Mixing controller, validation, and database logic is a massive violation of the Single Responsibility Principle.
 
 There are several reasons that you might need to modify your application. You might need to add a new feature to your application, you might need to fix a bug in your application, or you might need to modify how a feature of your application is implemented. Applications are rarely static. They tend to grow and mutate over time.
@@ -55,8 +54,8 @@ When an application is loosely coupled, on the other hand, you can make changes 
 
 In this iteration, we take advantage of several software design patterns that enable us to refactor our Contact Manager application into a more loosely coupled application. When we are done, the Contact Manager won t do anything that it didn't do before. However, we'll be able to change the application more easily in the future.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > Refactoring is the process of rewriting an application in such a way that it does not lose any existing functionality.
 
 ## Using the Repository Software Design Pattern
@@ -92,8 +91,8 @@ If our application code is programmed against the IContactManagerRepository inte
 
 Programming against interfaces (abstractions) instead of concrete classes makes our application more resilient to change.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > You can quickly create an interface from a concrete class within Visual Studio by selecting the menu option Refactor, Extract Interface. For example, you can create the EntityContactManagerRepository class first and then use Extract Interface to generate the IContactManagerRepository interface automatically.
 
 ## Using the Dependency Injection Software Design Pattern
@@ -114,8 +113,8 @@ This makes it easy to switch implementations of the IContactManagerRepository cl
 
 Constructor Dependency injection also makes the Contact controller class very testable. In your unit tests, you can instantiate the Contact controller by passing a mock implementation of the IContactManagerRepository class. This feature of Dependency Injection will be very important to us in the next iteration when we build unit tests for the Contact Manager application.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > If you want to completely decouple the Contact controller class from a particular implementation of the IContactManagerRepository interface then you can take advantage of a framework that supports Dependency Injection such as StructureMap or the Microsoft Entity Framework (MEF). By taking advantage of a Dependency Injection framework, you never need to refer to a concrete class in your code.
 
 ## Creating a Service Layer
@@ -185,4 +184,3 @@ Finally, we took advantage of a software design pattern named the Dependency Inj
 > [!div class="step-by-step"]
 > [Previous](iteration-3-add-form-validation-vb.md)
 > [Next](iteration-5-create-unit-tests-vb.md)
-

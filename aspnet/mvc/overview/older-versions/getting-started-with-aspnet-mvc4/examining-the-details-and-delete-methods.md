@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/getting-started-with-aspnet-mvc4/examining-the-
 title: "Examining the Details and Delete Action Methods | Microsoft Docs"
 author: Rick-Anderson
 description: "In this section, you'll examine the automatically generated Details and Delete methods."
-ms.author: tdykstra
 ms.date: 08/28/2012
 ms.assetid: 11425ff3-09fc-4efa-be9a-b53bce503460
 msc.legacyurl: /mvc/overview/older-versions/getting-started-with-aspnet-mvc4/examining-the-details-and-delete-methods
@@ -60,9 +59,8 @@ After you have built and tested a web application, the next step is to make it a
 
 Feedback is welcome.
 
-— [Rick Anderson](/archive/blogs/rickAndy/) twitter: [@RickAndMSFT](https://twitter.com/RickAndMSFT)  
+— [Rick Anderson](/archive/blogs/rickAndy/) twitter: [@RickAndMSFT](https://twitter.com/RickAndMSFT)
 — [Scott Hanselman](http://www.hanselman.com/blog/) twitter: [@shanselman](https://twitter.com/shanselman)
 
 > [!div class="step-by-step"]
 > [Previous](adding-validation-to-the-model.md)
-

@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/web-deployment-in-the-enterprise/building-and
 title: "Building and Packaging Web Application Projects | Microsoft Docs"
 author: jrjlee
 description: "When you want to deploy a web application project to a remote server environment, your first task is to build the project and generate a web deployment packa..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: 94e92f80-a7e3-4d18-9375-ff8be5d666ac
 msc.legacyurl: /web-forms/overview/deployment/web-deployment-in-the-enterprise/building-and-packaging-web-application-projects
@@ -15,7 +14,7 @@ ms.custom: sfi-image-nochange
 by [Jason Lee](https://github.com/jrjlee)
 
 > When you want to deploy a web application project to a remote server environment, your first task is to build the project and generate a web deployment package. This topic describes how the build process works for web application projects. In particular, it explains:
-> 
+>
 > - How the Web Publishing Pipeline (WPP) extends the build process to include deployment functionality.
 > - How the Internet Information Services (IIS) Web Deployment Tool (Web Deploy) turns your web application into a deployment package.
 > - How the build and packaging process works and what files are created.
@@ -44,7 +43,7 @@ This target uses the **MSBuild** task to build various projects. Notice the **De
 The **Package** target is defined in the *Microsoft.Web.Publishing.targets* file. Essentially, this target takes the build output of your web application project and turns it into a web deployment package that can be published to an IIS web server.
 
 > [!NOTE]
-> To view a project file (for example, <em>ContactManager.Mvc.csproj</em>) in Visual Studio 2010, you first need to unload the project from your solution. In the <strong>Solution Explorer</strong> window, right-click the project node, and then click <strong>Unload Project</strong>. Right-click the project node again, and then click <strong>Edit</strong><em>[project file]</em>). The project file will open in its raw XML form. Remember to reload the project when you're done.  
+> To view a project file (for example, <em>ContactManager.Mvc.csproj</em>) in Visual Studio 2010, you first need to unload the project from your solution. In the <strong>Solution Explorer</strong> window, right-click the project node, and then click <strong>Unload Project</strong>. Right-click the project node again, and then click <strong>Edit</strong><em>[project file]</em>). The project file will open in its raw XML form. Remember to reload the project when you're done.
 > For more information on MSBuild targets, tasks, and <strong>Import</strong> statements, see [Understanding the Project File](understanding-the-project-file.md). For a more in-depth introduction to project files and the WPP, see [Inside the Microsoft Build Engine: Using MSBuild and Team Foundation Build](https://www.amazon.com/Inside-Microsoft%C2%AE-Build-Engine-Foundation/dp/0735626286) by Sayed Ibrahim Hashimi and William Bartholomew, ISBN: 978-0-7356-4524-0.
 
 ## What Is a Web Deployment Package?
@@ -90,4 +89,3 @@ For a more in-depth introduction to project files and the WPP, see [Inside the M
 > [!div class="step-by-step"]
 > [Previous](understanding-the-build-process.md)
 > [Next](configuring-parameters-for-web-package-deployment.md)
-

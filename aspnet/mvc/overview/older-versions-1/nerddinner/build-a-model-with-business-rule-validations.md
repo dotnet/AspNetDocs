@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/nerddinner/build-a-model-with-business-rule-v
 title: "Build a Model with Business Rule Validations | Microsoft Docs"
 author: rick-anderson
 description: "Step 3 shows how to create a model that we can use to both query and update the database for our NerdDinner application."
-ms.author: tdykstra
 ms.date: 07/27/2010
 ms.assetid: 0bc191b2-4311-479a-a83a-7f1b1c32e6fe
 msc.legacyurl: /mvc/overview/older-versions-1/nerddinner/build-a-model-with-business-rule-validations
@@ -16,9 +15,9 @@ by [Microsoft](https://github.com/microsoft)
 [Download PDF](http://aspnetmvcbook.s3.amazonaws.com/aspnetmvc-nerdinner_v1.pdf)
 
 > This is step 3 of a free ["NerdDinner" application tutorial](introducing-the-nerddinner-tutorial.md) that walks-through how to build a small, but complete, web application using ASP.NET MVC 1.
-> 
+>
 > Step 3 shows how to create a model that we can use to both query and update the database for our NerdDinner application.
-> 
+>
 > If you are using ASP.NET MVC 3, we recommend you follow the [Getting Started With MVC 3](../../older-versions/getting-started-with-aspnet-mvc3/cs/intro-to-aspnet-mvc-3.md) or [MVC Music Store](../../older-versions/mvc-music-store/mvc-music-store-part-1.md) tutorials.
 
 ## NerdDinner Step 3: Building the Model
@@ -220,4 +219,3 @@ Let's now add some controllers and views to the project that we can use to build
 > [!div class="step-by-step"]
 > [Previous](create-a-database.md)
 > [Next](use-controllers-and-views-to-implement-a-listingdetails-ui.md)
-

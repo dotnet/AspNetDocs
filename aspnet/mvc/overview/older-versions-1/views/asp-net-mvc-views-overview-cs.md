@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/views/asp-net-mvc-views-overview-cs
 title: "ASP.NET MVC Views Overview (C#) | Microsoft Docs"
 author: StephenWalther
 description: "What is an ASP.NET MVC View and how does it differ from a HTML page? In this tutorial, Stephen Walther introduces you to Views and demonstrates how you can t... (C#)"
-ms.author: tdykstra
 ms.date: 02/16/2008
 ms.assetid: 152ab1e5-aec2-4ea7-b8cc-27a24dd9acb8
 msc.legacyurl: /mvc/overview/older-versions-1/views/asp-net-mvc-views-overview-cs
@@ -58,8 +57,8 @@ When this line of code is executed, a view is returned from the following path:
 
 \Views\Home\Fred.aspx
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > If you plan to create unit tests for your ASP.NET MVC application then it is a good idea to be explicit about view names. That way, you can create a unit test to verify that the expected view was returned by a controller action.
 
 ## Adding Content to a View
@@ -142,4 +141,3 @@ This tutorial provided a brief introduction to ASP.NET MVC views, view data, and
 
 > [!div class="step-by-step"]
 > [Next](creating-custom-html-helpers-cs.md)
-

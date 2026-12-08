@@ -3,7 +3,6 @@ uid: web-forms/overview/getting-started/code-editing-in-web-forms-pages
 title: "Code Editing ASP.NET Web Forms in Visual Studio 2013 | Microsoft Docs"
 author: Erikre
 description: This walkthrough shows how to use various features of the Visual Studio Code Editor to write code quickly while avoiding errors.
-ms.author: wpickett
 ms.date: 03/03/2014
 ms.assetid: 5344b74e-b888-479a-92bc-601a33bd61a2
 msc.legacyurl: /web-forms/overview/getting-started/code-editing-in-web-forms-pages
@@ -28,12 +27,12 @@ During this walkthrough, you will learn how to:
 
 In order to complete this walkthrough, you will need:
 
-- [Microsoft Visual Studio 2013](https://www.microsoft.com/visualstudio/11/downloads#vs) or [Microsoft Visual Studio Express 2013 for Web](https://www.microsoft.com/visualstudio/11/downloads#express-web). The .NET Framework is installed automatically. 
+- [Microsoft Visual Studio 2013](https://www.microsoft.com/visualstudio/11/downloads#vs) or [Microsoft Visual Studio Express 2013 for Web](https://www.microsoft.com/visualstudio/11/downloads#express-web). The .NET Framework is installed automatically.
 
-    > [!NOTE] 
-    > 
-    > Microsoft Visual Studio 2013 and Microsoft Visual Studio Express 2013 for Web will often be referred to as Visual Studio throughout this tutorial series.  
-    >   
+    > [!NOTE]
+    >
+    > Microsoft Visual Studio 2013 and Microsoft Visual Studio Express 2013 for Web will often be referred to as Visual Studio throughout this tutorial series.
+    >
     > If you are using Visual Studio, this walkthrough assumes that you selected the **Web Development** collection of settings the first time that you started Visual Studio. For more information, see [How to: Select Web Development Environment Settings](https://msdn.microsoft.com/library/ff521558.aspx).
 
 ## Creating a Web application project and a Page
@@ -45,16 +44,16 @@ In this part of the walkthrough, you will create a Web application project and a
 ### To create a Web application project
 
 1. Open Microsoft Visual Studio.
-2. On the **File** menu, select **New Project**.  
+2. On the **File** menu, select **New Project**.
     ![File Menu](code-editing-in-web-forms-pages/_static/image1.png)
 
     The **New Project** dialog box appears.
 3. Select the **Templates** -&gt; **Visual C#** -&gt; **Web** templates group on the left.
 4. Choose the **ASP.NET Web Application** template in the center column.
-5. Name your project ***BasicWebApp*** and click the **OK** button.   
+5. Name your project ***BasicWebApp*** and click the **OK** button.
 ![New Project dialog box](code-editing-in-web-forms-pages/_static/image2.png)
-6. Next, select the **Web Forms** template and click the **OK** button to create the project.  
-![New ASP.NET Project dialog box](code-editing-in-web-forms-pages/_static/image3.png)  
+6. Next, select the **Web Forms** template and click the **OK** button to create the project.
+![New ASP.NET Project dialog box](code-editing-in-web-forms-pages/_static/image3.png)
 
     Visual Studio creates a new project that includes prebuilt functionality based on the Web Forms template.
 
@@ -64,11 +63,11 @@ When you create a new Web Forms application using the **ASP.NET Web Application*
 
 ### To add a page to the Web application
 
-1. In **Solution Explorer**, right-click the Web application name (in this tutorial the application name is **BasicWebSite**), and then click **Add** -&gt; **New Item**.   
+1. In **Solution Explorer**, right-click the Web application name (in this tutorial the application name is **BasicWebSite**), and then click **Add** -&gt; **New Item**.
 The **Add New Item** dialog box is displayed.
-2. Select the **Visual C#** -&gt; **Web** templates group on the left. Then, select **Web Form** from the middle list and name it *FirstWebPage.aspx*.   
+2. Select the **Visual C#** -&gt; **Web** templates group on the left. Then, select **Web Form** from the middle list and name it *FirstWebPage.aspx*.
     ![Add New Item dialog box](code-editing-in-web-forms-pages/_static/image4.png)
-3. Click **Add** to add the Web Forms page to your project.  
+3. Click **Add** to add the Web Forms page to your project.
  Visual Studio creates the new page and opens it.
 4. Next, set this new page as the default startup page. In **Solution Explorer**, right-click the new page named *FirstWebPage.aspx* and select **Set As Start Page**. The next time you run this application to test our progress, you will automatically see this new page in the browser.
 
@@ -78,23 +77,23 @@ The code editor in Visual Studio helps you to avoid errors as you write code, an
 
 ### To correct simple coding errors in Visual Studio
 
-1. In **Design** view, double-click the blank page to create a handler for the **Load** event for the page.   
+1. In **Design** view, double-click the blank page to create a handler for the **Load** event for the page.
    You are using the event handler only as a place to write some code.
 2. Inside the handler, type the following line that contains an error and press **ENTER**:
 
     [!code-csharp[Main](code-editing-in-web-forms-pages/samples/sample1.cs)]
 
-   When you press **ENTER**, the code editor places green and red underlines (commonly call &quot;squiggly&quot; lines) under areas of the code that have issues. A green underline indicates a warning. A red underline indicates an error that you must fix. 
+   When you press **ENTER**, the code editor places green and red underlines (commonly call &quot;squiggly&quot; lines) under areas of the code that have issues. A green underline indicates a warning. A red underline indicates an error that you must fix.
 
     Hold the mouse pointer over `myStr` to see a tooltip that tells you about the warning. Also, hold your mouse pointer over the red underline to see the error message.
 
     The following image shows the code with the underlines.
 
-    ![Welcome text in Design view](code-editing-in-web-forms-pages/_static/image5.png "Welcome text in Design view")  
-   The error must be fixed by adding a semicolon `;` to the end of the line. The warning simply notifies you that you haven't used the `myStr` variable yet.  
+    ![Welcome text in Design view](code-editing-in-web-forms-pages/_static/image5.png "Welcome text in Design view")
+   The error must be fixed by adding a semicolon `;` to the end of the line. The warning simply notifies you that you haven't used the `myStr` variable yet.
 
-    > [!NOTE] 
-    > 
+    > [!NOTE]
+    >
     > You view your current code formatting settings in Visual Studio by selecting **Tools** -&gt; **Options** -&gt; **Fonts and Colors**.
 
 ## Refactoring and Renaming
@@ -118,16 +117,16 @@ In this part of the walkthrough, you will write some simple code, and then extra
     [!code-csharp[Main](code-editing-in-web-forms-pages/samples/sample2.cs?highlight=3-16)]
 
    The code creates an **ArrayList** object, uses a loop to load it with values, and then uses another loop to display the contents of the **ArrayList** object.
-4. Press **CTRL+F5** to run the page, and then click the **button** to make sure that you see the following output:   
+4. Press **CTRL+F5** to run the page, and then click the **button** to make sure that you see the following output:
 
     [!code-html[Main](code-editing-in-web-forms-pages/samples/sample3.html)]
-5. Return to the code editor, and then select the following lines in the event handler.   
+5. Return to the code editor, and then select the following lines in the event handler.
 
     [!code-html[Main](code-editing-in-web-forms-pages/samples/sample4.html)]
-6. Right-click the selection, click **Refactor**, and then choose **Extract Method**. 
+6. Right-click the selection, click **Refactor**, and then choose **Extract Method**.
 
     The **Extract Method** dialog box appears.
-7. In the **New Method Name** box, type **DisplayArray**, and then click **OK**. 
+7. In the **New Method Name** box, type **DisplayArray**, and then click **OK**.
 
     The code editor creates a new method named `DisplayArray`, and puts a call to the new method in the **Click** handler where the loop was originally.
 
@@ -173,4 +172,3 @@ This walkthrough has illustrated the basic features of the Visual Studio 2010 co
 - Learn how to create your own code snippets. For more information, see [Creating and Using IntelliSense Code Snippets](https://msdn.microsoft.com/library/ms165392.aspx)
 - Learn more about the Visual Basic-specific features of IntelliSense code snippets, such as customizing the snippets and troubleshooting. For more information, see [Visual Basic IntelliSense Code Snippets](https://msdn.microsoft.com/library/18yz4be4.aspx)
 - Learn more about the C#-specific features of IntelliSense, such as refactoring and code snippets. For more information, see [Visual C# IntelliSense](https://msdn.microsoft.com/library/43f44291.aspx).
-

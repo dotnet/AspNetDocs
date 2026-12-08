@@ -3,7 +3,6 @@ uid: web-forms/overview/data-access/paging-and-sorting/paging-and-sorting-report
 title: "Paging and Sorting Report Data (VB) | Microsoft Docs"
 author: rick-anderson
 description: "Paging and sorting are two very common features when displaying data in an online application. In this tutorial we'll take a first look at adding sorting and... (VB)"
-ms.author: wpickett
 ms.date: 08/15/2006
 ms.assetid: b895e37e-0e69-45cc-a7e4-17ddd2e1b38d
 msc.legacyurl: /web-forms/overview/data-access/paging-and-sorting/paging-and-sorting-report-data-vb
@@ -90,7 +89,7 @@ Both the DetailsView and FormView controls only show a single record per page. T
 This GridView, DetailsView, and FormView s paging interface can be customized using the following properties:
 
 - `PagerStyle` indicates the style information for the paging interface; can specify settings like `BackColor`, `ForeColor`, `CssClass`, `HorizontalAlign`, and so on.
-- `PagerSettings` contains a bevy of properties that can customize the functionality of the paging interface; `PageButtonCount` indicates the maximum number of numeric page numbers displayed in the paging interface (the default is 10); the [`Mode` property](https://msdn.microsoft.com/library/system.web.ui.webcontrols.pagersettings.mode.aspx) indicates how the paging interface operates and can be set to: 
+- `PagerSettings` contains a bevy of properties that can customize the functionality of the paging interface; `PageButtonCount` indicates the maximum number of numeric page numbers displayed in the paging interface (the default is 10); the [`Mode` property](https://msdn.microsoft.com/library/system.web.ui.webcontrols.pagersettings.mode.aspx) indicates how the paging interface operates and can be set to:
 
     - `NextPrevious` shows a Next and Previous buttons, allowing the user to step forwards or backwards one page at a time
     - `NextPreviousFirstLast` in addition to Next and Previous buttons, First and Last buttons are also included, allowing the user to quickly move to the first or last page of data
@@ -259,4 +258,3 @@ Scott Mitchell, author of seven ASP/ASP.NET books and founder of 4GuysFromRolla.
 > [!div class="step-by-step"]
 > [Previous](creating-a-customized-sorting-user-interface-cs.md)
 > [Next](efficiently-paging-through-large-amounts-of-data-vb.md)
-

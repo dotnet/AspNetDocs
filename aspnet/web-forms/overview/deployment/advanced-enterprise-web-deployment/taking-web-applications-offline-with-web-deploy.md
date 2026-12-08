@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/advanced-enterprise-web-deployment/taking-web
 title: "Taking Web Applications Offline with Web Deploy | Microsoft Docs"
 author: jrjlee
 description: "This topic describes how to take a web application offline for the duration of an automated deployment using the Internet Information Services (IIS) Web Depl..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: 3e9f6e7d-8967-4586-94d5-d3a122f12529
 msc.legacyurl: /web-forms/overview/deployment/advanced-enterprise-web-deployment/taking-web-applications-offline-with-web-deploy
@@ -46,7 +45,7 @@ The first task you need to complete is to add an *App\_offline* file to your web
 4. In the **Name** box, type **App\_offline-template.htm**, and then click **Add**.
 
     ![In the Name box, type App\_offline-template.htm, and then click Add.](taking-web-applications-offline-with-web-deploy/_static/image1.png)
-5. Add some simple HTML to inform users that the application is unavailable, and then save the file. Do not include any server-side tags (for example, any tags that are prefixed with "asp:"). 
+5. Add some simple HTML to inform users that the application is unavailable, and then save the file. Do not include any server-side tags (for example, any tags that are prefixed with "asp:").
 
     ![Add some simple H T M L to inform users that the application is unavailable, and then save the file. ](taking-web-applications-offline-with-web-deploy/_static/image2.png)
 6. In the **Solution Explorer** window, right-click the new file, and then click **Properties**.
@@ -158,4 +157,3 @@ If you publish your web applications directly from Visual Studio, rather than us
 > [!div class="step-by-step"]
 > [Previous](excluding-files-and-folders-from-deployment.md)
 > [Next](running-windows-powershell-scripts-from-msbuild-project-files.md)
-

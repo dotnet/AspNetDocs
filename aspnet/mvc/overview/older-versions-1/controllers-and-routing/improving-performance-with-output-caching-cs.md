@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/controllers-and-routing/improving-performance
 title: "Improving Performance with Output Caching (C#) | Microsoft Docs"
 author: rick-anderson
 description: "In this tutorial, you learn how you can dramatically improve the performance of your ASP.NET MVC web applications by taking advantage of output caching. You... (C#)"
-ms.author: tdykstra
 ms.date: 01/27/2009
 ms.assetid: 521c9117-81cd-4d8d-9d96-0256dc7bf50f
 msc.legacyurl: /mvc/overview/older-versions-1/controllers-and-routing/improving-performance-with-output-caching-cs
@@ -32,7 +31,7 @@ You enable output caching by adding an [OutputCache] attribute to either an indi
 
 [!code-csharp[Main](improving-performance-with-output-caching-cs/samples/sample1.cs)]
 
-In the Beta versions of ASP.NET MVC, output caching does not work for a URL like `http://www.MySite.com/`. Instead, you must enter a URL like `http://www.MySite.com/Home/Index`. 
+In the Beta versions of ASP.NET MVC, output caching does not work for a URL like `http://www.MySite.com/`. Instead, you must enter a URL like `http://www.MySite.com/Home/Index`.
 
 In Listing 1, the output of the Index() action is cached for 10 seconds. If you prefer, you can specify a much longer cache duration. For example, if you want to cache the output of a controller action for one day then you can specify a cache duration of 86400 seconds (60 seconds \* 60 minutes \* 24 hours).
 
@@ -63,15 +62,15 @@ By default, when you use the [OutputCache] attribute, content is cached in three
 You can set the Location property to any one of the following values:
 
 > · Any
-> 
+>
 > · Client
-> 
+>
 > · Downstream
-> 
+>
 > · Server
-> 
+>
 > · None
-> 
+>
 > · ServerAndClient
 
 By default, the Location property has the value Any. However, there are situations in which you might want to cache only on the browser or only on the server. For example, if you are caching information that is personalized for each user then you should not cache the information on the server. If you are displaying different information to different users then you should cache the information only on the client.
@@ -125,9 +124,9 @@ It is important to understand that using the VaryByParam property results in mor
 You can set the VaryByParam property to the following values:
 
 > \* = Create a different cached version whenever a form or query string parameter varies.
-> 
+>
 > none = Never create different cached versions
-> 
+>
 > Semicolon list of parameters = Create different cached versions whenever any of the form or query string parameters in the list varies
 
 ## Creating a Cache Profile
@@ -159,4 +158,3 @@ Output caching provides you with a very easy method of dramatically improving th
 > [!div class="step-by-step"]
 > [Previous](understanding-action-filters-cs.md)
 > [Next](adding-dynamic-content-to-a-cached-page-cs.md)
-

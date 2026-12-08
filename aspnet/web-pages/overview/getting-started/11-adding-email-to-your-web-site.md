@@ -3,7 +3,6 @@ uid: web-pages/overview/getting-started/11-adding-email-to-your-web-site
 title: "Sending Email from an ASP.NET Web Pages (Razor) Site | Microsoft Docs"
 author: Rick-Anderson
 description: "This chapter explains how to send an automated email message from a website."
-ms.author: wpickett
 ms.date: 02/20/2014
 ms.assetid: fc49bcb9-f1a9-4048-8c3f-b60951853200
 msc.legacyurl: /web-pages/overview/getting-started/11-adding-email-to-your-web-site
@@ -14,23 +13,23 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article explains how to send an email message from a website when you use ASP.NET Web Pages (Razor).
-> 
+>
 > What you'll learn:
-> 
+>
 > - How to send an email message from your website.
 > - How to attach a file to an email message.
-> 
+>
 > This is the ASP.NET feature introduced in the article:
-> 
+>
 > - The `WebMail` helper.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 3
->   
-> 
+>
+>
 > This tutorial also works with ASP.NET Web Pages 2.
 
 <a id="Sending_Email_Messages"></a>
@@ -52,12 +51,12 @@ In this procedure, you create two pages. The first page has a form that lets use
 > To keep this example simple, the code initializes the `WebMail` helper right in the page where you use it. However, for real websites, it's a better idea to put initialization code like this in a global file, so that you initialize the `WebMail` helper for all files in your website. For more information, see [Customizing Site-Wide Behavior for ASP.NET Web Pages](https://go.microsoft.com/fwlink/?LinkId=202906#Setting_Values_For_Helpers).
 
 1. Create a new website.
-2. Add a new page named *EmailRequest.cshtml* and add the following markup: 
+2. Add a new page named *EmailRequest.cshtml* and add the following markup:
 
     [!code-html[Main](11-adding-email-to-your-web-site/samples/sample1.html)]
 
     Notice that the `action` attribute of the form element has been set to *ProcessRequest.cshtml*. This means that the form will be submitted to that page instead of back to the current page.
-3. Add a new page named *ProcessRequest.cshtml* to the website and add the following code and markup:   
+3. Add a new page named *ProcessRequest.cshtml* to the website and add the following code and markup:
 
     [!code-cshtml[Main](11-adding-email-to-your-web-site/samples/sample2.cshtml)]
 
@@ -69,8 +68,8 @@ In this procedure, you create two pages. The first page has a form that lets use
 
     Notice that in the portion of the page that displays an error message, there's an additional test: `if(debuggingFlag)`. This is a variable that you can set to true if you're having trouble sending email. When `debuggingFlag` is true, and if there's a problem sending email, an additional error message is displayed that shows whatever ASP.NET has reported when it tried to send the email message. Fair warning, though: the error messages that ASP.NET reports when it can't send an email message can be generic. For example, if ASP.NET can't contact the SMTP server (for example, because you made an error in the server name), the error is `Failure sending mail`.
 
-    > [!NOTE] 
-    > 
+    > [!NOTE]
+    >
     > **Important** When you get an error message from an exception object (`ex` in the code), do *not* routinely pass that message through to users. Exception objects often include information that users should not see and that can even be a security vulnerability. That's why this code includes the variable `debuggingFlag` that's used as a switch to display the error message, and why the variable by default is set to false. You should set that variable to true (and therefore display the error message) *only* if you're having a problem with sending email and you need to debug. Once you have fixed any problems, set `debuggingFlag` back to false.
 
     Modify the following email related settings in the code:
@@ -80,20 +79,20 @@ In this procedure, you create two pages. The first page has a form that lets use
    - Set `your-account-password` to the password for your SMTP server account.
    - Set `your-email-address-here` to your own email address. This is the email address that the message is sent from. (Some email providers don't let you specify a different `From` address and will use your user name as the `From` address.)
 
-     > [!TIP] 
-     > 
+     > [!TIP]
+     >
      > <a id="configuring_email_settings"></a>
      > ### Configuring Email Settings
-     > 
+     >
      > It can be a challenge sometimes to make sure you have the right settings for the SMTP server, port number, and so on. Here are a few tips:
-     > 
+     >
      > - The SMTP server name is often something like `smtp.provider.com` or `smtp.provider.net`. However, if you publish your site to a hosting provider, the SMTP server name at that point might be `localhost`. This is because after you've published and your site is running on the provider's server, the email server might be local from the perspective of your application. This change in server names might mean you have to change the SMTP server name as part of your publishing process.
      > - The port number is usually 25. However, some providers require you to use port 587 or some other port.
      > - Make sure that you use the right credentials. If you've published your site to a hosting provider, use the credentials that the provider has specifically indicated are for email. These might be different from the credentials you use to publish.
      > - Sometimes you don't need credentials at all. If you're sending email using your personal ISP, your email provider might already know your credentials. After you publish, you might need to use different credentials than when you test on your local computer.
      > - If your email provider uses encryption, you have to set `WebMail.EnableSsl` to `true`.
 4. Run the *EmailRequest.cshtml* page in a browser. (Make sure the page is selected in the **Files** workspace before you run it.)
-5. Enter your name and a problem description, and then click the **Submit** button. You're redirected to the *ProcessRequest.cshtml* page, which confirms your message and which sends you an email message. 
+5. Enter your name and a problem description, and then click the **Submit** button. You're redirected to the *ProcessRequest.cshtml* page, which confirms your message and which sends you an email message.
 
     ![[Screenshot shows the Process Request page.]](11-adding-email-to-your-web-site/_static/image2.jpg)
 
@@ -103,13 +102,13 @@ In this procedure, you create two pages. The first page has a form that lets use
 You can also send files that are attached to email messages. In this procedure, you create a text file and two HTML pages. You'll use the text file as an email attachment.
 
 1. In the website, add a new text file and name it *MyFile.txt*.
-2. Copy the following text and paste it in the file: 
+2. Copy the following text and paste it in the file:
 
     `Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.`
-3. Create a page named *SendFile.cshtml* and add the following markup: 
+3. Create a page named *SendFile.cshtml* and add the following markup:
 
     [!code-html[Main](11-adding-email-to-your-web-site/samples/sample3.html)]
-4. Create a page named *ProcessFile.cshtml* and add the following markup: 
+4. Create a page named *ProcessFile.cshtml* and add the following markup:
 
     [!code-cshtml[Main](11-adding-email-to-your-web-site/samples/sample4.cshtml)]
 5. Modify the following email related settings in the code from the example:
@@ -129,4 +128,3 @@ You can also send files that are attached to email messages. In this procedure, 
 - [ASP.NET Web Pages (Razor) Troubleshooting Guide](https://go.microsoft.com/fwlink/?LinkId=253001)
 - [Simple Mail Transfer Protocol](https://msdn.microsoft.com/library/aa480435.aspx)
 - [Customizing Site-Wide Behavior for ASP.NET Web Pages](https://go.microsoft.com/fwlink/?LinkId=202906)
-

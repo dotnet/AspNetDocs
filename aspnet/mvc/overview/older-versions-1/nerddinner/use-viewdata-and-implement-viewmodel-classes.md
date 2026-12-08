@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/nerddinner/use-viewdata-and-implement-viewmod
 title: Use ViewData and Implement ViewModel Classes | Microsoft Docs
 author: rick-anderson
 description: Step 6 shows how enable support for richer form editing scenarios, and also discusses two approaches that can be used to pass data from controllers to views:...
-ms.author: tdykstra
 ms.date: 07/27/2010
 ms.assetid: 5755ec4c-60f1-4057-9ec0-3a5de3a20e23
 msc.legacyurl: /mvc/overview/older-versions-1/nerddinner/use-viewdata-and-implement-viewmodel-classes
@@ -16,9 +15,9 @@ by [Microsoft](https://github.com/microsoft)
 [Download PDF](http://aspnetmvcbook.s3.amazonaws.com/aspnetmvc-nerdinner_v1.pdf)
 
 > This is step 6 of a free ["NerdDinner" application tutorial](introducing-the-nerddinner-tutorial.md) that walks-through how to build a small, but complete, web application using ASP.NET MVC 1.
-> 
+>
 > Step 6 shows how enable support for richer form editing scenarios, and also discusses two approaches that can be used to pass data from controllers to views: ViewData and ViewModel.
-> 
+>
 > If you are using ASP.NET MVC 3, we recommend you follow the [Getting Started With MVC 3](../../older-versions/getting-started-with-aspnet-mvc3/cs/intro-to-aspnet-mvc-3.md) or [MVC Music Store](../../older-versions/mvc-music-store/mvc-music-store-part-1.md) tutorials.
 
 ## NerdDinner Step 6: ViewData and ViewModel
@@ -120,4 +119,3 @@ Let's now look at how we can use partials and master-pages to re-use and share U
 > [!div class="step-by-step"]
 > [Previous](provide-crud-create-read-update-delete-data-form-entry-support.md)
 > [Next](re-use-ui-using-master-pages-and-partials.md)
-

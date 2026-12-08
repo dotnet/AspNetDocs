@@ -3,7 +3,6 @@ uid: web-pages/overview/getting-started/introducing-aspnet-web-pages-2/displayin
 title: "Introducing ASP.NET Web Pages - Displaying Data | Microsoft Docs"
 author: Rick-Anderson
 description: "This tutorial shows you how to create a database in WebMatrix and how to display database data in a page when you use ASP.NET Web Pages (Razor). It assumes y..."
-ms.author: wpickett
 ms.date: 05/28/2015
 ms.assetid: b3a006a0-3ea2-4d45-b833-e20e3a3c0a1a
 msc.legacyurl: /web-pages/overview/getting-started/introducing-aspnet-web-pages-2/displaying-data
@@ -14,18 +13,18 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This tutorial shows you how to create a database in WebMatrix and how to display database data in a page when you use ASP.NET Web Pages (Razor). It assumes you have completed the series through [Introduction to ASP.NET Web Pages Programming](../introducing-razor-syntax-c.md).
-> 
+>
 > What you'll learn:
-> 
+>
 > - How to use WebMatrix tools to create a database and database tables.
 > - How to use WebMatrix tools to add data to a database.
 > - How to display data from the database on a page.
 > - How to run SQL commands in ASP.NET Web Pages.
 > - How to customize the `WebGrid` helper to change the data display and to add paging and sorting.
->   
-> 
+>
+>
 > Features/technologies discussed:
-> 
+>
 > - WebMatrix database tools.
 > - `WebGrid` helper.
 
@@ -203,34 +202,34 @@ Finally, the third line tells ASP.NET that you want to use an instance of the `W
 
 At this stage, the database has been opened, you've gotten the data you want, and you've prepared the `WebGrid` helper with that data. Next is to create the markup in the page.
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **Structured Query Language (SQL)**
-> 
+>
 > SQL is a language that's used in most relational databases for managing data in a database. It includes commands that let you retrieve data and update it, and that let you create, modify, and manage data in database tables. SQL is different than a programming language (like C#). With SQL, you tell the database what you want, and it's the database's job to figure out how to get the data or perform the task. Here are examples of some SQL commands and what they do:
-> 
+>
 > `Select * From Movies`
-> 
+>
 > `SELECT ID, Name, Price FROM Product WHERE Price > 10.00 ORDER BY Name`
-> 
+>
 > The first `Select` statement gets all the columns (specified by `*`) from the *Movies* table.
-> 
+>
 > The second `Select` statement fetches the ID, Name, and Price columns from records in the *Product* table whose Price column value is more than 10. The command returns the results in alphabetical order based on the values of the Name column. If no records match the price criteria, the command returns an empty set.
-> 
+>
 > `INSERT INTO Product (Name, Description, Price) VALUES ('Croissant', 'A flaky delight', 1.99)`
-> 
+>
 > This command inserts a new record into the *Product* table, setting the Name column to "Croissant", the Description column to "A flaky delight", and the price to 1.99.
-> 
+>
 > Notice that when you're specifying a non-numeric value, the value is enclosed in single quotation marks (not double quotation marks, as in C#). You use these quotation marks around text or date values, but not around numbers.
-> 
+>
 > `DELETE FROM Product WHERE ExpirationDate < '01/01/2008'`
-> 
+>
 > This command deletes records in the *Product* table whose expiration date column is earlier than January 1, 2008. (The command assumes that the *Product* table has such a column, of course.) The date is entered here in MM/DD/YYYY format, but it should be entered in the format that's used for your locale.
-> 
+>
 > The `Insert` and `Delete` commands don't return result sets. Instead, they return a number that tells you how many records were affected by the command.
-> 
+>
 > For some of these operations (like inserting and deleting records), the process that's requesting the operation has to have appropriate permissions in the database. That's why for production databases you often have to supply a user name and password when you connect to the database.
-> 
+>
 > There are dozens of SQL commands, but they all follow a pattern like the commands you see here. You can use SQL commands to create database tables, count the number of records in a table, calculate prices, and perform many more operations.
 
 ### Adding Markup to Display the Data
@@ -328,4 +327,3 @@ In the next tutorial, you'll learn how to use Razor and C# code to get user inpu
 > [!div class="step-by-step"]
 > [Previous](intro-to-web-pages-programming.md)
 > [Next](form-basics.md)
-

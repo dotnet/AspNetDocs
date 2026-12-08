@@ -3,7 +3,6 @@ uid: web-api/overview/web-api-routing-and-actions/routing-and-action-selection
 title: "Routing and Action Selection in ASP.NET Web API | Microsoft Docs"
 author: Rick-Anderson
 description: Routing and Action Selection in ASP.NET Web API
-ms.author: tdykstra
 ms.date: 12/14/2018
 ms.assetid: bcf2d223-cb7f-411e-be05-f43e96a14015
 msc.legacyurl: /web-api/overview/web-api-routing-and-actions/routing-and-action-selection
@@ -131,7 +130,7 @@ With that background, here is the action selection algorithm.
 
 1. Create a list of all actions on the controller that match the HTTP request method.
 2. If the route dictionary has an "action" entry, remove actions whose name does not match this value.
-3. Try to match action parameters to the URI, as follows: 
+3. Try to match action parameters to the URI, as follows:
 
     1. For each action, get a list of the parameters that are a simple type, where the binding gets the parameter from the URI. Exclude optional parameters.
     2. From this list, try to find a match for each parameter name, either in the route dictionary or in the URI query string. Matches are case insensitive and do not depend on the parameter order.
@@ -226,4 +225,3 @@ Web API provides extension points for some parts of the routing process.
 To provide your own implementation for any of these interfaces, use the **Services** collection on the **HttpConfiguration** object:
 
 [!code-csharp[Main](routing-and-action-selection/samples/sample11.cs)]
-

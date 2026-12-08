@@ -3,7 +3,6 @@ uid: web-forms/overview/moving-to-aspnet-20/caching
 title: "Caching | Microsoft Docs"
 author: rick-anderson
 description: "An understanding of caching is important for a well-performing ASP.NET application. ASP.NET 1.x offered three different options for caching; output caching,..."
-ms.author: wpickett
 ms.date: 02/20/2005
 ms.assetid: 2bb109d2-e299-46ea-9054-fa0263b59165
 msc.legacyurl: /web-forms/overview/moving-to-aspnet-20/caching
@@ -249,13 +248,13 @@ The following attributes are available for the &lt;sqlCacheDependency&gt; elemen
 
 There is some additional information that you should be aware of regarding cache configuration.
 
-- If the worker process private bytes limit is not set, the cache will use one of the following limits: 
+- If the worker process private bytes limit is not set, the cache will use one of the following limits:
 
     - x86 2GB: 800MB or 60% of physical RAM, whichever is less
     - x86 3GB: 1800MB or 60% of physical RAM, whichever is less
     - x64: 1 terabyte or 60% of physical RAM, whichever is less
 - If both the worker process private bytes limit and &lt;cache privateBytesLimit/&gt; are set, the cache will use the minimum of the two.
-- Just like in 1.x, we drop cache entries and call GC.Collect for two reasons: 
+- Just like in 1.x, we drop cache entries and call GC.Collect for two reasons:
 
     - We are very close to the private bytes limit
     - The available memory is near or less than 10%
@@ -266,15 +265,15 @@ There is some additional information that you should be aware of regarding cache
 
 1. Create a new Web site.
 2. Add a new XML file called cache.xml and save it to the root of the Web application.
-3. Add the following code to the Page\_Load method in the code-behind of default.aspx: 
+3. Add the following code to the Page\_Load method in the code-behind of default.aspx:
 
     [!code-csharp[Main](caching/samples/sample15.cs)]
-4. Add the following to the top of default.aspx in source view: 
+4. Add the following to the top of default.aspx in source view:
 
     [!code-aspx[Main](caching/samples/sample16.aspx)]
 5. Browse Default.aspx. What does the time say?
 6. Refresh the browser. What does the time say?
-7. Open cache.xml and add the following code: 
+7. Open cache.xml and add the following code:
 
     [!code-xml[Main](caching/samples/sample17.xml)]
 8. Save cache.xml.
@@ -286,17 +285,17 @@ There is some additional information that you should be aware of regarding cache
 This lab uses the project you created in the previous module that allows for editing of data in the Northwind database via a GridView and DetailsView control.
 
 1. Open the project in Visual Studio 2005.
-2. Run the aspnet\_regsql utility against the Northwind database to enable the database and the Products table. Use the following command from a Visual Studio Command Prompt: 
+2. Run the aspnet\_regsql utility against the Northwind database to enable the database and the Products table. Use the following command from a Visual Studio Command Prompt:
 
     [!code-console[Main](caching/samples/sample18.cmd)]
-3. Add the following to your web.config file: 
+3. Add the following to your web.config file:
 
     [!code-xml[Main](caching/samples/sample19.xml)]
 4. Add a new webform called showdata.aspx.
-5. Add the following @ outputcache directive to the showdata.aspx page: 
+5. Add the following @ outputcache directive to the showdata.aspx page:
 
     [!code-aspx[Main](caching/samples/sample20.aspx)]
-6. Add the following code to the Page\_Load of showdata.aspx: 
+6. Add the following code to the Page\_Load of showdata.aspx:
 
     [!code-html[Main](caching/samples/sample21.html)]
 7. Add a new SqlDataSource control to showdata.aspx and configure it to use the Northwind database connection. Click Next.
@@ -305,4 +304,3 @@ This lab uses the project you created in the previous module that allows for edi
 10. Add a new GridView to the showdata.aspx page.
 11. Choose SqlDataSource1 from the dropdown.
 12. Save and browse showdata.aspx. Make note of the time displayed.
-

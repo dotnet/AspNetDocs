@@ -3,7 +3,6 @@ uid: web-pages/overview/getting-started/introducing-aspnet-web-pages-2/entering-
 title: "Introducing ASP.NET Web Pages - Entering Database Data by Using Forms | Microsoft Docs"
 author: Rick-Anderson
 description: "This tutorial shows you how to create an entry form and then enter the data that you get from the form into a database table when you use ASP.NET Web Pages (..."
-ms.author: wpickett
 ms.date: 05/28/2015
 ms.assetid: d37c93fc-25fd-4e94-8671-0d437beef206
 msc.legacyurl: /web-pages/overview/getting-started/introducing-aspnet-web-pages-2/entering-data
@@ -14,18 +13,18 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This tutorial shows you how to create an entry form and then enter the data that you get from the form into a database table when you use ASP.NET Web Pages (Razor). It assumes you have completed the series through [Basics of HTML Forms in ASP.NET Web Pages](https://go.microsoft.com/fwlink/?LinkId=251581).
-> 
+>
 > What you'll learn:
-> 
+>
 > - More about how to process entry forms.
 > - How to add (insert) data in a database.
 > - How to make sure that users have entered a required value in a form (how to validate user input).
 > - How to display validation errors.
 > - How to jump to another page from the current page.
->   
-> 
+>
+>
 > Features/technologies discussed:
-> 
+>
 > - The `Database.Execute` method.
 > - The SQL `Insert Into` statement
 > - The `Validation` helper.
@@ -136,17 +135,17 @@ In this case, the database didn't actually raise (or *throw*) an error. You didn
 Obviously, you don't want to let users enter half-empty movie information into the database. The solution is to validate the user's input. Initially, the validation will simply make sure that the user has entered a value for all of the fields (that is, that none of them contains an empty string).
 
 > [!TIP]
-> 
+>
 > **Null and Empty Strings**
-> 
+>
 > In programming, there's a distinction between different notions of "no value." In general, a value is *null* if it has never been set or initialized in any way. In contrast, a variable that expects character data (strings) can be set to an *empty string*. In that case, the value is not null; it's just been explicitly set to a string of characters whose length is zero. These two statements show the difference:
-> 
+>
 > [!code-csharp[Main](entering-data/samples/sample6.cs)]
-> 
+>
 > It's a little more complicated than that, but the important point is that `null` represents a sort of undetermined state.
-> 
+>
 > Now and then it's important to understand exactly when a value is null and when it's just an empty string. In the code for the *AddMovie* page, you get the values of the text boxes by using `Request.Form["title"]` and so on. When the page first runs (before you click the button), the value of `Request.Form["title"]` is null. But when you submit the form, `Request.Form["title"]` gets the value of the `title` text box. It's not obvious, but an empty text box is not null; it just has an empty string in it. So when the code runs in response to the button click, `Request.Form["title"]` has an empty string in it.
-> 
+>
 > Why is this distinction important? When you created the *Movies* table, you explicitly said that none of the fields could be null. But here you have an entry form for new movies, and you're leaving fields blank. You would reasonably expect the database to complain when you tried to save new movies that didn't have values for genre or year. But that's the point &mdash; even if you leave those text boxes blank, the values aren't null; they're empty strings. As a result, you're able to save new movies to the database with these columns empty &mdash; but not null! &mdash; values. Therefore, you have to make sure that users don't submit an empty string, which you can do by validating the user's input.
 
 ### The Validation Helper
@@ -252,4 +251,3 @@ In the next tutorial, you'll learn how to let users edit data that's already in 
 > [!div class="step-by-step"]
 > [Previous](form-basics.md)
 > [Next](updating-data.md)
-

@@ -3,7 +3,6 @@ uid: web-pages/overview/getting-started/introducing-aspnet-web-pages-2/layouts
 title: "Introducing ASP.NET Web Pages - Creating a Consistent Layout | Microsoft Docs"
 author: Rick-Anderson
 description: "This tutorial shows you how to use layouts to create a consistent look for the pages on a site that uses ASP.NET Web Pages. It assumes you have completed the..."
-ms.author: wpickett
 ms.date: 05/28/2015
 ms.assetid: c85ec591-f8d7-4882-b763-de6ab9f3df7a
 msc.legacyurl: /web-pages/overview/getting-started/introducing-aspnet-web-pages-2/layouts
@@ -14,9 +13,9 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This tutorial shows you how to use *layouts* to create a consistent look for the pages on a site that uses ASP.NET Web Pages. It assumes you have completed the series through [Deleting Database Data in ASP.NET Web Pages](https://go.microsoft.com/fwlink/?LinkId=251584).
-> 
+>
 > What you'll learn:
-> 
+>
 > - What a layout page is.
 > - How to combine layout pages with dynamic content.
 > - How to pass values to a layout page.
@@ -151,14 +150,14 @@ Run the *Movies.cshtml* page. This time the browser tab shows what you passed as
 
 If you want, view the page source in the browser. You can see that the `<title>` element is rendered as `<title>List Movies</title>`.
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **The Page Object**
-> 
+>
 > A useful feature of `Page` is that it's a dynamic object — the `Title` property is not a fixed or reserved name. You can use *any* name for a value of the `Page` object. For example, you could as easily have passed the title by using a property named `Page.CurrentName` or `Page.MyPage`. The only restriction is that the name has to follow the normal rules for what properties can be named. (For example, the name can't contain a space.)
-> 
+>
 > You can pass any number of values by using the `Page` object. If you wanted to pass movie information to the layout page, you could pass values by using something like `Page.MovieTitle` and `Page.Genre` and `Page.MovieYear`. (Or any other names that you invented to store the information.) The only requirement — which is probably obvious — is that you have to use the same names in the content page and the layout page.
-> 
+>
 > The information you pass by using the `Page` object isn't limited to just text to display on the layout page. You can pass a value to the layout page, and then code in the layout page can use the value to decide whether to display a section of the page, what *.css* file to use, and so on. The values you pass in the `Page` object are like any other values that you use in code. It's just that the values originate in the content page and are passed to the layout page.
 
 Open the *AddMovie.cshtml* page and add a line to the top of the code that provides a title for the *AddMovie.cshtml* page:
@@ -229,4 +228,3 @@ In the next tutorial, you'll learn how to publish your site to the Internet so e
 > [!div class="step-by-step"]
 > [Previous](deleting-data.md)
 > [Next](publishing.md)
-

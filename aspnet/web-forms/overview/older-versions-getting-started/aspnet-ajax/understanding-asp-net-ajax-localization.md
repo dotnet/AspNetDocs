@@ -3,7 +3,6 @@ uid: web-forms/overview/older-versions-getting-started/aspnet-ajax/understanding
 title: "Understanding ASP.NET AJAX Localization | Microsoft Docs"
 author: scottcate
 description: "Localization is the process of designing and integrating support for a specific language and culture into an application or an application component. The Mic..."
-ms.author: wpickett
 ms.date: 03/14/2008
 ms.assetid: c1a35f18-bab9-41f7-8497-15530c37a09d
 msc.legacyurl: /web-forms/overview/older-versions-getting-started/aspnet-ajax/understanding-asp-net-ajax-localization
@@ -68,13 +67,13 @@ The following table summarizes the file naming conventions with examples:
 
 For those unfamiliar with JavaScript Regex syntax, text within single forward slashes (in the previous example, /FILENAME/ is an example) denotes a RegExp object. The MSDN Library contains an extensive JavaScript reference, and resources on JavaScript native objects can be found online.
 
-1. Add the following resource strings to DeletionResources.resx: 
+1. Add the following resource strings to DeletionResources.resx:
 
     **VerifyDelete**: Are you sure you want to delete FILENAME?
 
     **Deleted**: FILENAME has been deleted.
 
-1. Add the following resource strings to DeletionResources.es.resx: 
+1. Add the following resource strings to DeletionResources.es.resx:
 
     **VerifyDelete**: Est seguro que desee quitar FILENAME?
 
@@ -141,4 +140,3 @@ Scott Cate has been working with Microsoft Web technologies since 1997 and is th
 > [!div class="step-by-step"]
 > [Previous](understanding-asp-net-ajax-authentication-and-profile-application-services.md)
 > [Next](understanding-asp-net-ajax-web-services.md)
-

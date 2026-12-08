@@ -3,7 +3,6 @@ uid: web-pages/overview/getting-started/introducing-aspnet-web-pages-2/getting-s
 title: "Getting Started with ASP.NET | Microsoft Docs"
 author: Rick-Anderson
 description: "WebMatrix is no longer recommended as an integrated development environment for ASP.NET Web Pages. Use Visual Studio or Visual Studio Code. This guidance an..."
-ms.author: wpickett
 ms.date: 05/28/2015
 ms.assetid: a36d3bdf-ef1b-47a4-b932-3a0cf4cad716
 msc.legacyurl: /web-pages/overview/getting-started/introducing-aspnet-web-pages-2/getting-started
@@ -15,36 +14,36 @@ by [Tom FitzMacken](https://github.com/tfitzmac)
 
 [!INCLUDE[](~/includes/rp.md)]
 
-> > [!NOTE] 
-> > 
+> > [!NOTE]
+> >
 > > WebMatrix is no longer recommended as an integrated development environment for ASP.NET Web Pages. Use [Visual Studio](../program-asp-net-web-pages-in-visual-studio.md) or [Visual Studio Code](https://code.visualstudio.com/).
-> 
-> 
+>
+>
 > This guidance and application gives you an overview of ASP.NET Web Pages (version 2 or later) and Razor syntax, a lightweight framework for creating dynamic websites. It also introduces WebMatrix, a tool for creating pages and sites.
-> 
-> **Level**: New to ASP.NET Web Pages.  
+>
+> **Level**: New to ASP.NET Web Pages.
 > **Skills assumed**: HTML, basic cascading style sheets (CSS).
-> 
+>
 > What you'll learn in the first tutorial of the set:
-> 
+>
 > - What ASP.NET Web Pages technology is and what it's for.
 > - What WebMatrix is.
 > - How to install everything.
 > - How to create a website by using WebMatrix.
->   
-> 
+>
+>
 > Features/technologies discussed:
-> 
+>
 > - Microsoft Web Platform Installer.
 > - WebMatrix.
 > - *.cshtml* pages
->   
-> 
+>
+>
 > Mike Pope originally wrote this tutorial. Tom FitzMacken updated it for Microsoft WebMatrix 3.
-> 
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 2
 > - WebMatrix 3
 
@@ -283,4 +282,3 @@ In the next tutorial in this series, you explore ASP.NET Web Pages programming a
 
 > [!div class="step-by-step"]
 > [Next](intro-to-web-pages-programming.md)
-

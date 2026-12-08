@@ -3,7 +3,6 @@ uid: web-forms/overview/getting-started/hands-on-labs/whats-new-in-aspnet-and-we
 title: "What's New in ASP.NET and Web Development in Visual Studio 2012 | Microsoft Docs"
 author: rick-anderson
 description: "The new version of Visual Studio introduces a number of enhancements focused on improving the experience and performance when working with Web technologies...."
-ms.author: wpickett
 ms.date: 02/18/2013
 ms.assetid: 6d40d276-1642-4a77-b6c9-02ac914f6805
 msc.legacyurl: /web-forms/overview/getting-started/hands-on-labs/whats-new-in-aspnet-and-web-development-in-visual-studio-2012
@@ -15,13 +14,13 @@ ms.custom: sfi-image-nochange
 by [Web Camps Team](https://twitter.com/webcamps)
 
 > The new version of Visual Studio introduces a number of enhancements focused on improving the experience and performance when working with Web technologies. Visual Studio Editors for CSS, JavaScript and HTML have been completely revamped to include many of the most in-demand code aids, such as IntelliSense and automatic indentation. Regarding performance, bundling and minification are now integrated as built-in features to easily reduce page load time.
-> 
+>
 > Visual Studio enables you to work with the latest website technologies. You can use cross-browser CSS3 Snippets to make sure your site works regardless of the client platform while also taking advantage of the new HTML5 elements and features.
-> 
+>
 > Writing and profiling JavaScript code should be easier with this Visual Studio version. IntelliSense lists, integrated XML documentation and navigation features are now available for JavaScript code. You now have the JavaScript catalog at your fingertips. Additionally, you can check ECMAScript5 compliance with your scripts and detect syntax errors at an early stage.
-> 
+>
 > Last but not least, this Visual Studio version implements built-in bundling and minification. Your script files and style sheets will be packed and compressed so that the site performs faster.
-> 
+>
 > This lab walks you through the enhancements and new features previously described by applying minor changes to a sample Web application provided in the Source folder.
 
 <a id="Objectives"></a>
@@ -853,4 +852,3 @@ If your application makes use of SQL Server databases you will need to create a 
     ![Application published to Windows Azure](whats-new-in-aspnet-and-web-development-in-visual-studio-2012/_static/image84.png "Application published to Windows Azure")
 
     *Application published to Windows Azure*
-

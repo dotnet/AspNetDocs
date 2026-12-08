@@ -3,7 +3,6 @@ uid: whitepapers/aspnet-and-iis6
 title: "Running ASP.NET 1.1 with IIS 6.0 | Microsoft Docs"
 author: rick-anderson
 description: "While Windows Server 2003 includes both IIS 6.0 and ASP.NET 1.1, these components are disabled by default. This whitepaper describes how to enable IIS 6.0 an..."
-ms.author: wpickett
 ms.date: 02/10/2010
 ms.assetid: 5a5537bf-2aaa-49e7-839f-9e6522b829d8
 msc.legacyurl: /whitepapers/aspnet-and-iis6
@@ -12,7 +11,7 @@ msc.type: content
 # Running ASP.NET 1.1 with IIS 6.0
 
 > While Windows Server 2003 includes both IIS 6.0 and ASP.NET 1.1, these components are disabled by default. This whitepaper describes how to enable IIS 6.0 and ASP.NET 1.1, and recommends several configuration settings to get the optimal performance from IIS and ASP.NET.
-> 
+>
 > Applies to ASP.NET 1.1 and IIS 6.0.
 
 ASP.NET 1.1 ships with Windows Server 2003, which also includes the latest version of Internet Information Server (IIS) version 6.0. IIS 6.0 and ASP.NET 1.1 are designed to integrate seamlessly and ASP.NET now defaults to the new IIS 6.0 worker process model.
@@ -212,4 +211,3 @@ To configure ASP.NET 1.0 to run in IIS 5.0 compatibility mode, open Internet Ser
 Switch to the Service Tab and check ?Run WWW Service in IIS 5.0 Isolation Mode?:
 
 ![A screenshot of the Windows IIS Manager Web Site Properties screen. The Service tab is selected.](aspnet-and-iis6/_static/image28.jpg)
-

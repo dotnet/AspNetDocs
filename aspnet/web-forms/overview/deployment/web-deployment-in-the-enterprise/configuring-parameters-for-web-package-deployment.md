@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/web-deployment-in-the-enterprise/configuring-
 title: "Configuring Parameters for Web Package Deployment | Microsoft Docs"
 author: jrjlee
 description: "This topic describes how to set parameter values, like Internet Information Services (IIS) web application names, connection strings, and service endpoints,..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: 37947d79-ab1e-4ba9-9017-52e7a2757414
 msc.legacyurl: /web-forms/overview/deployment/web-deployment-in-the-enterprise/configuring-parameters-for-web-package-deployment
@@ -125,4 +124,3 @@ For more general information on parameterization in Web Deploy, see [Web Deploy 
 > [!div class="step-by-step"]
 > [Previous](building-and-packaging-web-application-projects.md)
 > [Next](deploying-web-packages.md)
-

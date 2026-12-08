@@ -3,7 +3,6 @@ uid: web-forms/videos/ajax-control-toolkit/how-do-i-use-the-aspnet-ajax-resizabl
 title: "[How Do I:] Use the ASP.NET AJAX ResizableControl Extender? | Microsoft Docs"
 author: JoeStagner
 description: "The ResizableControl extender from the ASP.NET AJAX Control Toolkit allows the developer to specify a region of the Web page that the user may resize dynamic..."
-ms.author: wpickett
 ms.date: 07/01/2007
 ms.assetid: 99b23369-dac6-458b-b002-56be35f43236
 msc.legacyurl: /web-forms/videos/ajax-control-toolkit/how-do-i-use-the-aspnet-ajax-resizablecontrol-extender
@@ -20,4 +19,3 @@ The ResizableControl extender from the ASP.NET AJAX Control Toolkit allows the d
 > [!div class="step-by-step"]
 > [Previous](how-do-i-use-the-aspnet-ajax-validatorcallout-extender.md)
 > [Next](how-do-i-use-the-aspnet-ajax-tabs-control.md)
-

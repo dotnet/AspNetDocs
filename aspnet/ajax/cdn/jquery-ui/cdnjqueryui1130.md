@@ -3,7 +3,6 @@ uid: ajax/cdn/jquery-ui/cdnjqueryui1130
 title: "jQuery UI 1.13.0 on the Microsoft Ajax CDN | Microsoft Docs"
 description: Shows examples of the jQuery UI 1.13.0 themes that are hosted on the Microsoft Ajax CDN, including links to the theme's CDN hosted CSS file.
 author: rick-anderson
-ms.author: tdykstra
 ms.date: 10/13/2021
 ms.assetid: 7bac1346-7135-4016-9d7a-4a5271159adb
 msc.legacyurl: /ajax/cdn/jquery-ui/cdnjqueryui1121
@@ -24,89 +23,88 @@ Click any of the theme images to view that theme on jQuery UI ThemeRoller.
 
 Click any of the input fields to select the full URL to the theme's CDN hosted CSS file.
 
-**Black Tie**   
+**Black Tie**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/black-tie/jquery-ui.css
 
-**Blitzer**  
+**Blitzer**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/blitzer/jquery-ui.css
 
-**Cupertino**    
+**Cupertino**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/cupertino/jquery-ui.css
 
 ---
 
-**Dark-Hive**  
+**Dark-Hive**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/dark-hive/jquery-ui.css
 
-**Dot-Luv**   
+**Dot-Luv**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/dot-luv/jquery-ui.css
 
-**Eggplant** 
+**Eggplant**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/eggplant/jquery-ui.css
 
 ---
 
-**Excite-Bike**  
+**Excite-Bike**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/excite-bike/jquery-ui.css
 
-**Flick**  
+**Flick**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/flick/jquery-ui.css
 
-**Hot-Sneaks**  
+**Hot-Sneaks**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/hot-sneaks/jquery-ui.css
 
 ---
 
-**Humanity**  
+**Humanity**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/humanity/jquery-ui.css
 
-**Le-Frog**  
+**Le-Frog**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/le-frog/jquery-ui.css
 
-**Mint-Choc**  
+**Mint-Choc**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/mint-choc/jquery-ui.css
 
 ---
 
-**Overcast**  
+**Overcast**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/overcast/jquery-ui.css
 
-**Pepper-Grinder**  
+**Pepper-Grinder**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/pepper-grinder/jquery-ui.css
 
-**Redmond**  
+**Redmond**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/redmond/jquery-ui.css
 
 ---
 
-**Smoothness**   
+**Smoothness**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/smoothness/jquery-ui.css
 
-**South-Street**  
+**South-Street**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/south-street/jquery-ui.css
 
-**Start**   
+**Start**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/start/jquery-ui.css
 
 ---
 
-**Sunny**  
+**Sunny**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/sunny/jquery-ui.css
 
-**Swanky-Purse**  
+**Swanky-Purse**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/swanky-purse/jquery-ui.css
 
-**Trontastic**  
+**Trontastic**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/trontastic/jquery-ui.css
 
 ---
 
-**UI-Darkness**  
+**UI-Darkness**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/ui-darkness/jquery-ui.css
 
-**UI-Lightness**  
+**UI-Lightness**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/ui-lightness/jquery-ui.css
 
-**Vader**  
+**Vader**
 - https://ajax.aspnetcdn.com/ajax/jquery.ui/1.13.0/themes/vader/jquery-ui.css
-

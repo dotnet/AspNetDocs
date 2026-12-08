@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/web-deployment-in-the-enterprise/understandin
 title: "Understanding the Project File | Microsoft Docs"
 author: jrjlee
 description: "Microsoft Build Engine (MSBuild) project files lie at the heart of the build and deployment process. This topic starts with a conceptual overview of MSBuild..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: 07978d9d-341c-4524-bcba-62976f390f77
 msc.legacyurl: /web-forms/overview/deployment/web-deployment-in-the-enterprise/understanding-the-project-file
@@ -17,9 +16,9 @@ ms.custom:
 by [Jason Lee](https://github.com/jrjlee)
 
 > Microsoft Build Engine (MSBuild) project files lie at the heart of the build and deployment process. This topic starts with a conceptual overview of MSBuild and the project file. It describes the key components you'll come across when you work with project files, and it works through an example of how you can use project files to deploy real-world applications.
-> 
+>
 > What you'll learn:
-> 
+>
 > - How MSBuild uses MSBuild project files to build projects.
 > - How MSBuild integrates with deployment technologies, like the Internet Information Services (IIS) Web Deployment Tool (Web Deploy).
 > - How to understand the key components of a project file.
@@ -221,4 +220,3 @@ For a more in-depth introduction to project files and the WPP, see [Inside the M
 > [!div class="step-by-step"]
 > [Previous](setting-up-the-contact-manager-solution.md)
 > [Next](understanding-the-build-process.md)
-

@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/contact-manager/iteration-6-use-test-driven-d
 title: "Iteration #6 – Use test-driven development (C#) | Microsoft Docs"
 author: rick-anderson
 description: "In this sixth iteration, we add new functionality to our application by writing unit tests first and writing code against the unit tests. In this iteration,... (C#)"
-ms.author: tdykstra
 ms.date: 02/20/2009
 ms.assetid: 013c3c26-7dc3-41d1-8064-f233c86008b5
 msc.legacyurl: /mvc/overview/older-versions-1/contact-manager/iteration-6-use-test-driven-development-cs
@@ -61,8 +60,8 @@ Second, a "test first" design methodology forces you to write code from the pers
 
 Finally, test-driven development forces you to write unit tests as part of the normal process of writing an application. As a project deadline approaches, testing is typically the first thing that goes out the window. When practicing test-driven development, on the other hand, you are more likely to be virtuous about writing unit tests because test-driven development makes unit tests central to the process of building an application.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > To learn more about test-driven development, I recommend that you read Michael Feathers book **Working Effectively with Legacy Code**.
 
 In this iteration, we add a new feature to our Contact Manager application. We add support for Contact Groups. You can use Contact Groups to organize your contacts into categories such as Business and Friend groups.
@@ -203,7 +202,7 @@ Listing 11 contains a new FakeContactManagerRepository class that implements the
 
 [!code-csharp[Main](iteration-6-use-test-driven-development-cs/samples/sample11.cs)]
 
-Modifying the IContactManagerRepository interface requires use to implement the CreateGroup() and ListGroups() methods in the EntityContactManagerRepository class. The laziest and fastest way to do this is to add stub methods that look like this:   
+Modifying the IContactManagerRepository interface requires use to implement the CreateGroup() and ListGroups() methods in the EntityContactManagerRepository class. The laziest and fastest way to do this is to add stub methods that look like this:
 
 [!code-csharp[Main](iteration-6-use-test-driven-development-cs/samples/sample12.cs)]
 
@@ -332,4 +331,3 @@ In the next iteration -- the final iteration -- we rewrite our application to ta
 > [!div class="step-by-step"]
 > [Previous](iteration-5-create-unit-tests-cs.md)
 > [Next](iteration-7-add-ajax-functionality-cs.md)
-

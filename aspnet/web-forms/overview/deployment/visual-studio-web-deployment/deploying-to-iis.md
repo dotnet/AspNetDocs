@@ -1,9 +1,7 @@
 ---
 uid: web-forms/overview/deployment/visual-studio-web-deployment/deploying-to-iis
 title: "ASP.NET Web Deployment using Visual Studio: Deploying to Test | Microsoft Docs"
-author: tdykstra
 description: "How to deploy an ASP.NET web application to Azure App Service Web Apps or to a third-party hosting provider by using Visual Studio 2017"
-ms.author: wpickett
 ms.date: 01/16/2019
 ms.assetid: 8bf2c4fb-4ee5-4841-bfc2-03462c1f7a7a
 msc.legacyurl: /web-forms/overview/deployment/visual-studio-web-deployment/deploying-to-iis
@@ -30,8 +28,8 @@ You can reliably test your application in two ways:
 
    You can configure Visual Studio to use IIS when you run a web project, but that wouldn't test your deployment process. This method validates your deployment process and that your application runs correctly under IIS.
 
-2. Deploy your application to a test environment similar to your production environment. 
- 
+2. Deploy your application to a test environment similar to your production environment.
+
    The production environment for these tutorials is Web Apps in Azure App Service. The ideal test environment is an additional web app created in the Azure Service. Though it would be set up the same way as a production web app, you would only use it for testing.
 
 Option 2 is the most reliable way to test. If you use option 2, you don't necessarily need to use option 1. However if you're deploying to a third-party hosting provider, option 2 might not be feasible or might be expensive, so this tutorial series shows both methods. Guidance for option 2 is provided in the [Deploying to the Production Environment](deploying-to-production.md) tutorial.
@@ -42,7 +40,7 @@ Reminder: If you receive an error message or something doesn't work as you go th
 
 ## Download the Contoso University starter project
 
-Download and install the Contoso University Visual Studio starter solution and project. This solution contains the completed tutorial. 
+Download and install the Contoso University Visual Studio starter solution and project. This solution contains the completed tutorial.
 
 [Download Starter Project](https://go.microsoft.com/fwlink/p/?LinkId=282627)
 
@@ -55,7 +53,7 @@ To deploy to IIS on your development computer, confirm that IIS and Web Deploy a
    If you've already installed IIS, Web Deploy, or any of their required components, the WPI installs only what is missing.
 
    * Use the Web Platform Installer to install IIS and Web Deploy:
-    
+
      ![Install IIS using WPI](deploying-to-iis/_static/image30.png)
 
      ![Install Web Deploy using WPI](deploying-to-iis/_static/image31.png)
@@ -65,15 +63,15 @@ To deploy to IIS on your development computer, confirm that IIS and Web Deploy a
    * Open **Control Panel** > **Programs** > **Programs and Features** > **Turn Windows features on or off**.
 
    * Expand **Internet Information Services**, **World Wide Web Services**, and **Application Development Features**.
-   
+
    * Confirm that **ASP.NET 4.7** is selected.
 
      ![Select ASP.NET 4.7](deploying-to-iis/_static/image1a.png)
 
    * Confirm that **World Wide Web Services** and **IIS Management Console** is selected. This installs IIS and IIS Manager.
-    
-     ![Select World Wide Web Services](deploying-to-iis/_static/image24.png)    
-  
+
+     ![Select World Wide Web Services](deploying-to-iis/_static/image24.png)
+
    * Select **OK**. Dialog box messages indicating installation is taking place appear.
 
 After installing IIS, run **IIS Manager** to make sure that the .NET Framework version 4 is assigned to the default application pool.
@@ -114,18 +112,18 @@ You're now ready to publish a web application to IIS. First, however, create dat
 
 LocalDB isn't designed to work in IIS, so your test environment has to have SQL Server Express installed. If you're using Visual Studio 2010 SQL Server Express, it's already installed by default. If you're using Visual Studio 2012 or later, install SQL Server Express.
 
-To install SQL Server Express, download and install it from [Download Center: Microsoft SQL Server 2017 Express edition](https://www.microsoft.com/sql-server/sql-server-editions-express). 
+To install SQL Server Express, download and install it from [Download Center: Microsoft SQL Server 2017 Express edition](https://www.microsoft.com/sql-server/sql-server-editions-express).
 
 On the first page of the SQL Server Installation Center, select **New SQL Server stand-alone installation or add features to an existing installation** and follow the instructions accepting the default choices. In the installation wizard, accept the default settings. For more information about installation options, see [Install SQL Server from the Installation Wizard (Setup)](https://msdn.microsoft.com/library/ms143219.aspx).
 
 ## Create SQL Server Express databases for the test environment
 
-The Contoso University application has two databases: 
+The Contoso University application has two databases:
 
-1. Membership database 
-2. Application database 
+1. Membership database
+2. Application database
 
-You can deploy these databases to two separate databases or to a single database. Combining them makes database joins between them easier. 
+You can deploy these databases to two separate databases or to a single database. Combining them makes database joins between them easier.
 
 If you're deploying to a third-party hosting provider, your hosting plan might also give you a reason to combine them. For example, the provider might charge more for multiple databases or might not even allow more than one database.
 
@@ -149,7 +147,7 @@ Follow the same procedure to create a new SQL Server Express School database nam
 
 When the application runs in IIS on your development computer, the application uses the default application pool's credentials to access the database. However, by default, the application pool doesn't have permission to open the databases. This means you need to run a script to grant that permission. In this section, you'll create that script and run it later to make sure that the application can open the databases when it runs in IIS.
 
-In a text editor, copy the following SQL commands into a new file and save it as *Grant.sql*. 
+In a text editor, copy the following SQL commands into a new file and save it as *Grant.sql*.
 
 [!code-sql[Main](deploying-to-iis/samples/sample2.sql)]
 
@@ -158,7 +156,7 @@ In Visual Studio, open the Contoso University solution. Right-click the solution
 > [!NOTE]
 > This script is designed to work with SQL Server Express 2012 or later and with the IIS settings in Windows 10, Windows 8, or Windows 7 as they are specified in this tutorial. If you're using a different version of SQL Server or Windows, or if you set up IIS on your computer differently, changes to this script might be required. For more information about SQL Server scripts, see [SQL Server Books Online](https://go.microsoft.com/fwlink/?LinkId=132511).
 
-> [!NOTE] 
+> [!NOTE]
 > **Security Note** This script gives `db_owner` permissions to the user that accesses the database at run time, which is what you'll have in the production environment. In some scenarios, you might want to specify a user that has full database schema update permissions only for deployment and specify for run time a different user that has permissions only to read and write data. For more information, see [Reviewing the Automatic Web.config Changes for Code First Migrations](#reviewingmigrations) later in this tutorial.
 
 <a id="publish"></a>
@@ -169,13 +167,13 @@ You can configure the publish profile to run the grant script in the membership 
 
 1. In Visual Studio, open the *Grant.sql* file that you created earlier.
 
-2. Select **Connect**. 
+2. Select **Connect**.
 
     ![Connect button](deploying-to-iis/_static/image11.png)
 
 3. In the **Connect to Server** dialog box, enter *.\SQLExpress* as the **Server Name**. Select **Connect**.
 
-4. In the database drop-down list select **ContosoUniversity**. Select **Execute**. 
+4. In the database drop-down list select **ContosoUniversity**. Select **Execute**.
 
    ![In the database drop-down list select ContosoUniversity. Select Execute.](deploying-to-iis/_static/image12.png)
 
@@ -236,11 +234,11 @@ Before publishing, make sure that you're running Visual Studio in administrator 
 
     You don't need to remove additional files since this is your first deployment and there won't be any files in the destination folder yet.
 
-    > [!NOTE] 
+    > [!NOTE]
     > If you select **Remove additional files at destination** for a subsequent deployment to the same site, make sure that you use the preview feature so that you see in advance which files will be deleted before you deploy. The expected behavior is that Web Deploy will delete files on the destination server that you have deleted in your project. However, the entire folder structure under the source and destination folders is compared; and in some scenarios, Web Deploy might delete files you don't want to delete.
-    > 
+    >
     > For example if you have a web application in a subfolder on the server when you deploy a project to the root folder, the subfolder will be deleted. You might have one project for the main site at contoso.com and another project for a blog at contoso.com/blog. The blog application is in a subfolder. If you select **Remove additional files at destination** when you deploy the main site, the blog application will be deleted.
-    > 
+    >
     > For another example, your App\_Data folder might get deleted unexpectedly. Certain databases such as SQL Server Compact store database files in the App\_Data folder. After the initial deployment, you don't want to keep copying the database files in subsequent deployments, so you select  **Exclude App\_Data** on the Package/Publish Web tab. After you do that if you have **Remove additional files at destination** selected, your database files and the App\_Data folder itself will be deleted the next time you publish.
 
 ### Configure deployment for the membership database
@@ -260,7 +258,7 @@ The following steps apply to the **DefaultConnection** database in the dialog bo
    This causes the database schema to be created in the destination database during deployment. In next steps, you specify the additional scripts that you need to run: one to grant database access to the default application pool and one to deploy data.
 
 3. Select **Configure database updates**.
- 
+
 4. In the **Configure Database Updates** dialog box, select **Add SQL Script**. Navigate to the *Grant.sql* script that you saved earlier in the solution folder.
 
 5. Repeat the process to add the *aspnet-data-dev.sql* script.
@@ -319,7 +317,7 @@ The following steps apply to the **SchoolContext** database in the dialog box's 
 
 1. Open the **Publish Web** wizard again (right-click the ContosoUniversity project, select **Publish**, then **Preview**).
 
-2. In the **Preview** dialog box, select **Start Preview** to see a list of the files that will be copied. 
+2. In the **Preview** dialog box, select **Start Preview** to see a list of the files that will be copied.
 
    ![Publish Preview](deploying-to-iis/_static/image29.png)
 
@@ -387,4 +385,3 @@ For information about running IIS or IIS Express in Visual Studio, see the follo
 > [!div class="step-by-step"]
 > [Previous](project-properties.md)
 > [Next](setting-folder-permissions.md)
-

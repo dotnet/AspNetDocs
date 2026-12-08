@@ -3,7 +3,6 @@ uid: web-pages/overview/getting-started/introducing-aspnet-web-pages-2/form-basi
 title: "Introducing ASP.NET Web Pages - HTML Form Basics | Microsoft Docs"
 author: Rick-Anderson
 description: "This tutorial shows you the basics of how to create an input form and how to handle the user's input when you use ASP.NET Web Pages (Razor). And now that you..."
-ms.author: wpickett
 ms.date: 05/28/2015
 ms.assetid: 81ed82bf-b940-44f1-b94a-555d0cb7cc98
 msc.legacyurl: /web-pages/overview/getting-started/introducing-aspnet-web-pages-2/form-basics
@@ -14,17 +13,17 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This tutorial shows you the basics of how to create an input form and how to handle the user's input when you use ASP.NET Web Pages (Razor). And now that you've got a database, you'll use your form skills to let users find specific movies in the database. It assumes you have completed the series through [Introduction to Displaying Data Using ASP.NET Web Pages](/aspnet/web-pages/overview/getting-started/introducing-aspnet-web-pages-2/displaying-data).
-> 
+>
 > What you'll learn:
-> 
+>
 > - How to create a form by using standard HTML elements.
 > - How to read the user's input in a form.
 > - How to create a SQL query that selectively gets data by using a search term that the user supplies.
 > - How to have fields in the page "remember" what the user entered.
->   
-> 
+>
+>
 > Features/technologies discussed:
-> 
+>
 > - The `Request` object.
 > - The SQL `Where` clause.
 
@@ -56,23 +55,23 @@ The `<form>` element encloses HTML elements to be submitted. (An easy mistake to
 
 <a id="GET,_POST,_and_HTTP_Verb_Safety"></a>
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **GET, POST, and HTTP Verb Safety**
-> 
+>
 > HTTP, the protocol that browsers and servers use to exchange information, is remarkably simple in its basic operations. Browsers use only a few verbs to make requests to servers. When you write code for the web, it's helpful to understand these verbs and how the browser and server use them. Far and away the most commonly used verbs are these:
-> 
+>
 > - `GET`. The browser uses this verb to fetch something from the server. For example, when you type a URL into your browser, the browser performs a `GET` operation to request the page you want. If the page includes graphics, the browser performs additional `GET` operations to get the images. If the `GET` operation has to pass information to the server, the information is passed as part of the URL in the query string.
 > - `POST`. The browser sends a `POST` request in order to submit data to be added or changed on the server. For example, the `POST` verb is used to create records in a database or change existing ones. Most of the time, when you fill in a form and click the submit button, the browser performs a `POST` operation. In a `POST` operation, the data being passed to the server is in the body of the page.
-> 
+>
 > An important distinction between these verbs is that a `GET` operation is not supposed to change anything on the server — or to put it in a slightly more abstract way, a `GET` operation does not result in a change in state on the server. You can perform a `GET` operation on the same resources as many times as you like, and those resources don't change. (A `GET` operation is often said to be "safe," or to use a technical term, is *idempotent*.) In contrast, of course, a `POST` request changes something on the server each time you perform the operation.
-> 
+>
 > Two examples will help illustrate this distinction. When you perform a search using an engine like Bing or Google, you fill in a form that consists of one text box, and then you click the search button. The browser performs a `GET` operation, with the value you entered into the box passed as part of the URL. Using a `GET` operation for this type of form is fine, because a search operation doesn't change any resources on the server, it just fetches information.
-> 
+>
 > Now consider the process of ordering something online. You fill in the order details and then click the submit button. This operation will be a `POST` request, because the operation will result in changes on the server, such as a new order record, a change in your account information, and perhaps many other changes. Unlike the `GET` operation, you cannot repeat your `POST` request — if you did, each time you resubmitted the request, you'd generate a new order on the server. (In cases like this, websites will often warn you not to click a submit button more than once, or will disable the submit button so that you don't resubmit the form accidentally.)
-> 
+>
 > In the course of this tutorial, you'll use both a `GET` operation and a `POST` operation to work with HTML forms. We'll explain in each case why the verb you use is the appropriate one.
-> 
+>
 > (To learn more about HTTP verbs, see the [Method Definitions](http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html) article on the W3C site.)
 
 Most user input elements are HTML `<input>` elements. They look like `<input type="type" name="name">,` where *type* indicates the kind of user input control you want. These elements are the common ones:
@@ -89,12 +88,12 @@ The `name` attribute is very important, because the name is how you'll get the v
 
 The interesting part is what you, the page developer, do with the user's input. There's no built-in behavior associated with these elements. Instead, you have to get the values that the user has entered or selected and do something with them. That's what you'll learn in this tutorial.
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **HTML5 and Input Forms**
-> 
+>
 > As you might know, HTML is in transition and the latest version (HTML5) includes support for more intuitive ways for users to enter information. For example, in HTML5, you (the page developer) can tell the page that you want the user to enter a date. The browser can then automatically display a calendar rather than requiring the user to enter a date manually. However, HTML5 is new and is not supported in all browsers yet.
-> 
+>
 > ASP.NET Web Pages supports HTML5 input to the extent that the user's browser does. For an idea of the new attributes for the `<input>` element in HTML5, see [HTML &lt;input&gt; type Attribute](http://www.w3schools.com/html/html_form_input_types.asp) on the W3Schools site.
 
 ## Creating the Form
@@ -145,26 +144,26 @@ This block sets the stage for creating a query that uses the search term. You'll
 
 <a id="BKMK_TheRequestObject"></a>
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **The Request Object**
-> 
+>
 > The `Request` object contains all the information that the browser sends to your application when a page is requested or submitted. This object includes any information that the user provides, like text box values or a file to upload. It also includes all sorts of additional information, like cookies, values in the URL query string (if any), the file path of the page that is running, the type of browser that the user is using, the list of languages that are set in the browser, and much more.
-> 
+>
 > The `Request` object is a *collection* (list) of values. You get an individual value out of the collection by specifying its name:
-> 
+>
 > `var someValue = Request["name"];`
-> 
+>
 > The `Request` object actually exposes several subsets. For example:
-> 
+>
 > - `Request.Form` gives you values from elements inside the submitted `<form>` element if the request is a `POST` request.
 > - `Request.QueryString` gives you just the values in the URL's query string. (In a URL like `http://mysite/myapp/page?searchGenre=action&page=2`, the `?searchGenre=action&page=2` section of the URL is the query string.)
 > - `Request.Cookies` collection gives you access to cookies that the browser has sent.
-> 
+>
 > To get a value that you know is in the submitted form, you can use `Request["name"]`. Alternatively, you can use the more specific versions `Request.Form["name"]` (for `POST` requests) or `Request.QueryString["name"]` (for `GET` requests). Of course, *name* is the name of the item to get.
-> 
+>
 > The name of the item you want to get has to be unique within the collection you're using. That's why the `Request` object provides the subsets like `Request.Form` and `Request.QueryString`. Suppose that your page contains a form element named `userName` and *also* contains a cookie named `userName`. If you get `Request["userName"]`, it's ambiguous whether you want the form value or the cookie. However, if you get `Request.Form["userName"]` or `Request.Cookie["userName"]`, you're being explicit about which value to get.
-> 
+>
 > It's a good practice to be specific and use the subset of `Request` that you're interested in, like `Request.Form` or `Request.QueryString`. For the simple pages that you're creating in this tutorial, it probably doesn't really make any difference. However, as you create more complex pages, using the explicit version `Request.Form` or `Request.QueryString` can help you avoid problems that can arise when the page contains a form (or multiple forms), cookies, query string values, and so on.
 
 ## Creating a Query by Using a Search Term
@@ -203,10 +202,10 @@ If you put all these elements together, you get the following code:
 
 [!code-csharp[Main](form-basics/samples/sample5.cs)]
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > **Important!** Using placeholders (like `@0`) to pass values to a SQL command is *extremely important* for security. The way you see it here, with placeholders for variable data, is the only way you should construct SQL commands.
-> 
+>
 > Never construct a SQL statement by putting together (concatenating) literal text and values you get from the user. Concatenating user input into a SQL statement opens your site to a *SQL injection attack* where a malicious user submits values to your page that hack your database. (You can read more in the article [SQL Injection](https://msdn.microsoft.com/library/ms161953.aspx) the MSDN website.)
 
 ## Updating the Movies Page with Search Code
@@ -351,4 +350,3 @@ In the next tutorial, you'll create a page that uses a form to let users add mov
 > [!div class="step-by-step"]
 > [Previous](displaying-data.md)
 > [Next](entering-data.md)
-

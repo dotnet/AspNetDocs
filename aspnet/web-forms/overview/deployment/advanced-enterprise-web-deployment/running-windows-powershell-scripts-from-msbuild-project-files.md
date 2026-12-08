@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/advanced-enterprise-web-deployment/running-wi
 title: "Running Windows PowerShell Scripts from MSBuild Project Files | Microsoft Docs"
 author: jrjlee
 description: "This topic describes how to run a Windows PowerShell script as part of a build and deployment process. You can run a script locally (in other words, on the b..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: 55f1ae45-fcb5-43a9-8415-fa5b935fc9c9
 msc.legacyurl: /web-forms/overview/deployment/advanced-enterprise-web-deployment/running-windows-powershell-scripts-from-msbuild-project-files
@@ -14,9 +13,9 @@ msc.type: authoredcontent
 by [Jason Lee](https://github.com/jrjlee)
 
 > This topic describes how to run a Windows PowerShell script as part of a build and deployment process. You can run a script locally (in other words, on the build server) or remotely, like on a destination web server or database server.
-> 
+>
 > There are lots of reasons why you might want to run a post-deployment Windows PowerShell script. For example, you might want to:
-> 
+>
 > - Add a custom event source to the registry.
 > - Generate a file system directory for uploads.
 > - Clean up build directories.
@@ -24,7 +23,7 @@ by [Jason Lee](https://github.com/jrjlee)
 > - Send emails inviting users to a newly provisioned web application.
 > - Create user accounts with the appropriate permissions.
 > - Configure replication between SQL Server instances.
-> 
+>
 > This topic will show you how to run Windows PowerShell scripts both locally and remotely from a custom target in a Microsoft Build Engine (MSBuild) project file.
 
 This topic forms part of a series of tutorials based around the enterprise deployment requirements of a fictional company named Fabrikam, Inc. This tutorial series uses a sample solution&#x2014;the [Contact Manager solution](../web-deployment-in-the-enterprise/the-contact-manager-solution.md)&#x2014;to represent a web application with a realistic level of complexity, including an ASP.NET MVC 3 application, a Windows Communication Foundation (WCF) service, and a database project.
@@ -150,4 +149,3 @@ For more information on using custom MSBuild project files to control the deploy
 > [!div class="step-by-step"]
 > [Previous](taking-web-applications-offline-with-web-deploy.md)
 > [Next](troubleshooting-the-packaging-process.md)
-

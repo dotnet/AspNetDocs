@@ -3,7 +3,6 @@ uid: web-api/overview/advanced/dependency-injection
 title: Dependency Injection in ASP.NET Web API 2 - ASP.NET 4.x
 author: Rick-Anderson
 description: This tutorial shows how to inject dependencies into your ASP.NET Web API controller for ASP.NET 4.x.
-ms.author: tdykstra
 ms.date: 01/20/2014
 ms.assetid: e3d3e7ba-87f0-4032-bdd3-31f3c1aa9d9c
 msc.legacyurl: /web-api/overview/advanced/dependency-injection
@@ -14,10 +13,10 @@ msc.type: authoredcontent
 [Download Completed Project](https://code.msdn.microsoft.com/ASP-NET-Web-API-Tutorial-468ee148)
 
 > This tutorial shows how to inject dependencies into your ASP.NET Web API controller.
-> 
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - Web API 2
 > - [Unity Application Block](https://www.nuget.org/packages/Unity/)
 > - Entity Framework 6 (version 5 also works)
@@ -107,4 +106,3 @@ How you implement **BeginScope** depends on the IoC container. For Unity, scope 
 [!code-csharp[Main](dependency-injection/samples/sample10.cs)]
 
 Most IoC containers have similar equivalents.
-

@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/models-data/creating-model-classes-with-linq-
 title: "Creating Model Classes with LINQ to SQL (VB) | Microsoft Docs"
 author: rick-anderson
 description: "The goal of this tutorial is to explain one method of creating model classes for an ASP.NET MVC application. In this tutorial, you learn how to build model c... (VB)"
-ms.author: tdykstra
 ms.date: 10/07/2008
 ms.assetid: a4a25a75-d71f-4509-98b4-df72e748985a
 msc.legacyurl: /mvc/overview/older-versions-1/models-data/creating-model-classes-with-linq-to-sql-vb
@@ -41,7 +40,7 @@ In this tutorial -- in order to illustrate how you can build model classes -- we
 
 After you create the new database, you can open the database by double-clicking the MoviesDB.mdf file in the App\_Data folder. Double-clicking the MoviesDB.mdf file opens the Server Explorer window (see Figure 2).
 
-**The Server Explorer window is called the Database Explorer window when using Visual Web Developer.** 
+**The Server Explorer window is called the Database Explorer window when using Visual Web Developer.**
 
 
 [![Screenshot of the Server Explorer window, which is showing that the Tables folder is highlighted in the folder hierarchy.](creating-model-classes-with-linq-to-sql-vb/_static/image5.png)](creating-model-classes-with-linq-to-sql-vb/_static/image4.png)
@@ -179,4 +178,3 @@ Next, we explored a slightly more difficult, but definitely more virtuous, path 
 > [!div class="step-by-step"]
 > [Previous](creating-model-classes-with-the-entity-framework-vb.md)
 > [Next](displaying-a-table-of-database-data-vb.md)
-

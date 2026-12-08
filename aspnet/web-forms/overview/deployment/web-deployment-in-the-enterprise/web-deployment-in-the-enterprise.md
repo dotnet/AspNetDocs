@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/web-deployment-in-the-enterprise/web-deployme
 title: "Web Deployment in the Enterprise | Microsoft Docs"
 author: jrjlee
 description: "This tutorial describes how to meet lots of the challenges you'll encounter when you manage the deployment of enterprise-scale web applications to devel..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: b8283698-7b82-42a8-8d83-3aeb18ca7fcc
 msc.legacyurl: /web-forms/overview/deployment/web-deployment-in-the-enterprise/web-deployment-in-the-enterprise
@@ -14,7 +13,7 @@ msc.type: authoredcontent
 by [Jason Lee](https://github.com/jrjlee)
 
 > This tutorial describes how to meet lots of the challenges you'll encounter when you manage the deployment of enterprise-scale web applications to development, test, staging, and production environments. The tutorial includes a reference solution together with a mixture of conceptual and task-oriented content to guide you through various common tasks and procedures.
-> 
+>
 > For an Italian translation of these tutorials, visit [http://www.lucamorelli.it](http://www.lucamorelli.it).
 
 ## Enterprise Deployment Challenges
@@ -94,4 +93,3 @@ This forms part of a series of five tutorials on enterprise-scale web deployment
 
 > [!div class="step-by-step"]
 > [Next](the-contact-manager-solution.md)
-

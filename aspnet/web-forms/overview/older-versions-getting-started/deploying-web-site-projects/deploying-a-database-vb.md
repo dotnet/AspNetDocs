@@ -3,7 +3,6 @@ uid: web-forms/overview/older-versions-getting-started/deploying-web-site-projec
 title: "Deploying a Database (VB) | Microsoft Docs"
 author: rick-anderson
 description: "Deploying an ASP.NET web application entails getting the necessary files and resources from the development environment to the production environment. For da... (VB)"
-ms.author: wpickett
 ms.date: 04/23/2009
 ms.assetid: 96ac3e69-04c7-4917-ad06-5f8968c3fbf1
 msc.legacyurl: /web-forms/overview/older-versions-getting-started/deploying-web-site-projects/deploying-a-database-vb
@@ -36,7 +35,7 @@ The `Reviews.mdf` database contains four tables:
 
 Figure 1 shows an ER diagram of these four tables.
 
-[![The Book Reviews Web Application s Database is Comprised of Four Tables](deploying-a-database-vb/_static/image2.jpg)](deploying-a-database-vb/_static/image1.jpg) 
+[![The Book Reviews Web Application s Database is Comprised of Four Tables](deploying-a-database-vb/_static/image2.jpg)](deploying-a-database-vb/_static/image1.jpg)
 
 **Figure 1**: The Book Reviews Web Application s Database is Comprised of Four Tables ([Click to view full-size image](deploying-a-database-vb/_static/image3.jpg))
 
@@ -44,11 +43,11 @@ The previous version of the Book Reviews website had a separate ASP.NET page for
 
 Figures 2 and 3 show the `Genre.aspx` and `Review.aspx` pages in action. Note the URL in the Address bar for each page. In Figure 2 it s Genre.aspx?ID=85d164ba-1123-4c47-82a0-c8ec75de7e0e. Because 85d164ba-1123-4c47-82a0-c8ec75de7e0e is the `GenreId` value for the Technology genre, the page s heading reads "Technology Reviews" and the bulleted list enumerates those reviews on the site that fall under this genre.
 
-[![The Technology Genre Page](deploying-a-database-vb/_static/image5.jpg)](deploying-a-database-vb/_static/image4.jpg) 
+[![The Technology Genre Page](deploying-a-database-vb/_static/image5.jpg)](deploying-a-database-vb/_static/image4.jpg)
 
 **Figure 2**: The Technology Genre Page ([Click to view full-size image](deploying-a-database-vb/_static/image6.jpg))
 
-[![The Review for Teach Yourself ASP.NET 3.5 in 24 Hours](deploying-a-database-vb/_static/image8.jpg)](deploying-a-database-vb/_static/image7.jpg) 
+[![The Review for Teach Yourself ASP.NET 3.5 in 24 Hours](deploying-a-database-vb/_static/image8.jpg)](deploying-a-database-vb/_static/image7.jpg)
 
 **Figure 3**: The Review for *Teach Yourself ASP.NET 3.5 in 24 Hours* ([Click to view full-size image](deploying-a-database-vb/_static/image9.jpg))
 
@@ -80,13 +79,13 @@ Let s walk through using the Database Publishing Wizard to deploy the Book Revie
 
 Open Visual Studio and navigate to the `Reviews.mdf` database. If you are using Visual Web Developer, go to the Database Explorer; if you are using Visual Studio, use the Server Explorer. Figure 4 shows the `Reviews.mdf` database in the Database Explorer in Visual Web Developer. As Figure 4 shows, the `Reviews.mdf` database is composed of four tables, three stored procedures, and a user-defined function.
 
-[![Locate the Database in the Database Explorer or Server Explorer](deploying-a-database-vb/_static/image11.jpg)](deploying-a-database-vb/_static/image10.jpg) 
+[![Locate the Database in the Database Explorer or Server Explorer](deploying-a-database-vb/_static/image11.jpg)](deploying-a-database-vb/_static/image10.jpg)
 
 **Figure 4**: Locate the Database in the Database Explorer or Server Explorer ([Click to view full-size image](deploying-a-database-vb/_static/image12.jpg))
 
 Right-click on the database name and choose the "Publish to provider" option from the context menu. This launches the Database Publishing Wizard (see Figure 5). Click Next to advance past the splash screen.
 
-[![Screenshot of the Database Publishing Wizard window, which is showing the splash screen and the Next button to advance the wizard.](deploying-a-database-vb/_static/image14.jpg)](deploying-a-database-vb/_static/image13.jpg) 
+[![Screenshot of the Database Publishing Wizard window, which is showing the splash screen and the Next button to advance the wizard.](deploying-a-database-vb/_static/image14.jpg)](deploying-a-database-vb/_static/image13.jpg)
 
 **Figure 5**: The Database Publishing Wizard Splash Screen ([Click to view full-size image](deploying-a-database-vb/_static/image15.jpg))
 
@@ -95,13 +94,13 @@ The second screen in the wizard lists the databases accessible to the Database P
 > [!NOTE]
 > If you get the error "There are no objects in database *databaseName* of the types scriptable by this wizard" when clicking Next in the screen shown in Figure 6, make sure that the path to your database file is not overly long. This error can arise if the path to the database file is too long.
 
-[![Screenshot of the Database Publishing Wizard window, which is showing a highlighted database in the list and a filled Script all objects checkbox.](deploying-a-database-vb/_static/image17.jpg)](deploying-a-database-vb/_static/image16.jpg) 
+[![Screenshot of the Database Publishing Wizard window, which is showing a highlighted database in the list and a filled Script all objects checkbox.](deploying-a-database-vb/_static/image17.jpg)](deploying-a-database-vb/_static/image16.jpg)
 
 **Figure 6**: The Database Publishing Wizard Splash Screen ([Click to view full-size image](deploying-a-database-vb/_static/image18.jpg))
 
 From the next screen you can generate a script file or, if your web host supports it, publish the database directly to your web host provider s database server. As Figure 7 shows, I am having the script written to the file `C:\REVIEWS.MDF.sql`.
 
-[![Script the Database to a File or Publish it Directly to Your Web Host Provider](deploying-a-database-vb/_static/image20.jpg)](deploying-a-database-vb/_static/image19.jpg) 
+[![Script the Database to a File or Publish it Directly to Your Web Host Provider](deploying-a-database-vb/_static/image20.jpg)](deploying-a-database-vb/_static/image19.jpg)
 
 **Figure 7**: Script the Database to a File or Publish it Directly to Your Web Host Provider ([Click to view full-size image](deploying-a-database-vb/_static/image21.jpg))
 
@@ -109,7 +108,7 @@ The subsequent screen prompts you for a variety of scripting options. You can sp
 
 As Figure 8 illustrates, I ve got the wizard configured to drop existing database objects, to generate script for a SQL Server 2008 database, and to publish both the schema and data.
 
-[![Specify the Publishing Options](deploying-a-database-vb/_static/image23.jpg)](deploying-a-database-vb/_static/image22.jpg) 
+[![Specify the Publishing Options](deploying-a-database-vb/_static/image23.jpg)](deploying-a-database-vb/_static/image22.jpg)
 
 **Figure 8**: Specify the Publishing Options ([Click to view full-size image](deploying-a-database-vb/_static/image24.jpg))
 
@@ -123,23 +122,23 @@ A better approach is to connect directly to the production database server using
 
 Launch SSMS and connect to your web host s database server using the information provided by your web host provider.
 
-[![Screenshot of the Connect to Server dialog box, which is showing the web host's data server information in the text fields.](deploying-a-database-vb/_static/image26.jpg)](deploying-a-database-vb/_static/image25.jpg) 
+[![Screenshot of the Connect to Server dialog box, which is showing the web host's data server information in the text fields.](deploying-a-database-vb/_static/image26.jpg)](deploying-a-database-vb/_static/image25.jpg)
 
 **Figure 9**: Connect to Your Web Host Provider s Database Server ([Click to view full-size image](deploying-a-database-vb/_static/image27.jpg))
 
 Expand the Databases tab and locate your database. Click the New Query button in the upper left corner of the Toolbar, paste in the SQL commands from the script file created by the Database Publishing Wizard, and click the Execute button to run these commands on the production database server. If your script file is especially large it may take several minutes to execute the commands.
 
-[![Screenshot of the Microsoft SQL Server Management Studio window, which is showing the script file commands being executed on the production server.](deploying-a-database-vb/_static/image29.jpg)](deploying-a-database-vb/_static/image28.jpg) 
+[![Screenshot of the Microsoft SQL Server Management Studio window, which is showing the script file commands being executed on the production server.](deploying-a-database-vb/_static/image29.jpg)](deploying-a-database-vb/_static/image28.jpg)
 
 **Figure 10**: Connect to Your Web Host Provider s Database Server ([Click to view full-size image](deploying-a-database-vb/_static/image30.jpg))
 
 That s all there is to it! At this point the development database has been duplicated to production. If you Refresh the database in SSMS you should see the new database objects. Figure 11 shows the production database s tables, stored procedures, and user-defined functions, which mirror those on the development database. And because we instructed the Database Publishing Wizard to publish the data, the production database s tables have the same data as the development database s tables at the time the wizard was executed. Figure 12 shows the data in the `Books` table on the production database.
 
-[![The Database Objects Have Been Duplicated on the Production Database](deploying-a-database-vb/_static/image32.jpg)](deploying-a-database-vb/_static/image31.jpg) 
+[![The Database Objects Have Been Duplicated on the Production Database](deploying-a-database-vb/_static/image32.jpg)](deploying-a-database-vb/_static/image31.jpg)
 
 **Figure 11**: The Database Objects Have Been Duplicated on the Production Database ([Click to view full-size image](deploying-a-database-vb/_static/image33.jpg))
 
-[![The Production Database Contains the Same Data as on the Development Database](deploying-a-database-vb/_static/image35.jpg)](deploying-a-database-vb/_static/image34.jpg) 
+[![The Production Database Contains the Same Data as on the Development Database](deploying-a-database-vb/_static/image35.jpg)](deploying-a-database-vb/_static/image34.jpg)
 
 **Figure 12**: The Production Database Contains the Same Data as on the Development Database ([Click to view full-size image](deploying-a-database-vb/_static/image36.jpg))
 
@@ -161,4 +160,3 @@ For more information on the topics discussed in this tutorial, refer to the foll
 
 > [!div class="step-by-step"]
 > [Previous](core-differences-between-iis-and-the-asp-net-development-server-vb.md)
-

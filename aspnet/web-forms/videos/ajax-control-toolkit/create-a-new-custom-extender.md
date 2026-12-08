@@ -3,7 +3,6 @@ uid: web-forms/videos/ajax-control-toolkit/create-a-new-custom-extender
 title: "Create a New Custom Extender | Microsoft Docs"
 author: JoeStagner
 description: "In this video Joe demonstrates how to use the AJAX Control Toolkit to create a new custom AJAX Control Extender."
-ms.author: wpickett
 ms.date: 05/22/2009
 ms.assetid: dacc2d88-5768-4721-8624-c603e2088670
 msc.legacyurl: /web-forms/videos/ajax-control-toolkit/create-a-new-custom-extender
@@ -19,4 +18,3 @@ In this video Joe demonstrates how to use the AJAX Control Toolkit to create a n
 
 > [!div class="step-by-step"]
 > [Previous](editor-control-custom.md)
-

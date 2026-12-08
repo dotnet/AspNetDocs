@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/hands-on-labs/aspnet-mvc-4-fundamentals
 title: "ASP.NET MVC 4 Fundamentals | Microsoft Docs"
 author: rick-anderson
 description: "This Hands-On Lab is based on MVC (Model View Controller) Music Store, a tutorial application that introduces and explains step-by-step how to use ASP.NET MV..."
-ms.author: tdykstra
 ms.date: 02/18/2013
 ms.assetid: b7dba543-73c3-4534-a9a0-ba70fa2c6a8a
 msc.legacyurl: /mvc/overview/older-versions/hands-on-labs/aspnet-mvc-4-fundamentals
@@ -305,7 +304,7 @@ In this task, you will use the **querystring** to send parameters to the **Brows
 
 > [!NOTE]
 > You are using the **HttpUtility.HtmlEncode** utility method to prevents users from injecting Javascript into the View with a link like **/Store/Browse?Genre=&lt;script&gt;window.location='[http://hackersite.com](http://hackersite.com)'&lt;/script&gt;**.
-> 
+>
 > For further explanation, please visit [this msdn article](https://msdn.microsoft.com/library/a2a4yykt(v=VS.80).aspx).
 
 <a id="Ex3Task2"></a>
@@ -438,9 +437,9 @@ In this task, you will add a View template to generate the HTML response that wi
 
     > [!NOTE]
     > name and location of the **Index.cshtml** file is relevant and follows the default ASP.NET MVC naming conventions.
-    > 
+    >
     > The folder \Views\**Home** matches the controller name (**Home** Controller). The View template name (**Index**), matches the controller action method which will be displaying the View.
-    > 
+    >
     > This way, ASP.NET MVC avoids having to explicitly specify the name or location of a View template when using this naming convention to return a View.
 5. The generated View template is based on the **\_layout.cshtml** template earlier defined. Update the ViewBag.Title property to **Home**, and change the main content to **This is the Home Page**, as shown in the code below:
 
@@ -550,7 +549,7 @@ In this task, you will update the **StoreController** to use the **StoreIndexVie
 
     > [!NOTE]
     > In Lab &quot;ASP.NET MVC Models and Data Access&quot; you will write code that retrieves the list of store genres from a database. In the following code, you will create a **List** of dummy data genres that will populate the **StoreIndexViewModel**.
-    > 
+    >
     > After creating and setting up the **StoreIndexViewModel** object, it will be passed as an argument to the **View** method. This indicates that the View template will use that object to generate an HTML response with it.
 4. Replace the **Index** method with the following code:
 
@@ -602,13 +601,13 @@ In this task, you will update the View template created in the last task to retr
 <!--
     > [!NOTE]
     > As soon as you finish typing the period after the word **Model**, Visual Studio's Intellisense will show a list of possible properties and methods to choose from.
-    > 
+    >
     > ![](aspnet-mvc-4-fundamentals/_static/image25.png)
-    > 
+    >
     > *Getting Model properties and methods with Visual Studio's IntelliSense*
-    > 
+    >
     > The **Model** property references the **StoreIndexViewModel** object that the Controller passed to the View template. This means that you can access all of the data passed from the Controller to the View template via the **Model** property, and format it into an appropriate HTML response within the View template.
-    > 
+    >
     > You can just select the **NumberOfGenres** property from the Intellisense list rather than typing it in and then it will auto-complete it by pressing the **tab key**.
 -->
 2. Loop over the genre list in **StoreIndexViewModel** and create an HTML **&lt;ul&gt;** list using a **foreach** loop.
@@ -689,9 +688,9 @@ A **StoreBrowseViewModel** will be used in this task to show the Albums that mat
 
 > [!NOTE]
 > What is **List&lt;Album&gt;** ?: This definition is using the **List&lt;T&gt;** type, where **T** constrains the type to which elements of this **List** belong to, in this case **Album** (or any of its descendants).
-> 
+>
 > This ability to design classes and methods that defer the specification of one or more types until the class or method is declared and instantiated by client code is a feature of the C# language called **Generics**.
-> 
+>
 > **List&lt;T&gt;** is the generic equivalent of the **ArrayList** type and is available in the **System.Collections.Generic** namespace. One of the benefits of using **generics** is that since the type is specified, you do not need to take care of type checking operations such as casting the elements into **Album** as you would do with an **ArrayList**.
 
 <a id="Ex6Task3"></a>
@@ -797,13 +796,13 @@ In this task, you will add a link in the Store View to have a link in every Genr
 
    > [!NOTE]
    > another approach would be linking directly to the page, with a code like the following:
-   > 
+   >
    > &lt;a href=&quot;/Store/Browse?genre=@genreName&quot;&gt;@genreName&lt;/a&gt;
-   > 
+   >
    > Although this approach works, it depends on a hardcoded string. If you later rename the Controller, you will have to change this instruction manually. A better alternative is to use an **HTML Helper** method. ASP.NET MVC includes an HTML Helper method which is available for such tasks. The **Html.ActionLink()** helper method makes it easy to build HTML **&lt;a&gt;** links, making sure URL paths are properly URL encoded.
-   > 
+   >
    > Html.ActionLink has several overloads. In this exercise you will use one that takes three parameters:
-   > 
+   >
    > 1. Link text, which will display the Genre name
    > 2. Controller action name (**Browse**)
    > 3. Route parameter values, specifying both the name (**Genre**) and the value (**Genre name**)
@@ -1190,4 +1189,3 @@ With code snippets, you have all the code you need at your fingertips. The lab d
 ![Pick the relevant snippet from the list, by clicking on it](aspnet-mvc-4-fundamentals/_static/image74.png "Pick the relevant snippet from the list, by clicking on it")
 
 *Pick the relevant snippet from the list, by clicking on it*
-

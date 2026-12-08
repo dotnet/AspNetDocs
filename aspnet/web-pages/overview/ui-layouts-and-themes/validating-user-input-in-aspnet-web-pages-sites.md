@@ -3,7 +3,6 @@ uid: web-pages/overview/ui-layouts-and-themes/validating-user-input-in-aspnet-we
 title: "Validating User Input in ASP.NET Web Pages (Razor) Sites | Microsoft Docs"
 author: Rick-Anderson
 description: "This article discusses how to validate information you get from users &mdash; that is, to make sure that users enter valid information in HTML forms in an AS..."
-ms.author: wpickett
 ms.date: 02/20/2014
 ms.assetid: 4eb060cc-cf14-41ae-bab1-14a2c15332d0
 msc.legacyurl: /web-pages/overview/ui-layouts-and-themes/validating-user-input-in-aspnet-web-pages-sites
@@ -14,26 +13,26 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article discusses how to validate information you get from users &mdash; that is, to make sure that users enter valid information in HTML forms in an ASP.NET Web Pages (Razor) site.
-> 
+>
 > What you'll learn:
-> 
+>
 > - How to check that a user's input matches validation criteria that you define.
 > - How to determine whether all validation tests have passed.
 > - How to display validation errors (and how to format them).
 > - How to validate data that doesn't come directly from users.
-> 
+>
 > These are the ASP.NET programming concepts introduced in the article:
-> 
+>
 > - The `Validation` helper.
 > - The `Html.ValidationSummary` and `Html.ValidationMessage` methods.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 3
->   
-> 
+>
+>
 > This tutorial also works with ASP.NET Web Pages 2.
 
 This article contains the following sections:
@@ -55,8 +54,8 @@ You might also have certain restrictions on the values. Even if users correctly 
 
 ![Screenshot shows Validation errors that use CSS style classes.](validating-user-input-in-aspnet-web-pages-sites/_static/image1.png)
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > **Important** Validating user input is also important for security. When you restrict the values that users can enter in forms, you reduce the chance that someone can enter a value that can compromise the security of your site.
 
 <a id="Validating_User_Input"></a>
@@ -71,15 +70,15 @@ In ASP.NET Web Pages 2, you can use the `Validator` helper to test user input. T
 
     To check for required fields, use `Validation.RequireField(field, [error message])` (for an individual field) or `Validation.RequireFields(field1, field2, ...))` (for a list of fields). For other types of validation, use `Validation.Add(field, ValidationType)`. For `ValidationType`, you can use these options:
 
-    `Validator.DateTime ([error message])`  
-   `Validator.Decimal([error message])`  
-   `Validator.EqualsTo(otherField [, error message])`  
-   `Validator.Float([error message])`  
-   `Validator.Integer([error message])`  
-   `Validator.Range(min, max [, error message])`  
-   `Validator.RegEx(pattern [, error message])`  
-   `Validator.Required([error message])`  
-   `Validator.StringLength(length)`  
+    `Validator.DateTime ([error message])`
+   `Validator.Decimal([error message])`
+   `Validator.EqualsTo(otherField [, error message])`
+   `Validator.Float([error message])`
+   `Validator.Integer([error message])`
+   `Validator.Range(min, max [, error message])`
+   `Validator.RegEx(pattern [, error message])`
+   `Validator.Required([error message])`
+   `Validator.StringLength(length)`
    `Validator.Url([error message])`
 3. When the page is submitted, check whether validation has passed by checking `Validation.IsValid`:
 
@@ -106,7 +105,7 @@ You can add support to perform validation in client script. In that case, the va
 > [!NOTE]
 > Even if you use client-side validation, validation is always also performed in server code. Performing validation in server code is a security measure, in case users bypass client-based validation.
 
-1. Register the following JavaScript libraries in the page:  
+1. Register the following JavaScript libraries in the page:
 
     [!code-html[Main](validating-user-input-in-aspnet-web-pages-sites/samples/sample3.html)]
 
@@ -169,8 +168,8 @@ Sometimes you have to validate information that doesn't come directly from an HT
 
 In this case, you want to make sure that the value that's passed to the page (here, 1022 for the value of `classid`) is valid. You can't directly use the `Validation` helper to perform this validation. However, you can use other features of the validation system, like the ability to display validation error messages.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > **Important** Always validate values that you get from *any* source, including form-field values, query-string values, and cookie values. It's easy for people to change these values (perhaps for malicious purposes). So you must check these values in order to protect your application.
 
 The following example shows how you might validate a value that's passed in a query string. The code tests that the value is not empty and that it's an integer.
@@ -185,4 +184,3 @@ To display this error, you can add the error to the list of validation errors by
 ## Additional Resources
 
 [Working with HTML Forms in ASP.NET Web Pages Sites](https://go.microsoft.com/fwlink/?LinkID=202892)
-

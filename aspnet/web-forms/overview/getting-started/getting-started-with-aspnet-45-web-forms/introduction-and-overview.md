@@ -3,7 +3,6 @@ uid: web-forms/overview/getting-started/getting-started-with-aspnet-45-web-forms
 title: "Getting Started with ASP.NET 4.7 Web Forms and Visual Studio 2017 | Microsoft Docs"
 author: Erikre
 description: "This step-by-step tutorial series will teach you the basics of building an ASP.NET Web Forms application using ASP.NET 4.7 and Microsoft Visual Studio"
-ms.author: wpickett
 ms.date: 01/09/2019
 ms.assetid: 9b96eaa1-8ef0-4338-a2e8-e0f970bfaf68
 msc.legacyurl: /web-forms/overview/getting-started/getting-started-with-aspnet-45-web-forms/introduction-and-overview
@@ -13,7 +12,7 @@ ms.custom: sfi-image-nochange
 # Getting Started with ASP.NET 4.5 Web Forms and Visual Studio 2017
 
 
-This tutorial series shows you how to build an ASP.NET Web Forms application with ASP.NET 4.5 and Microsoft Visual Studio 2017. 
+This tutorial series shows you how to build an ASP.NET Web Forms application with ASP.NET 4.5 and Microsoft Visual Studio 2017.
 
 ## Introduction
 
@@ -104,7 +103,7 @@ The following screenshots are from the ASP.NET Web Forms application that you cr
 
 You can register as a new user, or sign in as an existing user. The top navigation has links to product categories and their products from the database.
 
-If you select **Products**, all available products are displayed. 
+If you select **Products**, all available products are displayed.
 
 ![Wingtip Toys - Products](introduction-and-overview/_static/image2.png)
 
@@ -152,7 +151,7 @@ After installing the prerequisites, you're ready to begin creating the Web proje
 
  You can download the completed sample application at anytime from the MSDN Samples site:
 
-[Getting Started with ASP.NET 4.5 Web Forms and Visual Studio 2013 - Wingtip Toys](https://go.microsoft.com/fwlink/?LinkID=389434&clcid=0x409) (C#) 
+[Getting Started with ASP.NET 4.5 Web Forms and Visual Studio 2013 - Wingtip Toys](https://go.microsoft.com/fwlink/?LinkID=389434&clcid=0x409) (C#)
 
  This download has the following items:
 
@@ -174,7 +173,7 @@ To run the completed project, open the *WingtipToys* folder and double-click the
 
 After completing the tutorial series, take a quiz to test your knowledge and reinforce key concepts. Each question provides an explanation and links to additional guidance.
 
-* [ASP.NET Web Forms Quiz](/archive/blogs/erikreitan/asp-net-web-forms-quiz) 
+* [ASP.NET Web Forms Quiz](/archive/blogs/erikreitan/asp-net-web-forms-quiz)
 
 ## Tutorial support and comments
 
@@ -182,8 +181,7 @@ For questions and comments, use the Q and A section included on the [Getting Sta
 
 Comments on this tutorial series are welcome. When this tutorial series is updated, every effort is made to consider corrections or suggestions for improvements.
 
-If an error occurs, the corresponding error messages could be confusing, with no good explanation on how to fix it. For help, you can check the [ASP.NET forums](https://forums.asp.net/). Another good source is the Q and A section in the [Getting Started with ASP.NET 4.5 Web Forms and Visual Studio 2013 - Wingtip Toys](https://go.microsoft.com/fwlink/?LinkID=389434&clcid=0x409) (C#) sample page. 
+If an error occurs, the corresponding error messages could be confusing, with no good explanation on how to fix it. For help, you can check the [ASP.NET forums](https://forums.asp.net/). Another good source is the Q and A section in the [Getting Started with ASP.NET 4.5 Web Forms and Visual Studio 2013 - Wingtip Toys](https://go.microsoft.com/fwlink/?LinkID=389434&clcid=0x409) (C#) sample page.
 
 > [!div class="step-by-step"]
 > [Next](create-the-project.md)
-
