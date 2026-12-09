@@ -3,7 +3,6 @@ uid: mvc/mvc3
 title: ASP.NET MVC 3
 author: rick-anderson
 description: "(includes April 2011 Tools Update) ASP.NET MVC 3 is a framework for building scalable, standards-based web applications using well-established design pattern..."
-ms.author: tdykstra
 ms.date: 10/05/2010
 ms.assetid: dddc8812-a0bc-49f9-aafb-caf2064c2b8c
 msc.legacyurl: /mvc/mvc3
@@ -12,11 +11,11 @@ msc.type: content
 # ASP.NET MVC 3
 
 > *(includes April 2011 Tools Update)*
-> 
+>
 > ASP.NET MVC 3 is a framework for building scalable, standards-based web applications using well-established design patterns and the power of ASP.NET and the .NET Framework.
-> 
+>
 > It installs side-by-side with ASP.NET MVC 2, so get started using it today!
-> 
+>
 > Download the [installer here](https://microsoft.com/download/details.aspx?id=4211)
 
 ## Top Features
@@ -88,7 +87,7 @@ The ASP.NET MVC 3 Tools Update includes great Visual Studio support for this sca
 
 For more information about Scaffolding in ASP.NET MVC 3, see the following resources:
 
-- Steve Sanderson's post series, including: 
+- Steve Sanderson's post series, including:
 
     1. [Introduction: Scaffold your ASP.NET MVC 3 project with the MvcScaffolding package](http://blog.stevensanderson.com/2011/01/13/scaffold-your-aspnet-mvc-3-project-with-the-mvcscaffolding-package/)
     2. [Standard usage: Typical use cases and options](http://blog.stevensanderson.com/2011/01/13/mvcscaffolding-standard-usage/)
@@ -306,4 +305,3 @@ The AccountController in the Internet project template has been greatly improved
 ### New Intranet Project Template
 
 A new Intranet Project Template is included which enables Windows Authentication and removes the AccountController.
-

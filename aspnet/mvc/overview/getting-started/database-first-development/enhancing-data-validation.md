@@ -3,7 +3,6 @@ uid: mvc/overview/getting-started/database-first-development/enhancing-data-vali
 title: "Tutorial: Enhance data validation for EF Database First with ASP.NET MVC app"
 description: "This tutorial focuses on adding data annotations to the data model to specify validation requirements and display formatting."
 author: Rick-Anderson
-ms.author: tdykstra
 ms.date: 01/28/2019
 ms.topic: tutorial
 ms.assetid: 0ed5e67a-34c0-4b57-84a6-802b0fb3cd00
@@ -81,9 +80,9 @@ Open the *Student.cs* file or the *Enrollment.cs* file, and notice that the data
 
 ## Conclusion
 
-This series provided a simple example of how to generate code from an existing database that enables users to edit, update, create and delete data. It used ASP.NET MVC 5, Entity Framework and ASP.NET Scaffolding to create the project. 
+This series provided a simple example of how to generate code from an existing database that enables users to edit, update, create and delete data. It used ASP.NET MVC 5, Entity Framework and ASP.NET Scaffolding to create the project.
 
-For an introductory example of Code First development, see [Getting Started with ASP.NET MVC 5](../introduction/getting-started.md). 
+For an introductory example of Code First development, see [Getting Started with ASP.NET MVC 5](../introduction/getting-started.md).
 
 For a more advanced example, see [Creating an Entity Framework Data Model for an ASP.NET MVC 4 App](../getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application.md). Note that the DbContext API that you use for working with data in Database First is the same as the API you use for working with data in Code First. Even if you intend to use Database First, you can learn how to handle more complex scenarios such as reading and updating related data, handling concurrency conflicts, and so forth from a Code First tutorial. The only difference is in how the database, context class, and entity classes are created.
 
@@ -102,4 +101,3 @@ In this tutorial, you:
 To learn how to deploy a web app and SQL database to Azure App Service, see this tutorial:
 > [!div class="nextstepaction"]
 > [Deploy a .NET app to Azure App Service](/azure/app-service/app-service-web-tutorial-dotnet-sqldatabase/)
-

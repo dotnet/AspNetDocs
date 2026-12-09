@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/nerddinner/implement-efficient-data-paging
 title: "Implement Efficient Data Paging | Microsoft Docs"
 author: rick-anderson
 description: "Step 8 shows how to add paging support to our /Dinners URL so that instead of displaying 1000s of dinners at once, we'll only display 10 upcoming dinners at..."
-ms.author: tdykstra
 ms.date: 07/27/2010
 ms.assetid: adea836d-dbc2-4005-94ea-53aef09e9e34
 msc.legacyurl: /mvc/overview/older-versions-1/nerddinner/implement-efficient-data-paging
@@ -16,9 +15,9 @@ by [Microsoft](https://github.com/microsoft)
 [Download PDF](http://aspnetmvcbook.s3.amazonaws.com/aspnetmvc-nerdinner_v1.pdf)
 
 > This is step 8 of a free ["NerdDinner" application tutorial](introducing-the-nerddinner-tutorial.md) that walks-through how to build a small, but complete, web application using ASP.NET MVC 1.
-> 
+>
 > Step 8 shows how to add paging support to our /Dinners URL so that instead of displaying 1000s of dinners at once, we'll only display 10 upcoming dinners at a time - and allow end-users to page back and forward through the entire list in an SEO friendly way.
-> 
+>
 > If you are using ASP.NET MVC 3, we recommend you follow the [Getting Started With MVC 3](../../older-versions/getting-started-with-aspnet-mvc3/cs/intro-to-aspnet-mvc-3.md) or [MVC Music Store](../../older-versions/mvc-music-store/mvc-music-store-part-1.md) tutorials.
 
 ## NerdDinner Step 8: Paging Support
@@ -132,4 +131,3 @@ Let's now look at how we can add authentication and authorization support to our
 > [!div class="step-by-step"]
 > [Previous](re-use-ui-using-master-pages-and-partials.md)
 > [Next](secure-applications-using-authentication-and-authorization.md)
-

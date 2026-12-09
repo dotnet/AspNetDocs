@@ -3,7 +3,6 @@ uid: web-forms/overview/older-versions-getting-started/tailspin-spyworks/tailspi
 title: "Part 1: File-> New Project | Microsoft Docs"
 author: JoeStagner
 description: "This tutorial series details all of the steps taken to build the Tailspin Spyworks sample application. Part 1 covers Overview and File/New Project."
-ms.author: wpickett
 ms.date: 07/21/2010
 ms.assetid: 15d4652b-d5aa-4172-b186-2c7f96ba316d
 msc.legacyurl: /web-forms/overview/older-versions-getting-started/tailspin-spyworks/tailspin-spyworks-part-1
@@ -14,7 +13,7 @@ msc.type: authoredcontent
 by [Joe Stagner](https://github.com/JoeStagner)
 
 > Tailspin Spyworks demonstrates how extraordinarily simple it is to create powerful, scalable applications for the .NET platform. It shows off how to use the great new features in ASP.NET 4 to build an online store, including shopping, checkout, and administration.
-> 
+>
 > This tutorial series details all of the steps taken to build the Tailspin Spyworks sample application. Part 1 covers Overview and File/New Project.
 
 ## <a id="_Toc260221666"></a>  Overview
@@ -93,4 +92,3 @@ After doing this we'll need to change the master page references in all the .asp
 
 > [!div class="step-by-step"]
 > [Next](tailspin-spyworks-part-2.md)
-

@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/web-deployment-in-the-enterprise/manually-ins
 title: "Manually Installing Web Packages | Microsoft Docs"
 author: jrjlee
 description: "This topic describes how to manually import a web deployment package into Internet Information Services (IIS). The topic Building and Packaging Web Applicati..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: f11d22a7-5d32-4ad0-8a9b-276460a61c06
 msc.legacyurl: /web-forms/overview/deployment/web-deployment-in-the-enterprise/manually-installing-web-packages
@@ -15,11 +14,11 @@ ms.custom: sfi-image-nochange
 by [Jason Lee](https://github.com/jrjlee)
 
 > This topic describes how to manually import a web deployment package into Internet Information Services (IIS).
-> 
+>
 > The topic [Building and Packaging Web Application Projects](building-and-packaging-web-application-projects.md) described how the IIS Web Deployment Tool (Web Deploy), in conjunction with the Microsoft Build Engine (MSBuild) and the Web Publishing Pipeline (WPP), lets you package your web application projects into a single zip file. This file, commonly known as a web deployment package (or simply a deployment package), contains all the content and configuration information that IIS needs in order to re-create your web application on a web server.
-> 
+>
 > Once you've created a web deployment package, you can publish it to an IIS server in various ways. In a lot of scenarios, you'll want to take advantage of the integration points between MSBuild, the WPP, and Web Deploy to create and install web packages remotely as part of an automated or single-step build and deployment process. This process is described in [Deploying Web Packages](deploying-web-packages.md). However, this isn't always possible. Suppose you want to deploy a web application to an Internet-facing production environment. For security reasons, such a production environment is at the very least likely to be behind a firewall on a subnet that is separate from the build server, in a perimeter network (also known as DMZ, demilitarized zone, and screened subnet). In lots of cases, the production environment will be on a separate domain or on a physically isolated network.
-> 
+>
 > In these scenarios, your only option may be to port the web package onto the destination server and manually import it into IIS. Although this approach precludes automated deployment, it's still a highly effective technique for publishing a web application&#x2014;you simply copy a single zip file to your web server and use a wizard to guide you through the import process.
 
 This topic forms part of a series of tutorials based around the enterprise deployment requirements of a fictional company named Fabrikam, Inc. This tutorial series uses a sample solution&#x2014;the [Contact Manager solution](the-contact-manager-solution.md)&#x2014;to represent a web application with a realistic level of complexity, including an ASP.NET MVC 3 application, a Windows Communication Foundation (WCF) service, and a database project.
@@ -87,7 +86,7 @@ For more information on configuring an IIS web server to support web deployment 
     ![On the Select the Contents of the Package page, clear any content that you don't require, and then click Next.](manually-installing-web-packages/_static/image4.png)
 
     > [!NOTE]
-    > In a lot of cases, you may not want to import everything that comes with a web deployment package. For example, you may not want to allow Web Deploy to replace the associated database.  
+    > In a lot of cases, you may not want to import everything that comes with a web deployment package. For example, you may not want to allow Web Deploy to replace the associated database.
     > The **Grant permissions** entries set permissions on the destination file system to ensure that the application pool identity can access the physical folder that stores the website content. In addition, the anonymous authentication user is granted read permission to the folder to let the application serve Multipurpose Internet Mail Extensions (MIME) type files. If you prefer, you can remove these entries and configure permissions manually.
 4. On the **Enter Application Package Information** page, provide the requested information.
 
@@ -121,4 +120,3 @@ For guidance on how to configure an IIS web server to support manually importing
 
 > [!div class="step-by-step"]
 > [Previous](creating-and-running-a-deployment-command-file.md)
-

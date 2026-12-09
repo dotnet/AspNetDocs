@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/models-data/creating-model-classes-with-the-e
 title: "Creating Model Classes with the Entity Framework (VB) | Microsoft Docs"
 author: rick-anderson
 description: "In this tutorial, you learn how to use ASP.NET MVC with the Microsoft Entity Framework. You learn how to use the Entity Wizard to create an ADO.NET Entity Da... (VB)"
-ms.author: tdykstra
 ms.date: 01/27/2009
 ms.assetid: ff8322c9-12f3-4e24-aba6-a38046b9bb0d
 msc.legacyurl: /mvc/overview/older-versions-1/models-data/creating-model-classes-with-the-entity-framework-vb
@@ -19,8 +18,8 @@ The goal of this tutorial is to explain how you can create data access classes u
 
 The Microsoft Entity Framework is an Object Relational Mapping (O/RM) tool that enables you to generate a data access layer from a database automatically. The Entity Framework enables you to avoid the tedious work of building your data access classes by hand.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > There is no essential connection between ASP.NET MVC and the Microsoft Entity Framework. There are several alternatives to the Entity Framework that you can use with ASP.NET MVC. For example, you can build your MVC Model classes using other O/RM tools such as Microsoft LINQ to SQL, NHibernate, or SubSonic.
 
 In order to illustrate how you can use the Microsoft Entity Framework with ASP.NET MVC, we'll build a simple sample application. We'll create a Movie Database application that enables you to display and edit movie database records.
@@ -204,4 +203,3 @@ First, we discussed how you can use the Entity Data Model Wizard to generate an 
 > [!div class="step-by-step"]
 > [Previous](validation-with-the-data-annotation-validators-cs.md)
 > [Next](creating-model-classes-with-linq-to-sql-vb.md)
-

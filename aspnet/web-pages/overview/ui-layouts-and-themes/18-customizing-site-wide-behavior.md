@@ -3,7 +3,6 @@ uid: web-pages/overview/ui-layouts-and-themes/18-customizing-site-wide-behavior
 title: "Customizing Site-Wide Behavior for ASP.NET Web Pages (Razor) Sites | Microsoft Docs"
 author: Rick-Anderson
 description: "This chapter explains how to make settings to your entire website or an entire folder, rather than just a page."
-ms.author: wpickett
 ms.date: 02/17/2014
 ms.assetid: e158bed7-226f-4275-b02e-7553bd58c669
 msc.legacyurl: /web-pages/overview/ui-layouts-and-themes/18-customizing-site-wide-behavior
@@ -14,24 +13,24 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article explains how to make site-side settings for pages in an ASP.NET Web Pages (Razor) website.
-> 
+>
 > What you'll learn:
-> 
+>
 > - How to run code that lets you set values (global values or helper settings) for all pages in a site.
 > - How to run code that lets you set values for all pages in a folder.
 > - How to run code before and after a page loads.
 > - How to send errors to a central error page.
 > - How to add authentication to all pages in a folder.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 2
 > - WebMatrix 3
 > - ASP.NET Web Helpers Library (NuGet package)
->   
-> 
+>
+>
 > This tutorial also works with ASP.NET Web Pages 3 and Visual Studio 2013 (or Visual Studio Express 2013 for Web), except you cannot use the ASP.NET Web Helpers Library.
 
 <a id="Adding_Website_Startup_Code"></a>
@@ -50,7 +49,7 @@ The following diagram shows how the *\_AppStart.cshtml* page works. When a reque
 ## Setting Global Values for Your Website
 
 1. In the root folder of a WebMatrix website, create a file named *\_AppStart.cshtml*. The file must be in the root of the site.
-2. Replace the existing content with the following: 
+2. Replace the existing content with the following:
 
     [!code-cshtml[Main](18-customizing-site-wide-behavior/samples/sample1.cshtml)]
 
@@ -59,12 +58,12 @@ The following diagram shows how the *\_AppStart.cshtml* page works. When a reque
     > [!NOTE]
     > Be careful when you put code in the *\_AppStart.cshtml* file. If any errors occur in code in the *\_AppStart.cshtml* file, the website won't start.
 3. In the root folder, create a new page named *AppName.cshtml*.
-4. Replace the default markup and code with the following: 
+4. Replace the default markup and code with the following:
 
     [!code-html[Main](18-customizing-site-wide-behavior/samples/sample2.html)]
 
     This code extracts the value from the `AppState` object that you set in the *\_AppStart.cshtml* page.
-5. Run the *AppName.cshtml* page in a browser. (Make sure the page is selected in the **Files** workspace before you run it.) The page displays the global value. 
+5. Run the *AppName.cshtml* page in a browser. (Make sure the page is selected in the **Files** workspace before you run it.) The page displays the global value.
 
     ![[Screenshot shows the page displaying the global value.]](18-customizing-site-wide-behavior/_static/image2.jpg)
 
@@ -77,7 +76,7 @@ This procedure shows you how to set `WebMail` settings globally. (For more infor
 
 1. Add the ASP.NET Web Helpers Library to your website as described in [Installing Helpers in an ASP.NET Web Pages Site](https://go.microsoft.com/fwlink/?LinkId=252372), if you haven't already added it.
 2. If you don't already have a *\_AppStart.cshtml* file, in the root folder of a website create a file named *\_AppStart.cshtml*.
-3. Add the following `WebMail` settings to the *\_AppStart.cshtml* file: 
+3. Add the following `WebMail` settings to the *\_AppStart.cshtml* file:
 
     [!code-cshtml[Main](18-customizing-site-wide-behavior/samples/sample3.cshtml?highlight=2-7)]
 
@@ -91,7 +90,7 @@ This procedure shows you how to set `WebMail` settings globally. (For more infor
      For more information about SMTP settings, see [Configuring Email Settings](https://go.microsoft.com/fwlink/?LinkID=202899#configuring_email_settings) in the article [Sending Email from an ASP.NET Web Pages (Razor) Site](https://go.microsoft.com/fwlink/?LinkID=202899) and [Issues with Sending Email](https://go.microsoft.com/fwlink/?LinkId=253001#email) in the [ASP.NET Web Pages (Razor) Troubleshooting Guide](https://go.microsoft.com/fwlink/?LinkId=253001).
 4. Save the *\_AppStart.cshtml* file and close it.
 5. In the root folder of a website, create new page named *TestEmail.cshtml*.
-6. Replace the existing content with the following: 
+6. Replace the existing content with the following:
 
      [!code-cshtml[Main](18-customizing-site-wide-behavior/samples/sample4.cshtml)]
 7. Run the *TestEmail.cshtml* page in a browser.
@@ -130,25 +129,25 @@ When you run */myfolder/default.cshtml*, you'll see the following:
 A good use for *\_PageStart.cshtml* files is to initialize the same layout page for all files in a single folder.
 
 1. In the root folder, create a new folder named *InitPages*.
-2. In the *InitPages* folder of your website, create a file named *\_PageStart.cshtml* and replace the default markup and code with the following: 
+2. In the *InitPages* folder of your website, create a file named *\_PageStart.cshtml* and replace the default markup and code with the following:
 
     [!code-cshtml[Main](18-customizing-site-wide-behavior/samples/sample9.cshtml)]
 3. In the root of the website, create a folder named *Shared*.
-4. In the *Shared* folder, create a file named *\_Layout1.cshtml* and replace the default markup and code with the following: 
+4. In the *Shared* folder, create a file named *\_Layout1.cshtml* and replace the default markup and code with the following:
 
     [!code-cshtml[Main](18-customizing-site-wide-behavior/samples/sample10.cshtml)]
-5. In the *InitPages* folder, create a file named *Content1.cshtml* and replace the existing content with the following: 
+5. In the *InitPages* folder, create a file named *Content1.cshtml* and replace the existing content with the following:
 
     [!code-html[Main](18-customizing-site-wide-behavior/samples/sample11.html)]
-6. In the *InitPages* folder, create another file named *Content2.cshtml* and replace the default markup with the following: 
+6. In the *InitPages* folder, create another file named *Content2.cshtml* and replace the default markup with the following:
 
     [!code-html[Main](18-customizing-site-wide-behavior/samples/sample12.html)]
-7. Run *Content1.cshtml* in a browser. 
+7. Run *Content1.cshtml* in a browser.
 
     ![[Image shows running Content 1 dot CSHTML in a browser.]](18-customizing-site-wide-behavior/_static/image4.jpg)
 
     When the *Content1.cshtml* page runs, the *\_PageStart.cshtml* file sets `Layout` and also sets `PageData["MyBackground"]` to a color. In *Content1.cshtml*, the layout and color are applied.
-8. Display *Content2.cshtml* in a browser. 
+8. Display *Content2.cshtml* in a browser.
 
     The layout is the same, because both pages use the same layout page and color as initialized in *\_PageStart.cshtml*.
 
@@ -157,23 +156,23 @@ A good use for *\_PageStart.cshtml* files is to initialize the same layout page 
 Another good use for the *\_PageStart.cshtml* file is to create a way to handle programming errors (exceptions) that might occur in any *.cshtml* page in a folder. This example shows you one way to do this.
 
 1. In the root folder, create a folder named *InitCatch*.
-2. In the *InitCatch* folder of your website, create a file named *\_PageStart.cshtml* and replace the existing markup and code with the following: 
+2. In the *InitCatch* folder of your website, create a file named *\_PageStart.cshtml* and replace the existing markup and code with the following:
 
     [!code-cshtml[Main](18-customizing-site-wide-behavior/samples/sample13.cshtml)]
 
     In this code, you try running the requested page explicitly by calling the `RunPage` method inside a `try` block. If any programming errors occur in the requested page, the code inside the `catch` block runs. In this case, the code redirects to a page (*Error.cshtml*) and passes the name of the file that experienced the error as part of the URL. (You'll create the page shortly.)
-3. In the *InitCatch* folder of your website, create a file named *Exception.cshtml* and replace the existing markup and code with the following: 
+3. In the *InitCatch* folder of your website, create a file named *Exception.cshtml* and replace the existing markup and code with the following:
 
     [!code-cshtml[Main](18-customizing-site-wide-behavior/samples/sample14.cshtml)]
 
     For purposes of this example, what you're doing in this page is deliberately creating an error by trying to open a database file that doesn't exist.
-4. In the root folder, create a file named *Error.cshtml* and replace the existing markup and code with the following: 
+4. In the root folder, create a file named *Error.cshtml* and replace the existing markup and code with the following:
 
     [!code-html[Main](18-customizing-site-wide-behavior/samples/sample15.html)]
 
     In this page, the expression `@Request["source"]` gets the value out of the URL and displays it.
 5. In the toolbar, click **Save**.
-6. Run *Exception.cshtml* in a browser. 
+6. Run *Exception.cshtml* in a browser.
 
     ![[Screenshot shows running Exception dot CSHTML in a browser.]](18-customizing-site-wide-behavior/_static/image5.jpg)
 
@@ -189,13 +188,13 @@ You can also use the *\_PageStart.cshtml* file to restrict access to all the fil
 1. In WebMatrix, create a new website using the **Site From Template** option.
 2. From the available templates, select **Starter Site**.
 3. In the root folder, create a folder named *AuthenticatedContent*.
-4. In the *AuthenticatedContent* folder, create a file named *\_PageStart.cshtml* and replace the existing markup and code with the following: 
+4. In the *AuthenticatedContent* folder, create a file named *\_PageStart.cshtml* and replace the existing markup and code with the following:
 
     [!code-cshtml[Main](18-customizing-site-wide-behavior/samples/sample16.cshtml)]
 
     The code starts by preventing all files in the folder from being cached. (This is required for scenarios like public computers, where you don't want one user's cached pages to be available to the next user.) Next, the code determines whether the user has signed in to the site before they can view any of the pages in the folder. If the user is not signed in, the code redirects to the login page. The login page can return the user to the page that was originally requested if you include a query string value named `ReturnUrl`.
 5. Create a new page in the *AuthenticatedContent* folder named *Page.cshtml*.
-6. Replace the default markup with the following:  
+6. Replace the default markup with the following:
 
     [!code-cshtml[Main](18-customizing-site-wide-behavior/samples/sample17.cshtml)]
 7. Run *Page.cshtml* in a browser. The code redirects you to a login page. You must register before logging in. After you've registered and logged in, you can navigate to the page and view its contents.
@@ -204,4 +203,3 @@ You can also use the *\_PageStart.cshtml* file to restrict access to all the fil
 ## Additional Resources
 
 [Introduction to ASP.NET Web Pages Programming Using the Razor Syntax](https://go.microsoft.com/fwlink/?LinkID=251587)
-

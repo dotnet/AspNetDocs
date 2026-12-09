@@ -3,7 +3,6 @@ uid: web-forms/overview/moving-to-aspnet-20/data-source-controls
 title: "Data Source Controls | Microsoft Docs"
 author: rick-anderson
 description: "The DataGrid control in ASP.NET 1.x marked a great improvement in data access in Web applications. However, it wasn't as user-friendly as it could have been...."
-ms.author: wpickett
 ms.date: 02/20/2005
 ms.assetid: 78fd0e92-f9c6-4e96-a5e9-0375b307a828
 msc.legacyurl: /web-forms/overview/moving-to-aspnet-20/data-source-controls
@@ -203,10 +202,10 @@ The following exercise uses the SqlDataSource control to connect to the Northwin
 
     1. Right-click on the project in Solution Explorer and click Add New Item.
     2. Choose Web Configuration File from the list of templates and click Add.
-3. Edit the &lt;connectionStrings&gt; section as follows: 
+3. Edit the &lt;connectionStrings&gt; section as follows:
 
     [!code-aspx[Main](data-source-controls/samples/sample6.aspx)]
-4. Switch to Code view and add a ConnectionString attribute and a SelectCommand attribute to the &lt;asp:SqlDataSource&gt; control as follows: 
+4. Switch to Code view and add a ConnectionString attribute and a SelectCommand attribute to the &lt;asp:SqlDataSource&gt; control as follows:
 
     [!code-aspx[Main](data-source-controls/samples/sample7.aspx)]
 5. From Design view, add a new GridView control.
@@ -218,26 +217,26 @@ The following exercise uses the SqlDataSource control to connect to the Northwin
 
 The following exercise demonstrates how to data bind a DropDownList control using the declarative syntax and allows you to edit the data presented in the DropDownList control.
 
-1. In Design view, delete the GridView control from Default.aspx. 
+1. In Design view, delete the GridView control from Default.aspx.
 
     **Important**: Leave the SqlDataSource control on the page.
 2. Add a DropDownList control to Default.aspx.
 3. Switch to Source view.
-4. Add a DataSourceId, DataTextField, and DataValueField attribute to the &lt;asp:DropDownList&gt; control as follows: 
+4. Add a DataSourceId, DataTextField, and DataValueField attribute to the &lt;asp:DropDownList&gt; control as follows:
 
     [!code-aspx[Main](data-source-controls/samples/sample8.aspx)]
 5. Save Default.aspx and view it in the browser. Note that the DropDownList contains all of the products from the Northwind database.
 6. Close the browser.
 7. In Source view of Default.aspx, add a new TextBox control below the DropDownList control. Change the ID property of the TextBox to txtProductName.
 8. Under the TextBox control, add a new Button control. Change the ID property of the Button to btnUpdate and the Text property to **Update Product Name**.
-9. In Source view of Default.aspx, add an UpdateCommand property and two new UpdateParameters to the SqlDataSource tag as follows: 
+9. In Source view of Default.aspx, add an UpdateCommand property and two new UpdateParameters to the SqlDataSource tag as follows:
 
     [!code-aspx[Main](data-source-controls/samples/sample9.aspx)]
 
     > [!NOTE]
     > Note that there are two update parameters (ProductName and ProductID) added in this code. These parameters are mapped to the Text property of the txtProductName TextBox and the SelectedValue property of the ddlProducts DropDownList.
 10. Switch to Design view and double-click on the Button control to add an event handler.
-11. Add the following code to the btnUpdate\_Click code: 
+11. Add the following code to the btnUpdate\_Click code:
 
     [!code-csharp[Main](data-source-controls/samples/sample10.cs)]
 12. Right-click on Default.aspx and choose to view it in the browser. Click Yes when prompted to save all changes.
@@ -255,12 +254,11 @@ This exercise will demonstrate how to use the ObjectDataSource control and a sou
 3. Right-click on the project in Solution Explorer and click on Add New Item.
 4. Select Class in the templates list. Change the name of the class to NorthwindData.cs and click Add.
 5. Click Yes when prompted to add the class to the App\_Code folder.
-6. Add the following code to the NorthwindData.cs file: 
+6. Add the following code to the NorthwindData.cs file:
 
     [!code-csharp[Main](data-source-controls/samples/sample11.cs)]
-7. Add the following code to the Source view of object.aspx: 
+7. Add the following code to the Source view of object.aspx:
 
     [!code-aspx[Main](data-source-controls/samples/sample12.aspx)]
 8. Save all files and browse object.aspx.
 9. Interact with the interface by viewing details, editing employees, adding employees, and deleting employees.
-

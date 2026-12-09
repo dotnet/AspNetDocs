@@ -3,7 +3,6 @@ uid: web-api/overview/error-handling/web-api-global-error-handling
 title: "Global Error Handling in ASP.NET Web API 2 - ASP.NET 4.x"
 author: davidmatson
 description: "An overview of global error handling in ASP.NET Web API 2 for ASP.NET 4.x."
-ms.author: tdykstra
 ms.date: 02/03/2014
 ms.assetid: bffd7863-f63b-4b23-a13c-372b5492e9fb
 msc.legacyurl: /web-api/overview/error-handling/web-api-global-error-handling
@@ -13,7 +12,7 @@ msc.type: authoredcontent
 
 by [David Matson](https://github.com/davidmatson), [Rick Anderson](https://twitter.com/RickAndMSFT)
 
-This topic provides an overview of global error handling in ASP.NET Web API 2 for ASP.NET 4.x. 
+This topic provides an overview of global error handling in ASP.NET Web API 2 for ASP.NET 4.x.
 Today there's no easy way in Web API to log or handle errors globally. Some unhandled exceptions can be processed via [exception filters](exception-handling.md), but there are a number of cases that exception filters can't handle. For example:
 
 1. Exceptions thrown from controller constructors.
@@ -21,7 +20,7 @@ Today there's no easy way in Web API to log or handle errors globally. Some unha
 3. Exceptions thrown during routing.
 4. Exceptions thrown during response content serialization.
 
-We want to provide a simple, consistent way to log and handle (where possible) these exceptions. 
+We want to provide a simple, consistent way to log and handle (where possible) these exceptions.
 
 There are two major cases for handling exceptions, the case where we are able to send an error response and the case where all we can do is log the exception. An example for the latter case is when an exception is thrown in the middle of streaming response content; in that case it is too late to send a new response message since the status code, headers, and partial content have already gone across the wire, so we simply abort the connection. Even though the exception can't be handled to produce a new response message, we still support logging the exception. In cases where we can detect an error, we can return an appropriate error response as shown in the following:
 
@@ -42,7 +41,7 @@ Both services provide access to an exception context containing relevant informa
 
 ### Design Principles
 
-1. **No breaking changes** Because this functionality is being added in a minor release, one important constraint impacting the solution is that there be no breaking changes, either to type contracts or to behavior. This constraint ruled out some cleanup we would like to have done in terms of existing catch blocks turning exceptions into 500 responses. This additional cleanup is something we might consider for a subsequent major release. 
+1. **No breaking changes** Because this functionality is being added in a minor release, one important constraint impacting the solution is that there be no breaking changes, either to type contracts or to behavior. This constraint ruled out some cleanup we would like to have done in terms of existing catch blocks turning exceptions into 500 responses. This additional cleanup is something we might consider for a subsequent major release.
 2. **Maintaining consistency with Web API constructs** Web API's filter pipeline is a great way to handle cross-cutting concerns with the flexibility of applying the logic at an action-specific, controller-specific or global scope. Filters, including exception filters, always have action and controller contexts, even when registered at the global scope. That contract makes sense for filters, but it means that exception filters, even globally scoped ones, aren't a good fit for some exception handling cases, such as exceptions from message handlers, where no action or controller context exists. If we want to use the flexible scoping afforded by filters for exception handling, we still need exception filters. But if we need to handle exception outside of a controller context, we also need a separate construct for full global error handling (something without the controller context and action context constraints).
 
 ### When to Use
@@ -53,7 +52,7 @@ Both services provide access to an exception context containing relevant informa
 
 ### Service Details
 
- The exception logger and handler service interfaces are simple async methods taking the respective contexts: 
+ The exception logger and handler service interfaces are simple async methods taking the respective contexts:
 
 [!code-csharp[Main](web-api-global-error-handling/samples/sample2.cs)]
 
@@ -121,4 +120,3 @@ If you use the "ASP.NET MVC 4 Web Application" project template to create your p
 ## Appendix: Base Class Details
 
 [!code-csharp[Main](web-api-global-error-handling/samples/sample8.cs)]
-

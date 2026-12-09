@@ -3,7 +3,6 @@ uid: single-page-application/overview/templates/breezeangular-template
 title: "Breeze/Angular template | Microsoft Docs"
 author: madskristensen
 description: "Breeze/Angular Single Page Application template"
-ms.author: tdykstra
 ms.date: 03/08/2013
 ms.assetid: db31e909-563a-4516-aadd-62aa210ac7e4
 msc.legacyurl: /single-page-application/overview/templates/breezeangular-template
@@ -14,10 +13,10 @@ msc.type: authoredcontent
 by [Mads Kristensen](https://github.com/madskristensen)
 
 > The Breeze/Angular MVC Template was written by Ward Bell
-> 
+>
 > [Download the Breeze/Angular MVC Template](https://go.microsoft.com/fwlink/?LinkId=286437)
 
-[AngularJS](http://angularjs.org) is an open source library from Google for building Single Page Applications (SPAs). It offers data binding, dependency injection, and screen management. Combine it with [BreezeJS](https://www.getbreezenow.com/breezejs), another open source library for data modeling and data management, and you have the essential ingredients for a great HTML/JavaScript client app.
+AngularJS is an open source library from Google for building Single Page Applications (SPAs). It offers data binding, dependency injection, and screen management. Combine it with [BreezeJS](https://www.getbreezenow.com/breezejs), another open source library for data modeling and data management, and you have the essential ingredients for a great HTML/JavaScript client app.
 
 The Breeze/Angular SPA template is a variation on the [KnockoutJS SPA template](../introduction/knockoutjs-template.md) included in the ASP.NET and Web Tools 2012.2 Update. If you've got Visual Studio, you'll have an example SPA up and running in less than 60 seconds.
 
@@ -93,4 +92,3 @@ We suggest that you explore the code, guided by the extensive discussion of both
 You might try playing with Breeze client-side query; add some filters and sorts. You might add more model properties and more entities to get a better feel for end-to-end SPA development. When you are confident of the design, you can tear out the Todo features and replace them with your own.
 
 Happy coding!
-

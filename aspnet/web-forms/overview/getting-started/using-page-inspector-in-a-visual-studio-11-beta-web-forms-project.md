@@ -3,7 +3,6 @@ uid: web-forms/overview/getting-started/using-page-inspector-in-a-visual-studio-
 title: "Using Page Inspector for Visual Studio 2012 in ASP.NET Web Forms | Microsoft Docs"
 author: rick-anderson
 description: "Page Inspector for Visual Studio 2012 is a web development tool with an integrated browser. Select any element in the integrated browser, and Page Inspector..."
-ms.author: wpickett
 ms.date: 08/15/2012
 ms.assetid: 2ece0bf4-aae5-4ff4-8f62-28e0819d4f86
 msc.legacyurl: /web-forms/overview/getting-started/using-page-inspector-in-a-visual-studio-11-beta-web-forms-project
@@ -14,27 +13,27 @@ msc.type: authoredcontent
 by Tim Ammann
 
 > Page Inspector for Visual Studio 2012 is a web development tool with an integrated browser. Select any element in the integrated browser, and Page Inspector instantly highlights the element's source and CSS. You can browse any page in your application, quickly find the sources of rendered markup, and use browser tools right within the Visual Studio environment.
-> 
+>
 > This tutorial shows how to enable Inspection Mode and then quickly locate and edit CSS rules and text within your web project. The tutorial uses a Web Forms Application Project, but you can also use Page Inspector for Web Site projects and [MVC](https://go.microsoft.com/?linkid=9802002) applications.
-> 
+>
 > The tutorial has the following sections:
-> 
+>
 > [Prerequisites](#_1_prerequisites)
-> 
+>
 > [Create a Web Application](#_2_creating_a)
-> 
+>
 > [Use Page Inspector to View the Application](#_3_using_page)
-> 
+>
 > [Enable Inspection Mode](#_4_inspection_mode)
-> 
+>
 > [Use Page Inspector to Make Changes to Markup](#_5_using_page)
-> 
+>
 > [Inspection Mode and the HTML Window](#_6_inspection_mode)
-> 
+>
 > [Preview CSS Changes in the Styles Window](#_7_previewing_css)
-> 
+>
 > [CSS Auto Sync](#css_auto_sync)
-> 
+>
 > [Using the CSS Color Picker](#css_color_picker)
 
 <a id="_prerequisites"></a><a id="_1_prerequisites"></a>
@@ -282,4 +281,3 @@ To save all your files and refresh the Page Inspector browser, press Ctrl+Alt+En
 [Introducing Page Inspector](https://channel9.msdn.com/posts/visual-studio-vnext-introducing-page-inspector) (Channel 9 video)
 
 [Page Inspector Error Messages](https://go.microsoft.com/?linkid=9813062) (MSDN)
-

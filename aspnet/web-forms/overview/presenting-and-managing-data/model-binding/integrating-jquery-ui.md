@@ -3,7 +3,6 @@ uid: web-forms/overview/presenting-and-managing-data/model-binding/integrating-j
 title: "Integrating JQuery UI Datepicker with model binding and web forms | Microsoft Docs"
 author: Rick-Anderson
 description: "This series of tutorials demonstrates some basic aspects of using model binding with an ASP.NET Web Forms project. Model binding makes data interaction more straight-..."
-ms.author: wpickett
 ms.date: 02/27/2014
 ms.assetid: 3cbab37b-fb0f-4751-9ec4-74e068c3f380
 msc.legacyurl: /web-forms/overview/presenting-and-managing-data/model-binding/integrating-jquery-ui
@@ -14,11 +13,11 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This tutorial series demonstrates basic aspects of using model binding with an ASP.NET Web Forms project. Model binding makes data interaction more straight-forward than dealing with data source objects (such as ObjectDataSource or SqlDataSource). This series starts with introductory material and moves to more advanced concepts in later tutorials.
-> 
+>
 > This tutorial shows how to add the JQuery UI [Datepicker widget](http://jqueryui.com/datepicker/) to a Web Form, and use model binding to update the database with the selected value.
-> 
+>
 > This tutorial builds on the project created in the [first](retrieving-data.md) and [second](updating-deleting-and-creating-data.md) parts of the series.
-> 
+>
 > You can [download](https://go.microsoft.com/fwlink/?LinkId=286116) the complete project in C# or VB. The downloadable code works with either Visual Studio 2012 or Visual Studio 2013. It uses the Visual Studio 2012 template, which is slightly different than the Visual Studio 2013 template shown in this tutorial.
 
 ## What you'll build
@@ -108,4 +107,3 @@ In the next [tutorial](using-query-string-values-to-retrieve-data.md), you will 
 > [!div class="step-by-step"]
 > [Previous](sorting-paging-and-filtering-data.md)
 > [Next](using-query-string-values-to-retrieve-data.md)
-

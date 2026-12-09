@@ -3,7 +3,6 @@ uid: whitepapers/whats-new-in-aspnet-45-and-visual-studio-2012
 title: "What's New in ASP.NET 4.5 and Visual Studio 2012 | Microsoft Docs"
 author: rick-anderson
 description: "This document describes new features and enhancements that are being introduced in ASP.NET 4.5. It also describes improvements being made for web development..."
-ms.author: wpickett
 ms.date: 02/29/2012
 ms.assetid: ba1fabb4-31a3-4ebf-8327-41a6bbba6eaf
 msc.legacyurl: /whitepapers/whats-new-in-aspnet-45-and-visual-studio-2012
@@ -478,7 +477,7 @@ You can now HTML-encode the result of data-binding expressions. Add a colon (:) 
 
 You can now configure the built-in validator controls to use unobtrusive JavaScript for client-side validation logic. This significantly reduces the amount of JavaScript rendered inline in the page markup and reduces the overall page size. You can configure unobtrusive JavaScript for validator controls in any of these ways:
 
-- Globally by adding the following setting to the *&lt;appSettings&gt;* element in the Web.config file: 
+- Globally by adding the following setting to the *&lt;appSettings&gt;* element in the Web.config file:
 
     [!code-xml[Main](whats-new-in-aspnet-45-and-visual-studio-2012/samples/sample33.xml)]
 - Globally by setting the static *System.Web.UI.ValidationSettings.UnobtrusiveValidationMode* property to *UnobtrusiveValidationMode.WebForms* (typically in the *Application\_Start* method in the Global.asax file).
@@ -905,4 +904,3 @@ Unless otherwise noted, the example companies, organizations, products, domain n
 Microsoft and Windows are either registered trademarks or trademarks of Microsoft Corporation in the United States and/or other countries.
 
 The names of actual companies and products mentioned herein may be the trademarks of their respective owners.
-

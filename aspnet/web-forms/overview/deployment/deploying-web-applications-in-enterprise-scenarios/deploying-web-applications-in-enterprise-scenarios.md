@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/deploying-web-applications-in-enterprise-scen
 title: "Deploying Web Applications in Enterprise Scenarios using Visual Studio 2010 | Microsoft Docs"
 author: jrjlee
 description: "This set of tutorials describes tools and techniques you can use to deploy web applications in various enterprise scenarios. It explains how to make best use..."
-ms.author: wpickett
 ms.date: 05/03/2012
 ms.assetid: 48cfe378-d62a-48c6-a4db-6be3cead6898
 msc.legacyurl: /web-forms/overview/deployment/deploying-web-applications-in-enterprise-scenarios/deploying-web-applications-in-enterprise-scenarios
@@ -14,17 +13,17 @@ msc.type: authoredcontent
 by [Jason Lee](https://github.com/jrjlee)
 
 > This set of tutorials describes tools and techniques you can use to deploy web applications in various enterprise scenarios. It explains how to make best use of technologies like Visual Studio 2010, the Microsoft Build Engine (MSBuild), Internet Information Services (IIS) 7.5, the IIS Web Deployment Tool (Web Deploy), the Web Farm Framework (WFF), and utilities like VSDBCMD.exe to simplify and manage the deployment process. It includes conceptual overviews and task-oriented guidance that will help you to:
-> 
+>
 > - Review and establish the deployment requirements for an enterprise-scale web application.
 > - Configure test, staging, and production web server environments to support web deployment.
 > - Configure Team Foundation Server (TFS) continuous integration (CI) processes to support automated web deployment.
 > - Deploy enterprise-scale web applications to different server environments with varying requirements and restrictions.
 > - Deploy changes to web applications that are running in different server environments.
-> 
+>
 > > [!NOTE]
 > > While these tutorials describe the use of TFS as a CI server, the guidance is easily adapted to any CI server. You don't need a detailed knowledge of TFS to understand and leverage the tutorials.
-> 
-> 
+>
+>
 > For an Italian translation of these tutorials, visit [http://www.lucamorelli.it](http://www.lucamorelli.it).
 
 ## About the Authors
@@ -70,4 +69,3 @@ This set of tutorials uses a sample solution with a realistic level of complexit
 
 > [!div class="step-by-step"]
 > [Next](enterprise-web-deployment-scenario-overview.md)
-

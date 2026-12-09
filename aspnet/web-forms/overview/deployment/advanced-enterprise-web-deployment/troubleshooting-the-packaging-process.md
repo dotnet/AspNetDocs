@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/advanced-enterprise-web-deployment/troublesho
 title: "Troubleshooting the Packaging Process | Microsoft Docs"
 author: jrjlee
 description: "This topic describes how you can collect detailed information about the packaging process by using the EnablePackageProcessLoggingAndAssert property in the M..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: 794bd819-00fc-47e2-876d-fc5d15e0de1c
 msc.legacyurl: /web-forms/overview/deployment/advanced-enterprise-web-deployment/troubleshooting-the-packaging-process
@@ -15,15 +14,15 @@ ms.custom: sfi-ropc-nochange
 by [Jason Lee](https://github.com/jrjlee)
 
 > This topic describes how you can collect detailed information about the packaging process by using the **EnablePackageProcessLoggingAndAssert** property in the Microsoft Build Engine (MSBuild).
-> 
+>
 > When you set the **EnablePackageProcessLoggingAndAssert** property to **true**, MSBuild will:
-> 
+>
 > - Add additional information about the packaging process to the build logs.
 > - Log errors under certain conditions, for example, if duplicate files are found in the packaging list.
 > - Create a Log directory in the *ProjectName*\_Package folder and use it to record information about the files you're packaging.
-> 
+>
 > If the packaging process is failing, or your web deployment packages don't contain the files that you expect, you can use this information to troubleshoot the process and pinpoint where things are going wrong.
-> 
+>
 > > [!NOTE]
 > > The **EnablePackageProcessLoggingAndAssert** property only works if you build your project using the **Debug** configuration. The property is ignored in other configurations.
 
@@ -95,4 +94,3 @@ For more information on using custom MSBuild project files to control the deploy
 
 > [!div class="step-by-step"]
 > [Previous](running-windows-powershell-scripts-from-msbuild-project-files.md)
-

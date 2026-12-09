@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/web-deployment-in-the-enterprise/deploying-we
 title: "Deploying Web Packages | Microsoft Docs"
 author: jrjlee
 description: "This topic describes how you can publish web deployment packages to a remote server by using the Internet Information Services (IIS) Web Deployment Tool (Web..."
-ms.author: wpickett
 ms.date: 08/08/2024
 ms.assetid: a5c5eed2-8683-40a5-a2e1-35c9f8d17c29
 msc.legacyurl: /web-forms/overview/deployment/web-deployment-in-the-enterprise/deploying-web-packages
@@ -14,18 +13,18 @@ msc.type: authoredcontent
 by [Jason Lee](https://github.com/jrjlee)
 
 > This topic describes how you can publish web deployment packages to a remote server by using the Internet Information Services (IIS) Web Deployment Tool (Web Deploy) 2.0.
-> 
+>
 > There are two main ways in which you can deploy a web package to a remote server:
-> 
+>
 > - You can use the MSDeploy.exe command-line utility directly.
 > - You can run the *[project name].deploy.cmd* file that the build process generates.
-> 
+>
 > The end result is the same regardless of which approach you use. Essentially, all the *.deploy.cmd* file does is to run MSDeploy.exe with some predetermined values, so that you don't have to provide as much information in order to deploy the package. This simplifies the deployment process. On the other hand, using MSDeploy.exe directly gives you a lot more flexibility over exactly how your package is deployed.
-> 
+>
 > Which approach you use will depend on a variety of factors, including how much control you require over the deployment process and whether you're targeting the Web Deploy Remote Agent service or the Web Deploy Handler. This topic explains how to use each approach and identifies when each approach is appropriate.
-> 
+>
 > The tasks and walkthroughs in this topic assume that:
-> 
+>
 > - You've built and packaged your web application, as described in [Building and Packaging Web Application Projects](building-and-packaging-web-application-projects.md).
 > - You've modified the *SetParameters.xml* file to provide the right parameter values for your target environment, as described in [Configuring Parameters for Web Package Deployment](configuring-parameters-for-web-package-deployment.md).
 
@@ -230,4 +229,3 @@ For guidance on how to create and parameterize a web deployment package, see [Bu
 > [!div class="step-by-step"]
 > [Previous](configuring-parameters-for-web-package-deployment.md)
 > [Next](deploying-database-projects.md)
-

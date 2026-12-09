@@ -3,7 +3,6 @@ uid: web-api/overview/getting-started-with-aspnet-web-api/build-a-single-page-ap
 title: "Hands On Lab: Build a Single Page Application (SPA) with ASP.NET Web API and Angular.js - ASP.NET 4.x"
 author: rick-anderson
 description: "Step by step code: Build a Single Page Application (SPA) with ASP.NET Web API and Angular.js for ASP.NET 4.x."
-ms.author: tdykstra
 ms.date: 09/30/2015
 ms.assetid: 719727b7-bef3-45ad-bfe9-ba5bcdb2305f
 msc.legacyurl: /web-api/overview/getting-started-with-aspnet-web-api/build-a-single-page-application-spa-with-aspnet-web-api-and-angularjs
@@ -21,12 +20,12 @@ This hands on lab shows you how to build a Single Page Application (SPA) with AS
 In this hand-on lab, you will take advantage of those technologies to implement Geek Quiz, a trivia website based on the SPA concept. You will first implement the service layer with ASP.NET Web API to expose the required endpoints to retrieve the quiz questions and store the answers. Then, you will build a rich and responsive UI using AngularJS and CSS3 transformation effects.
 
 In traditional web applications, the client (browser) initiates the communication with the server by requesting a page. The server then processes the request and sends the HTML of the page to the client. In subsequent interactions with the page –e.g. the user navigates to a link or submits a form with data– a new request is sent to the server, and the flow starts again: the server processes the request and sends a new page to the browser in response to the new action requested by the client.
-> 
+>
 > In Single-Page Applications (SPAs) the entire page is loaded in the browser after the initial request, but subsequent interactions take place through Ajax requests. This means that the browser has to update only the portion of the page that has changed; there is no need to reload the entire page. The SPA approach reduces the time taken by the application to respond to user actions, resulting in a more fluid experience.
-> 
+>
 > The architecture of a SPA involves certain challenges that are not present in traditional web applications. However, emerging technologies like ASP.NET Web API, JavaScript frameworks like AngularJS and new styling features provided by CSS3 make it really easy to design and build SPAs.
-> 
-> 
+>
+>
 > All sample code and snippets are included in the Web Camps Training Kit, available at [https://aka.ms/webcamps-training-kit](https://aka.ms/webcamps-training-kit).
 
 ## Overview
@@ -122,11 +121,11 @@ In this task you will start creating a new ASP.NET MVC project with support for 
 
     > [!NOTE]
     > By adding these files, you are adding the data model, the Entity Framework's database context and the database initializer for the Geek Quiz application.
-    > 
+    >
     > **Entity Framework (EF)** is an object-relational mapper (ORM) that enables you to create data access applications by programming with a conceptual application model instead of programming directly using a relational storage schema. You can learn more about Entity Framework [here](../../../entity-framework.md).
-    > 
+    >
     > The following is a description of the classes you just added:
-    > 
+    >
     > - **TriviaOption:** represents a single option associated with a quiz question
     > - **TriviaQuestion:** represents a quiz question and exposes the associated options through the **Options** property
     > - **TriviaAnswer:** represents the option selected by the user in response to a quiz question
@@ -187,7 +186,7 @@ You will use the ASP.NET Scaffolding tools provided by Visual Studio to create t
 
     > [!NOTE]
     > **ASP.NET Scaffolding** is a code generation framework for ASP.NET Web applications. Visual Studio 2013 includes pre-installed code generators for MVC and Web API projects. You should use scaffolding in your project when you want to quickly add code that interacts with data models in order to reduce the amount of time required to develop standard data operations.
-    > 
+    >
     > The scaffolding process also ensures that all the required dependencies are installed in the project. For example, if you start with an empty ASP.NET project and then use scaffolding to add a Web API controller, the required Web API NuGet packages and references are added to your project automatically.
 6. In the **Add Controller** dialog box, type *TriviaController* in the **Controller name** text box and click **Add**.
 
@@ -238,7 +237,7 @@ In this task you will verify that the Web API service you built in the previous 
 
 > [!NOTE]
 > Make sure that **Internet Explorer** is selected in the **Start** button located on the Visual Studio toolbar.
-> 
+>
 > ![Internet Explorer option](build-a-single-page-application-spa-with-aspnet-web-api-and-angularjs/_static/image9.png)
 
 1. Press **F5** to run the solution. The **Log in** page should appear in the browser.
@@ -296,9 +295,6 @@ In this task you will use **AngularJS** to implement the client side of the Geek
 
 You will start by installing AngularJS from Visual Studio's Package Manager Console. Then, you will create the controller to provide the behavior of the Geek Quiz app and the view to render the quiz questions and answers using the AngularJS template engine.
 
-> [!NOTE]
-> For more information about AngularJS, refer to [[http://angularjs.org/](http://angularjs.org/)](http://angularjs.org/).
-
 1. Open **Visual Studio Express 2013 for Web** and open the **GeekQuiz.sln** solution located in the **Source/Ex2-CreatingASPAInterface/Begin** folder. Alternatively, you can continue with the solution that you obtained in the previous exercise.
 2. Open the **Package Manager Console** from **Tools** > **NuGet Package Manager**. Type the following command to install the **AngularJS.Core** NuGet package.
 
@@ -322,7 +318,7 @@ You will start by installing AngularJS from Visual Studio's Package Manager Cons
 
     > [!NOTE]
     > The constructor function of the **QuizCtrl** controller expects an injectable parameter named **$scope**. The initial state of the scope should be set up in the constructor function by attaching properties to the **$scope** object. The properties contain the **view model**, and will be accessible to the template when the controller is registered.
-    > 
+    >
     > The **QuizCtrl** controller is defined inside a module named **QuizApp**. Modules are units of work that let you break your application into separate components. The main advantages of using modules is that the code is easier to understand and facilitates unit testing, reusability and maintainability.
 7. You will now add behavior to the scope in order to react to events triggered from the view. Add the following code at the end of the **QuizCtrl** controller to define the **nextQuestion** function in the **$scope** object.
 
@@ -339,9 +335,9 @@ You will start by installing AngularJS from Visual Studio's Package Manager Cons
     [!code-javascript[Main](build-a-single-page-application-spa-with-aspnet-web-api-and-angularjs/samples/sample19.js)]
 
     > [!NOTE]
-    > This function sends the answer selected by the user to the **Trivia** Web API and stores the result –i.e. if the answer is correct or not– in the **$scope** object.
-    > 
-    > The **nextQuestion** and **sendAnswer** functions from above use the AngularJS **$http** object to abstract the communication with the Web API via the XMLHttpRequest JavaScript object from the browser. AngularJS supports another service that brings a higher level of abstraction to perform CRUD operations against a resource through RESTful APIs. The AngularJS **$resource** object has action methods which provide high-level behaviors without the need to interact with the **$http** object. Consider using the **$resource** object in scenarios that requires the CRUD model (fore information, see the [$resource documentation](https://docs.angularjs.org/api/ngResource/service/$resource)).
+    > This function sends the answer selected by the user to the **Trivia** Web API and stores the result – that is, if the answer is correct or not – in the **$scope** object.
+    >
+    > The **nextQuestion** and **sendAnswer** functions from above use the AngularJS **$http** object to abstract the communication with the Web API via the XMLHttpRequest JavaScript object from the browser. AngularJS supports another service that brings a higher level of abstraction to perform CRUD operations against a resource through RESTful APIs. The AngularJS **$resource** object has action methods which provide high-level behaviors without the need to interact with the **$http** object. Consider using the **$resource** object in scenarios that requires the CRUD model.
 9. The next step is to create the AngularJS template that defines the view for the quiz. To do this, open the **Index.cshtml** file inside the **Views | Home** folder and replace the content with the following code.
 
     (Code Snippet - *AspNetWebApiSpa - Ex2 - GeekQuizView*)
@@ -350,7 +346,7 @@ You will start by installing AngularJS from Visual Studio's Package Manager Cons
 
     > [!NOTE]
     > The AngularJS template is a declarative specification that uses information from the model and the controller to transform static markup into the dynamic view that the user sees in the browser. The following are examples of AngularJS elements and element attributes that can be used in a template:
-    > 
+    >
     > - The **ng-app** directive tells AngularJS the DOM element that represents the root element of the application.
     > - The **ng-controller** directive attaches a controller to the DOM at the point where the directive is declared.
     > - The curly brace notation **{{ }}** denotes bindings to the scope properties defined in the controller.
@@ -438,4 +434,3 @@ By completing this hands-on lab you have learned how to:
 - Install AngularJS from the Visual Studio Package Manager Console
 - Implement AngularJS templates and controllers
 - Use CSS3 transitions to perform animation effects
-

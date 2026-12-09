@@ -1,9 +1,7 @@
 ---
 uid: mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-inheritance-with-the-entity-framework-in-an-asp-net-mvc-application
 title: "Implementing Inheritance with the Entity Framework in an ASP.NET MVC Application (8 of 10) | Microsoft Docs"
-author: tdykstra
 description: "The Contoso University sample web application demonstrates to users how to create ASP.NET MVC 4 applications using the Entity Framework 5 Code First and Visual Studio."
-ms.author: tdykstra
 ms.date: 07/30/2013
 ms.assetid: a5c3feff-5335-4cdd-a97d-f7a8785c2494
 msc.legacyurl: /mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-inheritance-with-the-entity-framework-in-an-asp-net-mvc-application
@@ -14,9 +12,9 @@ msc.type: authoredcontent
 by [Tom Dykstra](https://github.com/tdykstra)
 
 > The Contoso University sample web application demonstrates how to create ASP.NET MVC 4 applications using the Entity Framework 5 Code First and Visual Studio 2012. For information about the tutorial series, see [the first tutorial in the series](creating-an-entity-framework-data-model-for-an-asp-net-mvc-application.md).
-> 
-> > [!NOTE] 
-> > 
+>
+> > [!NOTE]
+> >
 > > If you run into a problem you can't resolve, [download the completed chapter](building-the-ef5-mvc4-chapter-downloads.md) and try to reproduce your problem. You can generally find the solution to the problem by comparing your code to the completed code. For some common errors and how to solve them, see [Errors and Workarounds.](advanced-entity-framework-scenarios-for-an-mvc-web-application.md#errors)
 
 In the previous tutorial you handled concurrency exceptions. This tutorial will show you how to implement inheritance in the data model.
@@ -53,7 +51,7 @@ TPH inheritance patterns generally deliver better performance in the Entity Fram
 
 ## Creating the Person Class
 
- Note: You won't be able to compile the project after creating the classes below until you update the controllers that uses these classes. 
+ Note: You won't be able to compile the project after creating the classes below until you update the controllers that uses these classes.
 
 In the *Models* folder, create *Person.cs* and replace the template code with the following code:
 
@@ -89,23 +87,23 @@ Next you need to change `InstructorID` to `PersonID` and `StudentID` to `PersonI
 
 1. > [!IMPORTANT]
    > Begin by closing all the open files in Visual Studio.
-2. Click **Find and Replace -- Find all Files** in the **Edit** menu, and then search for all files in the project that contain `InstructorID`.  
-  
+2. Click **Find and Replace -- Find all Files** in the **Edit** menu, and then search for all files in the project that contain `InstructorID`.
+
     ![Screenshot that shows the Find and Replace window. Instructor I D, Current Project, Match case and Match whole word checkboxes, and Find All button are all highlighted.](implementing-inheritance-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image1.png)
-3. Open each file in the **Find Results** window ***except*** the &lt;time-stamp&gt;*\_.cs* migration files in the *Migrations* folder, by double-clicking one line for each file.  
-  
+3. Open each file in the **Find Results** window ***except*** the &lt;time-stamp&gt;*\_.cs* migration files in the *Migrations* folder, by double-clicking one line for each file.
+
     ![Screenshot that shows Find Results window. The time stamp migration files are crossed out in red.](implementing-inheritance-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image2.png)
 4. Open the **Replace in Files** dialog and change **Look in** to **All Open Documents**.
-5. Use the **Replace in Files** dialog to change all `InstructorID` to `PersonID.`  
-  
+5. Use the **Replace in Files** dialog to change all `InstructorID` to `PersonID.`
+
     ![Screenshot that shows the Find and Replace window. Person I D is entered in the Replace with text field.](implementing-inheritance-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image3.png)
 6. Find all the files in the project that contain `StudentID`.
-7. Open each file in the **Find Results** window ***except*** the &lt;time-stamp&gt;*\_\*.cs* migration files in the *Migrations* folder, by double-clicking one line for each file.  
-  
+7. Open each file in the **Find Results** window ***except*** the &lt;time-stamp&gt;*\_\*.cs* migration files in the *Migrations* folder, by double-clicking one line for each file.
+
     ![Screenshot that shows the Find Results window. The time stamp migration files are crossed out.](implementing-inheritance-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image4.png)
 8. Open the **Replace in Files** dialog and change **Look in** to **All Open Documents**.
-9. Use the **Replace in Files** dialog to change all `StudentID` to `PersonID`.   
-  
+9. Use the **Replace in Files** dialog to change all `StudentID` to `PersonID`.
+
     ![Screenshot that shows the Find and Replace window. Replace in Files, All Open Documents, Match case and Match whole word checkboxes, and Replace All button are highlighted.](implementing-inheritance-with-the-entity-framework-in-an-asp-net-mvc-application/_static/image5.png)
 10. Build the project.
 
@@ -129,9 +127,9 @@ Run the `update-database` command again.
 
 > [!NOTE]
 > It's possible to get other errors when migrating data and making schema changes. If you get migration errors you can't resolve, you can continue with the tutorial by changing the connection string in the *Web.config* file or deleting the database. The simplest approach is to rename the database in the *Web.config* file. For example, change the database name to CU\_test as shown in the following example:
-> 
+>
 > [!code-xml[Main](implementing-inheritance-with-the-entity-framework-in-an-asp-net-mvc-application/samples/sample8.xml?highlight=1-2)]
-> 
+>
 > With a new database, there is no data to migrate, and the `update-database` command is much more likely to complete without errors. For instructions on how to delete the database, see [How to Drop a Database from Visual Studio 2012](http://romiller.com/2013/05/17/how-to-drop-a-database-from-visual-studio-2012/). If you take this approach in order to continue with the tutorial, skip the deployment step at the end of this tutorial, since the deployed site would get the same error when it runs migrations automatically. If you want to troubleshoot a migrations error, the best resource is one of the Entity Framework forums or StackOverflow.com.
 
 ## Testing
@@ -159,4 +157,3 @@ Links to other Entity Framework resources can be found in the [ASP.NET Data Acce
 > [!div class="step-by-step"]
 > [Previous](handling-concurrency-with-the-entity-framework-in-an-asp-net-mvc-application.md)
 > [Next](implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application.md)
-

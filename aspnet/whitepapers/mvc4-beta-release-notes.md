@@ -3,7 +3,6 @@ uid: whitepapers/mvc4-beta-release-notes
 title: "ASP.NET MVC 4 Beta Release Notes"
 author: rick-anderson
 description: "This document describes the release of ASP.NET MVC 4 Beta for Visual Studio 2010."
-ms.author: wpickett
 ms.date: 09/09/2011
 ms.assetid: 666407bb-81de-4319-89ba-0302c382a208
 msc.legacyurl: /whitepapers/mvc4-beta-release-notes
@@ -13,7 +12,7 @@ ms.custom: sfi-image-nochange
 # ASP.NET MVC 4 Beta Release Notes
 
 > This document describes the release of ASP.NET MVC 4 Beta for Visual Studio 2010.
-> 
+>
 > > [!NOTE]
 > > This is not the most current release. The ASP.NET MVC 4 RC release notes are available [here](mvc4-release-notes.md).
 
@@ -86,14 +85,14 @@ To manually upgrade an existing ASP.NET MVC 3 application to version 4, do the f
     [!code-xml[Main](mvc4-beta-release-notes/samples/sample3.xml)]
 3. In Solution Explorer, delete the reference to *System.Web.Mvc* (which points to the version 3 DLL). Then add a reference to *System.Web.Mvc* (v4.0.0.0). In particular, make the following changes to update the assembly references. Here are the details:
 
-    1. In Solution Explorer, delete the references to the following assemblies: 
+    1. In Solution Explorer, delete the references to the following assemblies:
 
         - *System.Web.Mvc*(v3.0.0.0)
         - *System.Web.WebPages*(v1.0.0.0)
         - *System.Web.Razor*(v1.0.0.0)
         - *System.Web.WebPages.Deployment*(v1.0.0.0)
         - *System.Web.WebPages.Razor*(v1.0.0.0)
-    2. Add a references to the following assemblies: 
+    2. Add a references to the following assemblies:
 
         - *System.Web.Mvc*(v4.0.0.0)
         - *System.Web.WebPages*(v2.0.0.0)
@@ -103,7 +102,7 @@ To manually upgrade an existing ASP.NET MVC 3 application to version 4, do the f
 4. In Solution Explorer, right-click the project name and then select Unload Project. Then right-click the name again and select Edit *ProjectName*.csproj.
 5. Locate the *ProjectTypeGuids* element and replace {E53F8FEA-EAE0-44A6-8774-FFD645390401} with {E3E379DF-F4C6-4180-9B81-6769533ABE47}.
 6. Save the changes, close the project (.csproj) file you were editing, right-click the project, and then select Reload Project.
-7. If the project references any third-party libraries that are compiled using previous versions of ASP.NET MVC, open the root Web.config file and add the following three *bindingRedirect* elements under the *configuration* section: 
+7. If the project references any third-party libraries that are compiled using previous versions of ASP.NET MVC, open the root Web.config file and add the following three *bindingRedirect* elements under the *configuration* section:
 
     [!code-xml[Main](mvc4-beta-release-notes/samples/sample4.xml)]
 
@@ -271,28 +270,28 @@ ASP.NET MVC 4 Beta supports the September 2011 1.5 release of the Windows Azure 
     The assembly binding element in the modified web.config should appear as follows:
 
     [!code-xml[Main](mvc4-beta-release-notes/samples/sample12.xml)]
-- <strong>The "Add Controller" item template in Visual Basic projects generates an incorrect namespace when invoked</strong><strong>from inside an area.</strong> When you add a controller to an area in an ASP.NET MVC project that uses Visual Basic, the item template inserts the wrong namespace into the controller. The result is a "file not found" error when you navigate to any action in the controller.  
-  
+- <strong>The "Add Controller" item template in Visual Basic projects generates an incorrect namespace when invoked</strong><strong>from inside an area.</strong> When you add a controller to an area in an ASP.NET MVC project that uses Visual Basic, the item template inserts the wrong namespace into the controller. The result is a "file not found" error when you navigate to any action in the controller.
+
   The generated namespace omits everything after the root namespace. For example, the namespace generated is *RootNamespace* but should be *RootNamespace.Areas.AreaName.Controllers* .
-- **Breaking changes in the Razor View Engine.** As part of a rewrite of the Razor parser, the following types were removed from *System.Web.Mvc.Razor*: 
+- **Breaking changes in the Razor View Engine.** As part of a rewrite of the Razor parser, the following types were removed from *System.Web.Mvc.Razor*:
 
     - *ModelSpan*
     - *MvcVBRazorCodeGenerator*
     - *MvcCSharpRazorCodeGenerator*
     - *MvcVBRazorCodeParser*
 
-  The following methods were also removed: 
+  The following methods were also removed:
 
     - *MvcCSharpRazorCodeParser.ParseInheritsStatement(System.Web.Razor.Parser.CodeBlockInfo)*
     - *MvcWebPageRazorHost.DecorateCodeGenerator(System.Web.Razor.Generator.RazorCodeGenerator)*
     - *MvcVBRazorCodeParser.ParseInheritsStatement(System.Web.Razor.Parser.CodeBlockInfo)*
-- **When WebMatrix.WebData.dll is included in the /bin directory of an ASP.NET MVC 4 apps, it takes over the URL for forms authentication.** Adding the WebMatrix.WebData.dll assembly to your application (for example, by selecting "ASP.NET Web Pages with Razor Syntax" when using the Add Deployable Dependencies dialog) will override the authentication login redirect to /account/logon rather than /account/login as expected by the default ASP.NET MVC Account Controller. To prevent this behavior and use the URL specified already in the authentication section of web.config, you can add an appSetting called PreserveLoginUrl and set it to true: 
+- **When WebMatrix.WebData.dll is included in the /bin directory of an ASP.NET MVC 4 apps, it takes over the URL for forms authentication.** Adding the WebMatrix.WebData.dll assembly to your application (for example, by selecting "ASP.NET Web Pages with Razor Syntax" when using the Add Deployable Dependencies dialog) will override the authentication login redirect to /account/logon rather than /account/login as expected by the default ASP.NET MVC Account Controller. To prevent this behavior and use the URL specified already in the authentication section of web.config, you can add an appSetting called PreserveLoginUrl and set it to true:
 
     [!code-xml[Main](mvc4-beta-release-notes/samples/sample13.xml)]
 - **The NuGet package manager fails to install when attempting to install ASP.NET MVC 4 for side by side installations of Visual Studio 2010 and Visual Web Developer 2010.** To run Visual Studio 2010 and Visual Web Developer 2010 side by side with ASP.NET MVC 4 you must install ASP.NET MVC 4 after both versions of Visual Studio have already been installed.
 - **Uninstalling ASP.NET MVC 4 fails if prerequisites have already been uninstalled.** To cleanly uninstall ASP.NET MVC 4you must uninstall ASP.NET MVC 4 prior to uninstalling Visual Studio.
 - **Running a default Web API project shows instructions that incorrectly direct the user to add routes using the RegisterApis method, which doesn't exist.** Routes should be added in the RegisterRoutes method using the ASP.NET route table.
-- **Installing ASP.NET MVC 4 Beta breaks ASP.NET MVC 3 RTM applications.** ASP.NET MVC 3 applications that were created with the RTM release (not with the ASP.NET MVC 3 Tools Update release) require the following changes in order to work side-by-side with ASP.NET MVC 4 Beta. Building the project without making these updates results in compilation errors. 
+- **Installing ASP.NET MVC 4 Beta breaks ASP.NET MVC 3 RTM applications.** ASP.NET MVC 3 applications that were created with the RTM release (not with the ASP.NET MVC 3 Tools Update release) require the following changes in order to work side-by-side with ASP.NET MVC 4 Beta. Building the project without making these updates results in compilation errors.
 
     **Required updates**
 
@@ -300,7 +299,7 @@ ASP.NET MVC 4 Beta supports the September 2011 1.5 release of the Windows Azure 
 
       [!code-xml[Main](mvc4-beta-release-notes/samples/sample14.xml)]
   2. In Solution Explorer, right-click the project name and then select Unload Project. Then right-click the name again and select Edit *ProjectName*.csproj.
-  3. Locate the following assembly references: 
+  3. Locate the following assembly references:
 
       [!code-xml[Main](mvc4-beta-release-notes/samples/sample15.xml)]
 
@@ -308,4 +307,3 @@ ASP.NET MVC 4 Beta supports the September 2011 1.5 release of the Windows Azure 
 
       [!code-xml[Main](mvc4-beta-release-notes/samples/sample16.xml)]
   4. Save the changes, close the project (.csproj) file you were editing, and then right-click the project and select Reload.
-

@@ -3,7 +3,6 @@ uid: web-pages/overview/releases/running-v1-and-v2-sites-side-by-side
 title: "Running Different Versions of ASP.NET Web Pages (Razor) Side by Side | Microsoft Docs"
 author: Rick-Anderson
 description: "This article explains how to run ASP.NET Web Pages (Razor) websites on the same computer or server when the websites are configured to use different versions..."
-ms.author: wpickett
 ms.date: 02/10/2014
 ms.assetid: a861409b-4ae6-4868-9e09-87edfac3535f
 msc.legacyurl: /web-pages/overview/releases/running-v1-and-v2-sites-side-by-side
@@ -14,24 +13,24 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article explains how to run ASP.NET Web Pages (Razor) websites on the same computer or server when the websites are configured to use different versions of ASP.NET Web Pages.
-> 
+>
 > What you'll learn:
-> 
+>
 > - What the default behavior is in ASP.NET when you have sites built with ASP.NET Web Pages.
 > - How to configure a new site to run with an older version of ASP.NET Web Pages.
->   
-> 
+>
+>
 > This is the ASP.NET feature introduced in the article:
-> 
+>
 > - The `webPages:Version` configuration setting.
->   
-> 
+>
+>
 > ## Software versions
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 3
->   
-> 
+>
+>
 > This tutorial also works with ASP.NET Web Pages 2 and ASP.NET Web Pages 1.0.
 
 ASP.NET Web Pages supports the ability to run websites side by side. This lets you continue to run your older ASP.NET Web Pages applications, build new ASP.NET Web Pages applications, and run all of them on the same computer.
@@ -50,4 +49,3 @@ In general, you can always control which version of Web Pages to use with your s
 ## Additional Resources
 
 [The Top Features in ASP.NET Web Pages 2](top-features-in-web-pages-2.md)
-

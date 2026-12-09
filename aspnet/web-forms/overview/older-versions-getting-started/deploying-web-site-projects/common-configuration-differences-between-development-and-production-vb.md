@@ -3,7 +3,6 @@ uid: web-forms/overview/older-versions-getting-started/deploying-web-site-projec
 title: "Common Configuration Differences Between Development and Production (VB) | Microsoft Docs"
 author: rick-anderson
 description: "In earlier tutorials we deployed our website by copying all of the pertinent files from the development environment to the production environment. However, i... (VB)"
-ms.author: wpickett
 ms.date: 04/01/2009
 ms.assetid: 548e75f6-4d6c-4cb4-8da8-417915eb8393
 msc.legacyurl: /web-forms/overview/older-versions-getting-started/deploying-web-site-projects/common-configuration-differences-between-development-and-production-vb
@@ -123,4 +122,3 @@ For more information on the topics discussed in this tutorial, refer to the foll
 > [!div class="step-by-step"]
 > [Previous](deploying-your-site-using-visual-studio-vb.md)
 > [Next](core-differences-between-iis-and-the-asp-net-development-server-vb.md)
-

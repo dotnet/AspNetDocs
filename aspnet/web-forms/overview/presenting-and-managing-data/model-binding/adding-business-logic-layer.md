@@ -3,7 +3,6 @@ uid: web-forms/overview/presenting-and-managing-data/model-binding/adding-busine
 title: "Adding business logic layer to a project that uses model binding and web forms | Microsoft Docs"
 author: Rick-Anderson
 description: "This series of tutorials demonstrates basic aspects of using model binding with an ASP.NET Web Forms project. Model binding makes data interaction more straight-..."
-ms.author: wpickett
 ms.date: 02/27/2014
 ms.assetid: 7ef664b3-1cc8-4cbf-bb18-9f0f3a3ada2b
 msc.legacyurl: /web-forms/overview/presenting-and-managing-data/model-binding/adding-business-logic-layer
@@ -14,11 +13,11 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This tutorial series demonstrates basic aspects of using model binding with an ASP.NET Web Forms project. Model binding makes data interaction more straight-forward than dealing with data source objects (such as ObjectDataSource or SqlDataSource). This series starts with introductory material and moves to more advanced concepts in later tutorials.
-> 
+>
 > This tutorial shows how to use model binding with a business logic layer. You will set the OnCallingDataMethods member to specify that an object other than the current page is used to call the data methods.
-> 
+>
 > This tutorial builds on the project created in the [earlier](retrieving-data.md) parts of the series.
-> 
+>
 > You can [download](https://go.microsoft.com/fwlink/?LinkId=286116) the complete project in C# or VB. The downloadable code works with either Visual Studio 2012 or Visual Studio 2013. It uses the Visual Studio 2012 template, which is slightly different than the Visual Studio 2013 template shown in this tutorial.
 
 ## What you'll build
@@ -90,4 +89,3 @@ In this tutorial, you re-structured your application to use a data access layer 
 
 > [!div class="step-by-step"]
 > [Previous](using-query-string-values-to-retrieve-data.md)
-

@@ -3,7 +3,6 @@ uid: mvc/overview/views/using-page-inspector-in-aspnet-mvc
 title: "Using Page Inspector with an Integrated browser in ASP.NET MVC | Microsoft Docs"
 author: rick-anderson
 description: "Page Inspector in Visual Studio 2012 is a web development tool with an integrated browser. Select any element in the integrated browser, and Page Inspector i..."
-ms.author: tdykstra
 ms.date: 05/09/2022
 ms.custom: devdivchpfy22
 ms.assetid: c7e4e1ab-4932-4614-9f53-aaf7c706d498
@@ -15,13 +14,13 @@ msc.type: authoredcontent
 by Tim Ammann
 
 > Page Inspector in Visual Studio 2012 is a web development tool with an integrated browser. Select any element in the integrated browser, and Page Inspector instantly highlights the element's source and CSS. You can browse any MVC view, quickly find the sources of rendered markup, and use browser tools right within the Visual Studio environment.
-> 
+>
 > [Watch the Video](../../videos/mvc-4/using-page-inspector-in-aspnet-mvc.md)
-> 
+>
 > This tutorial shows how to enable Inspection Mode, and then quickly locate and edit markup and CSS within your web project. The tutorial uses an MVC Project, but you can also use Page Inspector for [Web Forms](https://go.microsoft.com/?linkid=9802001) and other ASP.NET applications.
-> 
+>
 > The tutorial has the following sections:
-> 
+>
 > - [Prerequisites](#_1_prerequisites)
 > - [Create a Web Application](#_2_creating_a)
 > - [Use Page Inspector to Browse to a View](#_3_using_page)
@@ -264,4 +263,3 @@ If you click an item in the call stack, Visual Studio opens the code file and hi
 [Introducing Page Inspector](https://channel9.msdn.com/posts/visual-studio-vnext-introducing-page-inspector/) (Channel 9 video)
 
 [Page Inspector Error Messages](https://go.microsoft.com/?linkid=9813062) (MSDN)
-

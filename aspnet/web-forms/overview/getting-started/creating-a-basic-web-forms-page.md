@@ -3,7 +3,6 @@ uid: web-forms/overview/getting-started/creating-a-basic-web-forms-page
 title: Using Visual Studio 2013 to create a Basic ASP.NET 4.5 Web Forms Page
 author: Erikre
 description: This walkthrough describes how to use Visual Studio 2013 to create a basic ASP.NET 4.5 Web Forms page.
-ms.author: wpickett
 ms.date: 03/03/2014
 ms.assetid: a2f1c635-0817-4a9a-8c13-d5b5d29727c0
 msc.legacyurl: /web-forms/overview/getting-started/creating-a-basic-web-forms-page
@@ -31,12 +30,12 @@ Tasks illustrated in this walkthrough include:
 
 In order to complete this walkthrough, you will need:
 
-- [Microsoft Visual Studio 2013](https://www.microsoft.com/visualstudio/11/downloads#vs) or [Microsoft Visual Studio Express 2013 for Web](https://www.microsoft.com/visualstudio/11/downloads#express-web). The .NET Framework is installed automatically. 
+- [Microsoft Visual Studio 2013](https://www.microsoft.com/visualstudio/11/downloads#vs) or [Microsoft Visual Studio Express 2013 for Web](https://www.microsoft.com/visualstudio/11/downloads#express-web). The .NET Framework is installed automatically.
 
-    > [!NOTE] 
-    > 
-    > Microsoft Visual Studio 2013 and Microsoft Visual Studio Express 2013 for Web will often be referred to as Visual Studio throughout this tutorial series.  
-    >   
+    > [!NOTE]
+    >
+    > Microsoft Visual Studio 2013 and Microsoft Visual Studio Express 2013 for Web will often be referred to as Visual Studio throughout this tutorial series.
+    >
     > If you are using Visual Studio, this walkthrough assumes that you selected the **Web Development** collection of settings the first time that you started Visual Studio. For more information, see [How to: Select Web Development Environment Settings](https://msdn.microsoft.com/library/ff521558.aspx).
 
 ## Creating a Web application project and a Page
@@ -48,26 +47,26 @@ In this part of the walkthrough, you will create a Web application project and a
 ### To create a Web application project
 
 1. Open Microsoft Visual Studio.
-2. On the **File** menu, select **New Project**.  
+2. On the **File** menu, select **New Project**.
     ![File Menu](creating-a-basic-web-forms-page/_static/image1.png)
 
     The **New Project** dialog box appears.
 3. Select the **Templates** -&gt; **Visual C#** -&gt; **Web** templates group on the left.
 4. Choose the **ASP.NET Web Application** template in the center column.
-5. Name your project ***BasicWebApp*** and click the **OK** button.   
+5. Name your project ***BasicWebApp*** and click the **OK** button.
 ![New Project dialog box](creating-a-basic-web-forms-page/_static/image2.png)
-6. Next, select the **Web Forms** template and click the **OK** button to create the project.  
-![New ASP.NET Project dialog box](creating-a-basic-web-forms-page/_static/image3.png)  
+6. Next, select the **Web Forms** template and click the **OK** button to create the project.
+![New ASP.NET Project dialog box](creating-a-basic-web-forms-page/_static/image3.png)
 
-    Visual Studio creates a new project that includes prebuilt functionality based on the Web Forms template. It not only provides you with a *Home.aspx* page, an *About.aspx* page, a *Contact.aspx* page, but also includes membership functionality that registers users and saves their credentials so that they can log in to your website. When a new page is created, by default Visual Studio displays the page in **Source** view, where you can see the page's HTML elements. The following illustration shows what you would see in **Source** view if you created a new Web page named *BasicWebApp.aspx*.  
+    Visual Studio creates a new project that includes prebuilt functionality based on the Web Forms template. It not only provides you with a *Home.aspx* page, an *About.aspx* page, a *Contact.aspx* page, but also includes membership functionality that registers users and saves their credentials so that they can log in to your website. When a new page is created, by default Visual Studio displays the page in **Source** view, where you can see the page's HTML elements. The following illustration shows what you would see in **Source** view if you created a new Web page named *BasicWebApp.aspx*.
     ![Source View](creating-a-basic-web-forms-page/_static/image4.png)
 
 ### A Tour of the Visual Studio Web Development Environment
 
 Before you proceed by modifying the page, it is useful to familiarize yourself with the Visual Studio development environment. The following illustration shows you the windows and tools that are available in Visual Studio and Visual Studio Express for Web.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > This diagram shows default windows and window locations. The **View** menu allows you to display additional windows, and to rearrange and resize windows to suit your preferences. If changes have already been made to the window arrangement, what you see will not match the illustration.
 
  The Visual Studio environment
@@ -93,11 +92,11 @@ When you create a new Web Forms application using the **ASP.NET Web Application*
 ### To add a page to the Web application
 
 1. Close the *Default.aspx* page. To do this, click the tab that displays the file name and then click the close option.
-2. In **Solution Explorer**, right-click the Web application name (in this tutorial the application name is **BasicWebSite**), and then click **Add** -&gt; **New Item**.   
+2. In **Solution Explorer**, right-click the Web application name (in this tutorial the application name is **BasicWebSite**), and then click **Add** -&gt; **New Item**.
 The **Add New Item** dialog box is displayed.
-3. Select the **Visual C#** -&gt; **Web** templates group on the left. Then, select **Web Form** from the middle list and name it *FirstWebPage.aspx*.   
+3. Select the **Visual C#** -&gt; **Web** templates group on the left. Then, select **Web Form** from the middle list and name it *FirstWebPage.aspx*.
     ![Add New Item dialog box](creating-a-basic-web-forms-page/_static/image6.png)
-4. Click **Add** to add the web page to your project.  
+4. Click **Add** to add the web page to your project.
 Visual Studio creates the new page and opens it.
 
 ### Adding HTML to the Page
@@ -117,7 +116,7 @@ In this part of the walkthrough, you will add some static text to the page.
     ![Welcome text in Design view](creating-a-basic-web-forms-page/_static/image7.png "Welcome text in Design view")
 4. Switch to **Source** view.
 
-    You can see the HTML in **Source** view that you created when you typed in **Design** view.  
+    You can see the HTML in **Source** view that you created when you typed in **Design** view.
     ![Web Page with Static Text](creating-a-basic-web-forms-page/_static/image8.png)
 
 ### Running the Page
@@ -146,7 +145,7 @@ You will add a [Button](https://msdn.microsoft.com/library/system.web.ui.webcont
 
 1. Click the **Design** tab to switch to **Design** view.
 2. Put the insertion point at the end of the **Welcome to Visual Web Developer** text and press **ENTER** five or more times to make some room in the **div** element box.
-3. In the **Toolbox**, expand the **Standard** group if it is not already expanded.  
+3. In the **Toolbox**, expand the **Standard** group if it is not already expanded.
 Note that you may need to expand the **Toolbox** window on the left to view it.
 4. Drag a [TextBox](https://msdn.microsoft.com/library/system.web.ui.webcontrols.textbox.aspx) control onto the page and drop it in the middle of the **div** element box that has **Welcome to Visual Web Developer** in the first line.
 5. Drag a [Button](https://msdn.microsoft.com/library/system.web.ui.webcontrols.button.aspx) control onto the page and drop it to the right of the [TextBox](https://msdn.microsoft.com/library/system.web.ui.webcontrols.textbox.aspx) control.
@@ -173,8 +172,8 @@ Visual Studio offers you various ways to set the properties of controls on the p
 
     Control properties are declared as attributes. For example, when you set the [Text](https://msdn.microsoft.com/library/system.web.ui.webcontrols.button.text.aspx) property for the [Button](https://msdn.microsoft.com/library/system.web.ui.webcontrols.button.aspx) control, in step 1, you were actually setting the **Text** attribute in the control's markup.
 
-    > [!NOTE] 
-    > 
+    > [!NOTE]
+    >
     > All the controls are inside a **form** element, which also has the attribute **runat=&quot;server&quot;**. The **runat=&quot;server&quot;** attribute and the **asp:** prefix for control tags mark the controls so that they are processed by ASP.NET on the server when the page runs. Code outside of **&lt;form runat=&quot;server&quot;&gt;** and **&lt;script runat=&quot;server&quot;&gt;** elements is sent unchanged to the browser, which is why the ASP.NET code must be inside an element whose opening tag contains the **runat=&quot;server&quot;** attribute.
 4. Next, you will add an additional property to the [Label](https://msdn.microsoft.com/library/system.web.ui.webcontrols.label.aspx)  control. Put the insertion point directly after **asp:Label** in the **&lt;asp:Label&gt;** tag, and then press **SPACEBAR**.
 
@@ -185,8 +184,8 @@ Visual Studio offers you various ways to set the properties of controls on the p
 
     IntelliSense displays a list of colors.
 
-    > [!NOTE] 
-    > 
+    > [!NOTE]
+    >
     > You can display an **IntelliSense** drop-down list at any time by pressing **CTRL+J** when viewing code.
 6. Select a color for the **[Label](https://msdn.microsoft.com/library/system.web.ui.webcontrols.label.aspx)** control's text. Make sure you select a color that is dark enough to read against a white background.
 
@@ -201,11 +200,11 @@ For this walkthrough, you will write code that reads the name that the user ente
 1. Switch to **Design** view.
 2. Double-click the [Button](https://msdn.microsoft.com/library/system.web.ui.webcontrols.button.aspx) control.
 
-    By default, Visual Studio switches to a code-behind file and creates a skeleton event handler for the [Button](https://msdn.microsoft.com/library/system.web.ui.webcontrols.button.aspx) control's default event, the [Click](https://msdn.microsoft.com/library/system.web.ui.webcontrols.button.click.aspx) event. The code-behind file separates your UI markup (such as HTML) from your server code (such as C#).   
+    By default, Visual Studio switches to a code-behind file and creates a skeleton event handler for the [Button](https://msdn.microsoft.com/library/system.web.ui.webcontrols.button.aspx) control's default event, the [Click](https://msdn.microsoft.com/library/system.web.ui.webcontrols.button.click.aspx) event. The code-behind file separates your UI markup (such as HTML) from your server code (such as C#).
    The cursor is positioned to added code for this event handler.
 
-    > [!NOTE] 
-    > 
+    > [!NOTE]
+    >
     > Double-clicking a control in **Design** view is just one of several ways you can create event handlers.
 3. Inside the **Button1\_Click** event handler, type **Label1** followed by a period (**.**).
 
@@ -307,4 +306,3 @@ This walkthrough has illustrated the basic features of the Visual Studio page de
 
 - Learn more about ASP.NET Web Forms by following the step-by-step tutorial series [Getting Started with ASP.NET 4.5 Web Forms and Visual Studio 2013](getting-started-with-aspnet-45-web-forms/introduction-and-overview.md).
 - Learn more about Cascading style sheets (CSS). For details, see [Working with CSS Overview](https://msdn.microsoft.com/library/bb398931.aspx).
-

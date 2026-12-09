@@ -3,7 +3,6 @@ uid: whitepapers/aspnet4/overview
 title: "Overview: ASP.NET 4 and Visual Studio 2010 Web Development | Microsoft Docs"
 author: rick-anderson
 description: "An overview of many of the new features for ASP.NET that are included in the.NET Framework 4 and in Visual Studio 2010."
-ms.author: wpickett
 ms.date: 02/10/2010
 ms.assetid: d7729af4-1eda-4ff2-8b61-dbbe4fc11d10
 msc.legacyurl: /whitepapers/aspnet4
@@ -12,77 +11,77 @@ ms.custom:
   - sfi-image-nochange
   - sfi-ropc-nochange
 ---
-# Overview of ASP.NET 4 and Visual Studio 2010 for Web Development 
+# Overview of ASP.NET 4 and Visual Studio 2010 for Web Development
 
 > This document provides an overview of many of the new features for ASP.NET that are included in the.NET Framework 4 and in Visual Studio 2010.
-> 
+>
 > [Download This Whitepaper](https://download.microsoft.com/download/7/1/A/71A105A9-89D6-4201-9CC5-AD6A3B7E2F22/ASP_NET_4_and_Visual_Studio_2010_Web_Development_Overview.pdf)
 
 **Contents**
 
-**[Core Services](#0.2__Toc253429238 "_Toc253429238")**  
-[Web.config File Refactoring](#0.2__Toc253429239 "_Toc253429239")  
-[Extensible Output Caching](#0.2__Toc253429240 "_Toc253429240")  
-[Auto-Start Web Applications](#0.2__Toc253429241 "_Toc253429241")  
-[Permanently Redirecting a Page](#0.2__Toc253429242 "_Toc253429242")  
-[Shrinking Session State](#0.2__Toc253429243 "_Toc253429243")  
-[Expanding the Range of Allowable URLs](#0.2__Toc253429244 "_Toc253429244")  
-[Extensible Request Validation](#0.2__Toc253429245 "_Toc253429245")  
-[Object Caching and Object Caching Extensibility](#0.2__Toc253429246 "_Toc253429246")  
-[Extensible HTML, URL, and HTTP Header Encoding](#0.2__Toc253429247 "_Toc253429247")  
-[Performance Monitoring for Individual Applications in a Single Worker Process](#0.2__Toc253429248 "_Toc253429248")  
+**[Core Services](#0.2__Toc253429238 "_Toc253429238")**
+[Web.config File Refactoring](#0.2__Toc253429239 "_Toc253429239")
+[Extensible Output Caching](#0.2__Toc253429240 "_Toc253429240")
+[Auto-Start Web Applications](#0.2__Toc253429241 "_Toc253429241")
+[Permanently Redirecting a Page](#0.2__Toc253429242 "_Toc253429242")
+[Shrinking Session State](#0.2__Toc253429243 "_Toc253429243")
+[Expanding the Range of Allowable URLs](#0.2__Toc253429244 "_Toc253429244")
+[Extensible Request Validation](#0.2__Toc253429245 "_Toc253429245")
+[Object Caching and Object Caching Extensibility](#0.2__Toc253429246 "_Toc253429246")
+[Extensible HTML, URL, and HTTP Header Encoding](#0.2__Toc253429247 "_Toc253429247")
+[Performance Monitoring for Individual Applications in a Single Worker Process](#0.2__Toc253429248 "_Toc253429248")
 [Multi-Targeting](#0.2__Toc253429249 "_Toc253429249")
 
-**[Ajax](#0.2__Toc253429250 "_Toc253429250")**  
-[jQuery Included with Web Forms and MVC](#0.2__Toc253429251 "_Toc253429251")  
-[Content Delivery Network Support](#0.2__Toc253429252 "_Toc253429252")  
+**[Ajax](#0.2__Toc253429250 "_Toc253429250")**
+[jQuery Included with Web Forms and MVC](#0.2__Toc253429251 "_Toc253429251")
+[Content Delivery Network Support](#0.2__Toc253429252 "_Toc253429252")
 [ScriptManager Explicit Scripts](#0.2__Toc253429253 "_Toc253429253")
 
-**[Web Forms](#0.2__Toc253429256 "_Toc253429256")**  
-[Setting Meta Tags with the Page.MetaKeywords and Page.MetaDescription Properties](#0.2__Toc253429257 "_Toc253429257")  
-[Enabling View State for Individual Controls](#0.2__Toc253429258 "_Toc253429258")  
-[Changes to Browser Capabilities](#0.2__Toc253429259 "_Toc253429259")  
-[Routing in ASP.NET 4](#0.2__Toc253429260 "_Toc253429260")  
-[Setting Client IDs](#0.2__Toc253429261 "_Toc253429261")  
-[Persisting Row Selection in Data Controls](#0.2__Toc253429262 "_Toc253429262")  
-[ASP.NET Chart Control](#0.2__Toc253429263 "_Toc253429263")  
-[Filtering Data with the QueryExtender Control](#0.2__Toc253429264 "_Toc253429264")  
-[Html Encoded Code Expressions](#0.2__Toc253429265 "_Toc253429265")  
-[Project Template Changes](#0.2__Toc253429266 "_Toc253429266")  
-[CSS Improvements](#0.2__Toc253429267 "_Toc253429267")  
-[Hiding div Elements Around Hidden Fields](#0.2__Toc253429268 "_Toc253429268")  
-[Rendering an Outer Table for Templated Controls](#0.2__Toc253429269 "_Toc253429269")  
-[ListView Control Enhancements](#0.2__Toc253429270 "_Toc253429270")  
-[CheckBoxList and RadioButtonList Control Enhancements](#0.2__Toc253429271 "_Toc253429271")  
-[Menu Control Improvements](#0.2__Toc253429272 "_Toc253429272")  
+**[Web Forms](#0.2__Toc253429256 "_Toc253429256")**
+[Setting Meta Tags with the Page.MetaKeywords and Page.MetaDescription Properties](#0.2__Toc253429257 "_Toc253429257")
+[Enabling View State for Individual Controls](#0.2__Toc253429258 "_Toc253429258")
+[Changes to Browser Capabilities](#0.2__Toc253429259 "_Toc253429259")
+[Routing in ASP.NET 4](#0.2__Toc253429260 "_Toc253429260")
+[Setting Client IDs](#0.2__Toc253429261 "_Toc253429261")
+[Persisting Row Selection in Data Controls](#0.2__Toc253429262 "_Toc253429262")
+[ASP.NET Chart Control](#0.2__Toc253429263 "_Toc253429263")
+[Filtering Data with the QueryExtender Control](#0.2__Toc253429264 "_Toc253429264")
+[Html Encoded Code Expressions](#0.2__Toc253429265 "_Toc253429265")
+[Project Template Changes](#0.2__Toc253429266 "_Toc253429266")
+[CSS Improvements](#0.2__Toc253429267 "_Toc253429267")
+[Hiding div Elements Around Hidden Fields](#0.2__Toc253429268 "_Toc253429268")
+[Rendering an Outer Table for Templated Controls](#0.2__Toc253429269 "_Toc253429269")
+[ListView Control Enhancements](#0.2__Toc253429270 "_Toc253429270")
+[CheckBoxList and RadioButtonList Control Enhancements](#0.2__Toc253429271 "_Toc253429271")
+[Menu Control Improvements](#0.2__Toc253429272 "_Toc253429272")
 [Wizard and CreateUserWizard Controls 56](#0.2__Toc253429273 "_Toc253429273")
 
-**[ASP.NET MVC](#0.2__Toc253429274 "_Toc253429274")**  
-[Areas Support](#0.2__Toc253429275 "_Toc253429275")  
-[Data-Annotation Attribute Validation Support](#0.2__Toc253429276 "_Toc253429276")  
+**[ASP.NET MVC](#0.2__Toc253429274 "_Toc253429274")**
+[Areas Support](#0.2__Toc253429275 "_Toc253429275")
+[Data-Annotation Attribute Validation Support](#0.2__Toc253429276 "_Toc253429276")
 [Templated Helpers](#0.2__Toc253429277 "_Toc253429277")
 
-**[Dynamic Data](#0.2__Toc253429278 "_Toc253429278")**  
-[Enabling Dynamic Data for Existing Projects](#0.2__Toc253429279 "_Toc253429279")  
-[Declarative DynamicDataManager Control Syntax](#0.2__Toc253429280 "_Toc253429280")  
-[Entity Templates](#0.2__Toc253429281 "_Toc253429281")  
-[New Field Templates for URLs and E-mail Addresses](#0.2__Toc253429282 "_Toc253429282")  
-[Creating Links with the DynamicHyperLink Control](#0.2__Toc253429283 "_Toc253429283")  
-[Support for Inheritance in the Data Model](#0.2__Toc253429284 "_Toc253429284")  
-[Support for Many-to-Many Relationships (Entity Framework Only)](#0.2__Toc253429285 "_Toc253429285")  
-[New Attributes to Control Display and Support Enumerations](#0.2__Toc253429286 "_Toc253429286")  
+**[Dynamic Data](#0.2__Toc253429278 "_Toc253429278")**
+[Enabling Dynamic Data for Existing Projects](#0.2__Toc253429279 "_Toc253429279")
+[Declarative DynamicDataManager Control Syntax](#0.2__Toc253429280 "_Toc253429280")
+[Entity Templates](#0.2__Toc253429281 "_Toc253429281")
+[New Field Templates for URLs and E-mail Addresses](#0.2__Toc253429282 "_Toc253429282")
+[Creating Links with the DynamicHyperLink Control](#0.2__Toc253429283 "_Toc253429283")
+[Support for Inheritance in the Data Model](#0.2__Toc253429284 "_Toc253429284")
+[Support for Many-to-Many Relationships (Entity Framework Only)](#0.2__Toc253429285 "_Toc253429285")
+[New Attributes to Control Display and Support Enumerations](#0.2__Toc253429286 "_Toc253429286")
 [Enhanced Support for Filters](#0.2__Toc253429287 "_Toc253429287")
 
-**[Visual Studio 2010 Web Development Improvements](#0.2__Toc253429288 "_Toc253429288")**  
-[Improved CSS Compatibility](#0.2__Toc253429289 "_Toc253429289")  
-[HTML and JavaScript Snippets](#0.2__Toc253429290 "_Toc253429290")  
+**[Visual Studio 2010 Web Development Improvements](#0.2__Toc253429288 "_Toc253429288")**
+[Improved CSS Compatibility](#0.2__Toc253429289 "_Toc253429289")
+[HTML and JavaScript Snippets](#0.2__Toc253429290 "_Toc253429290")
 [JavaScript IntelliSense Enhancements](#0.2__Toc253429291 "_Toc253429291")
 
-**[Web Application Deployment with Visual Studio 2010](#0.2__Toc253429292 "_Toc253429292")**  
-[Web Packaging](#0.2__Toc253429293 "_Toc253429293")  
-[Web.config Transformation](#0.2__Toc253429294 "_Toc253429294")  
-[Database Deployment](#0.2__Toc253429295 "_Toc253429295")  
-[One-Click Publish for Web Applications](#0.2__Toc253429296 "_Toc253429296")  
+**[Web Application Deployment with Visual Studio 2010](#0.2__Toc253429292 "_Toc253429292")**
+[Web Packaging](#0.2__Toc253429293 "_Toc253429293")
+[Web.config Transformation](#0.2__Toc253429294 "_Toc253429294")
+[Database Deployment](#0.2__Toc253429295 "_Toc253429295")
+[One-Click Publish for Web Applications](#0.2__Toc253429296 "_Toc253429296")
 [Resources](#0.2__Toc253429297 "_Toc253429297")
 
 **[Disclaimer](#0.2__Toc253429298 "_Toc253429298")**
@@ -136,12 +135,12 @@ Some Web applications need to load large amounts of data or perform expensive in
 
 A new scalability feature named *auto-start* that directly addresses this scenario is available when ASP.NET 4 runs on IIS 7.5 on Windows Server 2008 R2. The auto-start feature provides a controlled approach for starting up an application pool, initializing an ASP.NET application, and then accepting HTTP requests.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > IIS Application Warm-Up Module for IIS 7.5
-> 
+>
 > The IIS team has released the first beta test version of the Application Warm-Up Module for IIS 7.5. This makes warming up your applications even easier than previously described. Instead of writing custom code, you specify the URLs of resources to execute before the Web application accepts requests from the network. This warm-up occurs during startup of the IIS service (if you configured the IIS application pool as *AlwaysRunning*) and when an IIS worker process recycles. During recycle, the old IIS worker process continues to execute requests until the newly spawned worker process is fully warmed up, so that applications experience no interruptions or other issues due to unprimed caches. Note that this module works with any version of ASP.NET, starting with version 2.0.
-> 
+>
 > For more information, see [Application Warm-Up](https://www.iis.net/downloads/microsoft/application-initialization) on the IIS.net Web site. For a walkthrough that illustrates how to use the warm-up feature, see [Getting Started with the IIS 7.5 Application Warm-Up Module](https://www.iis.net/learn/manage) on the IIS.net Web site.
 
 To use the auto-start feature, an IIS administrator sets an application pool in IIS 7.5 to be automatically started by using the following configuration in the `applicationHost.config` file:
@@ -477,12 +476,12 @@ There are two main approaches for using the new ASP.NET 4 browser capabilities p
 
 To replace the ASP.NET browser capabilities definition functionality completely, follow these steps:
 
-1. Create a provider class that derives from *HttpCapabilitiesProvider* and that overrides the *GetBrowserCapabilities* method, as in the following example: 
+1. Create a provider class that derives from *HttpCapabilitiesProvider* and that overrides the *GetBrowserCapabilities* method, as in the following example:
 
     [!code-csharp[Main](overview/samples/sample29.cs)]
 
     The code in this example creates a new *HttpBrowserCapabilities* object, specifying only the capability named browser and setting that capability to MyCustomBrowser.
-2. Register the provider with the application. 
+2. Register the provider with the application.
 
     In order to use a provider with an application, you must add the *provider* attribute to the *browserCaps* section in the `Web.config` or `Machine.config` files. (You can also define the provider attributes in a *location* element for specific directories in application, such as in a folder for a specific mobile device.) The following example shows how to set the *provider* attribute in a configuration file:
 
@@ -498,7 +497,7 @@ To replace the ASP.NET browser capabilities definition functionality completely,
 
 The preceding example has one problem, which is that the code would run each time the custom provider is invoked in order to get the *HttpBrowserCapabilities* object. This can happen multiple times during each request. In the example, the code for the provider does not do much. However, if the code in your custom provider performs significant work in order to get the *HttpBrowserCapabilities* object, this can affect performance. To prevent this from happening, you can cache the *HttpBrowserCapabilities* object. Follow these steps:
 
-1. Create a class that derives from *HttpCapabilitiesProvider*, like the one in the following example: 
+1. Create a class that derives from *HttpCapabilitiesProvider*, like the one in the following example:
 
     [!code-csharp[Main](overview/samples/sample32.cs)]
 
@@ -509,7 +508,7 @@ The preceding example has one problem, which is that the code would run each tim
 
 The previous section described how to create a new *HttpBrowserCapabilities* object in ASP.NET 4. You can also extend the ASP.NET browser capabilities functionality by adding new browser capabilities definitions to those that are already in ASP.NET. You can do this without using the XML browser definitions. The following procedure shows how.
 
-1. Create a class that derives from *HttpCapabilitiesEvaluator* and that overrides the *GetBrowserCapabilities* method, as shown in the following example: 
+1. Create a class that derives from *HttpCapabilitiesEvaluator* and that overrides the *GetBrowserCapabilities* method, as shown in the following example:
 
     [!code-csharp[Main](overview/samples/sample33.cs)]
 
@@ -520,7 +519,7 @@ The previous section described how to create a new *HttpBrowserCapabilities* obj
 
 In addition to creating a custom browser definition provider and to dynamically creating new browser definitions, you can extend existing browser definitions with additional capabilities. This lets you use a definition that is close to what you want but lacks only a few capabilities. To do this, use the following steps.
 
-1. Create a class that derives from *HttpCapabilitiesEvaluator* and that overrides the *GetBrowserCapabilities* method, as shown in the following example: 
+1. Create a class that derives from *HttpCapabilitiesEvaluator* and that overrides the *GetBrowserCapabilities* method, as shown in the following example:
 
     [!code-csharp[Main](overview/samples/sample34.cs)]
 
@@ -531,7 +530,7 @@ In addition to creating a custom browser definition provider and to dynamically 
     The code can then add or modify a capability for this browser. There are two ways to specify a new browser capability:
 
     - Add a key/value pair to the *IDictionary* object that is exposed by the *Capabilities* property of the *HttpCapabilitiesBase* object. In the previous example, the code adds a capability named MultiTouch with a value of *true*.
-    - Set existing properties of the *HttpCapabilitiesBase* object. In the previous example, the code sets the *Frames* property to *true*. This property is simply an accessor for the *IDictionary* object that is exposed by the *Capabilities* property. 
+    - Set existing properties of the *HttpCapabilitiesBase* object. In the previous example, the code sets the *Frames* property to *true*. This property is simply an accessor for the *IDictionary* object that is exposed by the *Capabilities* property.
 
         > [!NOTE]
         > Note This model applies to any property of *HttpBrowserCapabilities*, including control adapters.
@@ -1396,4 +1395,3 @@ Unless otherwise noted, the example companies, organizations, products, domain n
 Microsoft and Windows are either registered trademarks or trademarks of Microsoft Corporation in the United States and/or other countries.
 
 The names of actual companies and products mentioned herein may be the trademarks of their respective owners.
-

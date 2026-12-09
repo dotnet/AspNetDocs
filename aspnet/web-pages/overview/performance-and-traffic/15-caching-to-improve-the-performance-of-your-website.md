@@ -3,7 +3,6 @@ uid: web-pages/overview/performance-and-traffic/15-caching-to-improve-the-perfor
 title: "Caching Data in an ASP.NET Web Pages (Razor) Site for Better Performance | Microsoft Docs"
 author: Rick-Anderson
 description: "You can speed up your website by having it store - that is, cache - the results of data that ordinarily would take considerable time to retrieve or process a..."
-ms.author: wpickett
 ms.date: 02/14/2014
 ms.assetid: 961e525b-7700-469e-8a68-d7010b6fb68c
 msc.legacyurl: /web-pages/overview/performance-and-traffic/15-caching-to-improve-the-performance-of-your-website
@@ -14,22 +13,22 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article explains how to use a helper to cache information for faster performance in an ASP.NET Web Pages (Razor) website. You can speed up your website by having it store &#8212; that is, cache &#8212; the results of data that ordinarily would take considerable time to retrieve or process and that does not change often.
-> 
-> **What you'll learn:** 
-> 
+>
+> **What you'll learn:**
+>
 > - How to use caching to improve the responsiveness of your website.
-> 
+>
 > These are the ASP.NET features introduced in the article:
-> 
+>
 > - The `WebCache` helper.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 3
->   
-> 
+>
+>
 > This tutorial also works with ASP.NET Web Pages 2.
 
 Every time someone requests a page from your site, the web server has to do some work in order to fulfill the request. For some of your pages, the server might have to perform tasks that take a (comparatively) long time, such as retrieving data from a database. Even if these tasks don't take long in absolute terms, if your site experiences a lot of traffic, a whole series of individual requests that cause the web server to perform the complicated or slow task can add up to a lot of work. This can ultimately affect the performance of the site.
@@ -72,4 +71,3 @@ ASP.NET includes a `WebCache` helper that makes it easy to add caching to your s
 
 - [Displaying Data in a Chart](https://go.microsoft.com/fwlink/?LinkId=202895)
 - [WebCache API reference](https://msdn.microsoft.com/library/system.web.helpers.webcache(v=vs.99).aspx) (MSDN)
-

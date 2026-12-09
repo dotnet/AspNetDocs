@@ -3,7 +3,6 @@ uid: web-api/overview/odata-support-in-aspnet-web-api/odata-v4/using-a-singleton
 title: "Create a Singleton in OData v4 Using Web API 2.2 | Microsoft Docs"
 author: rick-anderson
 description: "This topic shows how to define a singleton in an OData endpoint in Web API 2.2."
-ms.author: tdykstra
 ms.date: 06/27/2014
 ms.assetid: 4064ab14-26ee-4d5c-ae58-1bdda525ad06
 msc.legacyurl: /web-api/overview/odata-support-in-aspnet-web-api/odata-v4/using-a-singleton-in-an-odata-endpoint-in-web-api-22
@@ -15,7 +14,7 @@ by Zoe Luo
 
 > Traditionally, an entity could only be accessed if it were encapsulated inside an entity set. But OData v4 provides two additional options, Singleton and Containment, both of which WebAPI 2.2 supports.
 
-This article shows how to define a singleton in an OData endpoint in Web API 2.2. For information on what a singleton is and how you can benefit from using it, see [Using a singleton to define your special entity](https://devblogs.microsoft.com/odata/tutorial-sample-use-singleton-to-define-your-special-entity/). To create an OData V4 endpoint in Web API, see [Create an OData v4 Endpoint Using ASP.NET Web API 2.2](create-an-odata-v4-endpoint.md). 
+This article shows how to define a singleton in an OData endpoint in Web API 2.2. For information on what a singleton is and how you can benefit from using it, see [Using a singleton to define your special entity](https://devblogs.microsoft.com/odata/tutorial-sample-use-singleton-to-define-your-special-entity/). To create an OData V4 endpoint in Web API, see [Create an OData v4 Endpoint Using ASP.NET Web API 2.2](create-an-odata-v4-endpoint.md).
 
 We'll create a singleton in your Web API project using the following data model:
 
@@ -60,7 +59,6 @@ For reference, method signatures for every action definition in the singleton co
 
 Basically, this is all you need to do on the service side. The [sample project](https://github.com/OData/ODataSamples/tree/master/WebApiCore/ODataSingletonSample/ODataSingletonSample) contains all of the code for the solution and the OData client that shows how to use the singleton. The client is built by following the steps in [Create an OData v4 Client App](create-an-odata-v4-client-app.md).
 
-. 
+.
 
 *Thanks to Leo Hu for the original content of this article.*
-

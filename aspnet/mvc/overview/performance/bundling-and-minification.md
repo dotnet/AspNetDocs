@@ -3,7 +3,6 @@ uid: mvc/overview/performance/bundling-and-minification
 title: "Bundling and Minification | Microsoft Docs"
 author: Rick-Anderson
 description: "Bundling and minification are two techniques you can use in ASP.NET 4.5 to improve request load time. Bundling and minification improves load time by reducin..."
-ms.author: tdykstra
 ms.date: 08/23/2012
 ms.assetid: 5894dc13-5d45-4dad-8096-136499120f1d
 msc.legacyurl: /mvc/overview/performance/bundling-and-minification
@@ -69,10 +68,10 @@ The bytes sent had a significant reduction with bundling as browsers are fairly 
 It's easy to debug your JavaScript in a development environment (where the [compilation Element](https://msdn.microsoft.com/library/s10awwz0.aspx) in the *Web.config* file is set to `debug="true"` ) because the JavaScript files are not bundled or minified. You can also debug a release build where your JavaScript files are bundled and minified. Using the IE F12 developer tools, you debug a JavaScript function included in a minified bundle using the following approach:
 
 1. Select the **Script** tab and then select the **Start debugging** button.
-2. Select the bundle containing the JavaScript function you want to debug using the assets button.  
+2. Select the bundle containing the JavaScript function you want to debug using the assets button.
     ![Screenshot that shows the I E F 12 developer tool's Script tab. The Search Script input box, a bundle, and a Java Script function are highlighted.](bundling-and-minification/_static/image4.png)
 3. Format the minified JavaScript by selecting the **Configuration button** ![Image that shows the Configuration button icon.](bundling-and-minification/_static/image5.png), and then selecting **Format JavaScript**.
-4. In the **Search Script** input box, select the name of the function you want to debug. In the following image, **AddAltToImg** was entered in the **Search Script** input box.  
+4. In the **Search Script** input box, select the name of the function you want to debug. In the following image, **AddAltToImg** was entered in the **Search Script** input box.
     ![Screenshot that shows the I E F 12 developer tool's Script tab. The Search Script input box with Add Alt To lmg entered in it is highlighted.](bundling-and-minification/_static/image6.png)
 
 For more information on debugging with the F12 developer tools, see the MSDN article [Using the F12 Developer Tools to Debug JavaScript Errors](https://msdn.microsoft.com/library/ie/gg699336(v=vs.85).aspx).
@@ -171,7 +170,7 @@ Explicitly adding each file to a bundle is generally the preferred over wildcard
 
 - Adding scripts by wildcard defaults to loading them in alphabetical order, which is typically not what you want. CSS and JavaScript files frequently need to be added in a specific (non-alphabetic) order. You can mitigate this risk by adding a custom [IBundleOrderer](https://msdn.microsoft.com/library/system.web.optimization.ibundleorderer(VS.110).aspx) implementation, but explicitly adding each file is less error prone. For example, you might add new assets to a folder in the future which might require you to modify your [IBundleOrderer](https://msdn.microsoft.com/library/system.web.optimization.ibundleorderer(VS.110).aspx) implementation.
 - View specific files added to a directory using wild card loading can be included in all views referencing that bundle. If the view specific script is added to a bundle, you may get a JavaScript error on other views that reference the bundle.
-- CSS files that import other files result in the imported files loaded twice. For example, the following code creates a bundle with most of the jQuery UI theme CSS files loaded twice. 
+- CSS files that import other files result in the imported files loaded twice. For example, the following code creates a bundle with most of the jQuery UI theme CSS files loaded twice.
 
     [!code-csharp[Main](bundling-and-minification/samples/sample12.cs)]
 
@@ -185,8 +184,8 @@ The following image shows the **Caching** tab of the Fiddler response pane:
 
 ![fiddler caching image](bundling-and-minification/_static/image8.png)
 
-The request   
-`http://localhost/MvcBM_time/bundles/AllMyScripts?v=r0sLDicvP58AIXN_mc3QdyVvVj5euZNzdsa2N1PKvb81`  
+The request
+`http://localhost/MvcBM_time/bundles/AllMyScripts?v=r0sLDicvP58AIXN_mc3QdyVvVj5euZNzdsa2N1PKvb81`
  is for the bundle **AllMyScripts** and contains a query string pair **v=r0sLDicvP58AIXN\\\_mc3QdyVvVj5euZNzdsa2N1PKvb81**. The query string **v** has a value token that is a unique identifier used for caching. As long as the bundle doesn't change, the ASP.NET application will request the **AllMyScripts** bundle using this token. If any file in the bundle changes, the ASP.NET optimization framework will generate a new token, guaranteeing that browser requests for the bundle will get the latest bundle.
 
 If you run the IE9 F12 developer tools and navigate to a previously loaded page, IE incorrectly shows conditional GET requests made to each bundle and the server returning HTTP 304. You can read why IE9 has problems determining if a conditional request was made in the blog entry [Using CDNs and Expires to Improve Web Site Performance](/archive/blogs/rickandy/using-cdns-and-expires-to-improve-web-site-performance).
@@ -196,7 +195,7 @@ If you run the IE9 F12 developer tools and navigate to a previously loaded page,
 The bundling and minification framework provides a mechanism to process intermediate languages such as [SCSS](http://sass-lang.com/), [Sass](http://sass-lang.com/), [LESS](http://www.dotlesscss.org/) or [Coffeescript](http://coffeescript.org/), and apply transforms such as minification to the resulting bundle. For example, to add [.less](http://www.dotlesscss.org/) files to your MVC 4 project:
 
 1. Create a folder for your LESS content. The following example uses the *Content\\MyLess* folder.
-2. Add the [.less](http://www.dotlesscss.org/) NuGet package **dotless** to your project.  
+2. Add the [.less](http://www.dotlesscss.org/) NuGet package **dotless** to your project.
     ![NuGet dotless install](bundling-and-minification/_static/image9.png)
 3. Add a class that implements the [IBundleTransform](https://msdn.microsoft.com/library/system.web.optimization.ibundletransform(VS.110).aspx) interface. For the .less transform, add the following code to your project.
 
@@ -238,4 +237,3 @@ The `System.Web.Optimization` namespace is implemented in *System.Web.Optimizati
 - Hao Kung
 - [Howard Dierking](https://twitter.com/#!/howard_dierking)
 - Diana LaRose
-

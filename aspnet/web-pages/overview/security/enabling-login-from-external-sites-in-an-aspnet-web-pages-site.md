@@ -3,7 +3,6 @@ uid: web-pages/overview/security/enabling-login-from-external-sites-in-an-aspnet
 title: "Logging In Using External Sites in an ASP.NET Web Pages (Razor) Site | Microsoft Docs"
 author: Rick-Anderson
 description: "This article explains how to log in to your ASP.NET Web Pages (Razor) site using Facebook, Google, Twitter, Yahoo, and other sites — that is, how to support..."
-ms.author: wpickett
 ms.date: 02/21/2014
 ms.assetid: ef852096-a5bf-47b3-9945-125cde065093
 msc.legacyurl: /web-pages/overview/security/enabling-login-from-external-sites-in-an-aspnet-web-pages-site
@@ -15,19 +14,19 @@ ms.custom: sfi-image-nochange
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article explains how to log in to your ASP.NET Web Pages (Razor) site using Facebook, Google, Twitter, Yahoo, and other sites — that is, how to support OAuth and OpenID in your site.
-> 
+>
 > What you'll learn:
-> 
+>
 > - How to enable login from other sites when you use the WebMatrix Starter Site template.
-> 
+>
 > This is the ASP.NET feature introduced in the article:
-> 
+>
 > - The `OAuthWebSecurity` helper.
->   
-> 
+>
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 2
 > - WebMatrix 3
 
@@ -58,14 +57,14 @@ This article provides separate instructions for the following tasks:
 ## Enabling Google Logins
 
 1. Create or open an ASP.NET Web Pages site that's based on the WebMatrix Starter Site template.
-2. Open the *\_AppStart.cshtml* page and uncomment the following line of code. 
+2. Open the *\_AppStart.cshtml* page and uncomment the following line of code.
 
     [!code-css[Main](enabling-login-from-external-sites-in-an-aspnet-web-pages-site/samples/sample1.css)]
 
 ### Testing Google login
 
 1. Run the *default.cshtml* page of your site and choose the **Log in** button.
-2. On the *Login* page, in the **Use another service to log in** section, choose either the **Google** or **Yahoo** submit button. This example uses the Google login. 
+2. On the *Login* page, in the **Use another service to log in** section, choose either the **Google** or **Yahoo** submit button. This example uses the Google login.
 
     The web page redirects the request to the Google login page.
 
@@ -84,7 +83,7 @@ This article provides separate instructions for the following tasks:
 1. Go to the [Facebook developers site](https://developers.facebook.com/apps) (log in if you're not already logged in).
 2. Choose the **Create New App** button, and then follow the prompts to name and create the new application.
 3. In the section **Select how your app will integrate with Facebook**, choose the **Website** section.
-4. Fill in the **Site URL** field with the URL of your site (for example, `http://www.example.com`). The **Domain** field is optional; you can use this to provide authentication for an entire domain (such as *example.com*). 
+4. Fill in the **Site URL** field with the URL of your site (for example, `http://www.example.com`). The **Domain** field is optional; you can use this to provide authentication for an entire domain (such as *example.com*).
 
     > [!NOTE]
     > If you are running a site on your local computer with a URL like `http://localhost:12345` (where the number is a local port number), you can add this value to the **Site URL** field for testing your site. However, any time the port number of your local site changes, you will need to update the **Site URL** field of your application.
@@ -96,7 +95,7 @@ This article provides separate instructions for the following tasks:
 Now you make changes to two pages in your website so that users will able to log into the site using their Facebook accounts.
 
 1. Create or open an ASP.NET Web Pages site that's based on the WebMatrix Starter Site template.
-2. Open the *\_AppStart.cshtml* page and uncomment the code for the Facebook OAuth provider. The uncommented code block looks like the following: 
+2. Open the *\_AppStart.cshtml* page and uncomment the code for the Facebook OAuth provider. The uncommented code block looks like the following:
 
     [!code-csharp[Main](enabling-login-from-external-sites-in-an-aspnet-web-pages-site/samples/sample2.cs)]
 3. Copy the **App ID** value from the Facebook application as the value of the `appId` parameter (inside the quotation marks).
@@ -106,17 +105,17 @@ Now you make changes to two pages in your website so that users will able to log
 ### Testing Facebook login
 
 1. Run the site's *default.cshtml* page and choose the **Login** button.
-2. On the *Login* page, in the **Use another service to log in** section, choose the **Facebook** icon. 
+2. On the *Login* page, in the **Use another service to log in** section, choose the **Facebook** icon.
 
     The web page redirects the request to the Facebook login page.
 
     ![oauth-2](enabling-login-from-external-sites-in-an-aspnet-web-pages-site/_static/image4.png)
-3. Log into a Facebook account. 
+3. Log into a Facebook account.
 
     The code uses the Facebook token to authenticate you and then returns to a page where you can associate your Facebook login with your site's login. Your user name or email address is filled into the **Email** field on the form.
 
     ![Screenshot shows the Register an Account page.](enabling-login-from-external-sites-in-an-aspnet-web-pages-site/_static/image5.png)
-4. Choose the **Associate** button. 
+4. Choose the **Associate** button.
 
     The browser returns to the home page and you are logged in.
 
@@ -126,7 +125,7 @@ Now you make changes to two pages in your website so that users will able to log
 1. Browse to the [Twitter developers site](https://dev.twitter.com/).
 2. Choose the **Create an App** link and then log into the site.
 3. On the **Create an Application** form, fill in the **Name** and **Description** fields.
-4. In the **WebSite** field, enter the URL of your site (for example, `http://www.example.com`). 
+4. In the **WebSite** field, enter the URL of your site (for example, `http://www.example.com`).
 
     > [!NOTE]
     > If you're testing your site locally (using a URL like `http://localhost:12345`), Twitter might not accept the URL. However, you might be able to use the local loopback IP address (for example `http://127.0.0.1:12345`). This simplifies the process of testing your application locally. However, every time the port number of your local site changes, you'll need to update the **WebSite** field of your application.
@@ -140,7 +139,7 @@ Now you make changes to two pages in your website so that users will able to log
 Now you make changes to two pages in your website so that users will be able to log into the site using their Twitter accounts.
 
 1. Create or open an ASP.NET Web Pages site that's based on the WebMatrix Starter Site template.
-2. Open the *\_AppStart.cshtml* page and uncomment the code for the Twitter OAuth provider. The uncommented code block looks like this: 
+2. Open the *\_AppStart.cshtml* page and uncomment the code for the Twitter OAuth provider. The uncommented code block looks like this:
 
     [!code-csharp[Main](enabling-login-from-external-sites-in-an-aspnet-web-pages-site/samples/sample3.cs)]
 3. Copy the **Consumer Key** value from the Twitter application as the value of the `consumerKey` parameter (inside the quotation marks).
@@ -150,7 +149,7 @@ Now you make changes to two pages in your website so that users will be able to 
 ### Testing Twitter login
 
 1. Run the *default.cshtml* page of your site and choose the **Login** button.
-2. On the *Login* page, in the **Use another service to log in** section, choose the **Twitter** icon. 
+2. On the *Login* page, in the **Use another service to log in** section, choose the **Twitter** icon.
 
     The web page redirects the request to a Twitter login page for the application you created.
 
@@ -159,7 +158,7 @@ Now you make changes to two pages in your website so that users will be able to 
 4. The code uses the Twitter token to authenticate the user and then returns you to a page where you can associate your login with your website account. Your name or email address is filled into the **Email** field on the form.
 
     ![Screenshot shows an account registration page.](enabling-login-from-external-sites-in-an-aspnet-web-pages-site/_static/image7.png)
-5. Choose the **Associate** button. 
+5. Choose the **Associate** button.
 
     The browser returns to the home page and you are logged in.
 
@@ -168,4 +167,3 @@ Now you make changes to two pages in your website so that users will be able to 
 
 - [Customizing Site-Wide Behavior](https://go.microsoft.com/fwlink/?LinkId=202906)
 - [Adding Security and Membership to an ASP.NET Web Pages Site](https://go.microsoft.com/fwlink/?LinkID=202904)
-

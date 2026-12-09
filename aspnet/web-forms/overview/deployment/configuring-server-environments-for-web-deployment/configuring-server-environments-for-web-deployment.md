@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/configuring-server-environments-for-web-deplo
 title: "Configuring Server Environments for Web Deployment | Microsoft Docs"
 author: jrjlee
 description: "This tutorial shows you how to set up server environments to support one-click, or automated, website deployment and publishing in various different scen..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: 0bf0959b-4ca8-45de-bd13-b15347543b5a
 msc.legacyurl: /web-forms/overview/deployment/configuring-server-environments-for-web-deployment/configuring-server-environments-for-web-deployment
@@ -14,9 +13,9 @@ msc.type: authoredcontent
 by [Jason Lee](https://github.com/jrjlee)
 
 > This tutorial will show you how to set up server environments to support one-click, or automated, website deployment and publishing in various different scenarios. The tutorial includes topics to walk you through completing various tasks, like configuring a web server to support specific approaches to deployment and setting up a Web Farm Framework (WFF) server farm, together with scenario-based overviews that provide higher-level end-to-end guidance.
-> 
+>
 > The tutorial uses the Fabrikam, Inc. deployment scenario described in [Enterprise Web Deployment: Scenario Overview](../deploying-web-applications-in-enterprise-scenarios/enterprise-web-deployment-scenario-overview.md) as a reference point for examples and network infrastructure.
-> 
+>
 > For an Italian translation of these tutorials, visit [http://www.lucamorelli.it](http://www.lucamorelli.it).
 
 This tutorial includes these topics:
@@ -58,4 +57,3 @@ This forms part of a series of five tutorials on enterprise-scale web deployment
 
 > [!div class="step-by-step"]
 > [Next](choosing-the-right-approach-to-web-deployment.md)
-

@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/security/authenticating-users-with-forms-auth
 title: "Authenticating Users with Forms Authentication (VB) | Microsoft Docs"
 author: rick-anderson
 description: "Learn how to use the [Authorize] attribute to password protect particular pages in your MVC application. You learn how to use the Web Site Administration Too... (VB)"
-ms.author: tdykstra
 ms.date: 01/27/2009
 ms.assetid: 4341f5b1-6fe5-44c5-8b8a-18fa84f80177
 msc.legacyurl: /mvc/overview/older-versions-1/security/authenticating-users-with-forms-authentication-vb
@@ -107,8 +106,8 @@ The ASP.NET SQL Server Setup Wizard enables you to select a SQL Server database 
 
 > [!NOTE]
 > If you don't want to use the ASP.NET SQL Server Setup Wizard, then you can find SQL scripts for adding the application services database objects in the following folder:
-> 
-> 
+>
+>
 > C:\Windows\Microsoft.NET\Framework\v2.0.50727
 
 After you create the necessary database objects, you need to modify the database connection used by your MVC application. Modify the ApplicationServices connection string in your web configuration (web.config) file so that it points to the production database. For example, the modified connection in Listing 3 points to a database named MyProductionDB (the original ApplicationServices connection string has been commented out).
@@ -144,4 +143,3 @@ In this tutorial, you learned how to use Forms authentication when building an A
 > [!div class="step-by-step"]
 > [Previous](preventing-javascript-injection-attacks-cs.md)
 > [Next](authenticating-users-with-windows-authentication-vb.md)
-

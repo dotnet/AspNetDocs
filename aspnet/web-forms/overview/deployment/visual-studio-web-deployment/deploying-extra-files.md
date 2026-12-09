@@ -1,9 +1,7 @@
 ---
 uid: web-forms/overview/deployment/visual-studio-web-deployment/deploying-extra-files
 title: "ASP.NET Web Deployment using Visual Studio: Deploying Extra Files | Microsoft Docs"
-author: tdykstra
 description: "This tutorial series shows you how to deploy, or publish, an ASP.NET web application to Azure App Service Web Apps or to a third-party hosting provider."
-ms.author: wpickett
 ms.date: 03/23/2015
 ms.assetid: 1cd91055-84bc-42c6-9d80-646f41429d4d
 msc.legacyurl: /web-forms/overview/deployment/visual-studio-web-deployment/deploying-extra-files
@@ -91,10 +89,8 @@ I would like to thank the following people who made significant contributions to
 - [Sayed Hashimi, Microsoft](https://devblogs.microsoft.com/visualstudio/author/hass0002/)(twitter: [@sayedihashimi](http://twitter.com/sayedihashimi))
 - [Scott Hanselman](http://www.hanselman.com/blog/) (twitter: [@shanselman](http://twitter.com/shanselman))
 - [Scott Hunter, Microsoft](/archive/blogs/scothu/) (twitter: [@coolcsh](http://twitter.com/coolcsh))
-- [Srđan Božović, Serbia](http://msforge.net/blogs/zmajcek/)
 - [Vishal Joshi, Microsoft](http://vishaljoshi.blogspot.com/) (twitter: [@vishalrjoshi](http://twitter.com/vishalrjoshi))
 
 > [!div class="step-by-step"]
 > [Previous](command-line-deployment.md)
 > [Next](troubleshooting.md)
-

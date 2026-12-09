@@ -3,7 +3,6 @@ uid: single-page-application/overview/introduction/other-libraries
 title: "Know a library other than Knockout? | Microsoft Docs"
 author: madskristensen
 description: "Know a library other than Knockout?"
-ms.author: tdykstra
 ms.date: 02/05/2013
 ms.assetid: a8367c6d-ef94-4dff-a010-5eff9e6eea96
 msc.legacyurl: /single-page-application/overview/introduction/other-libraries
@@ -28,7 +27,7 @@ To install a community-created template, visit one of the template pages listed 
 [BreezeJS](https://www.getbreezenow.com/) is an open source library for managing rich data in a JavaScript client. Breeze handles querying, caching, change tracking, validation, and more. Two templates feature Breeze:
 
 - The [Breeze/Knockout](../templates/breezeknockout-template.md) template extends the Knockout SPA template, showing how easily you can build a single-page application with Breeze for data management and KnockoutJS for data binding.
-- The [Breeze/Angular](../templates/breezeangular-template.md) template also extends the Knockout SPA template with Breeze, but using the [AngularJS](http://angularjs.org) library for data binding, dependency injection, and screen management.
+- The [Breeze/Angular](../templates/breezeangular-template.md) template also extends the Knockout SPA template with Breeze, but using the AngularJS library for data binding, dependency injection, and screen management.
 
 In addition, the [Hot Towel SPA template](../templates/hottowel-template.md) uses BreezeJS.
 
@@ -60,4 +59,3 @@ Here are the features provided by each SPA template:
 |        Durandal        |             |          |                |           |          | &#10003;  |
 |         Ember          |             |          |                |           | &#10003; |           |
 |        Knockout        |  &#10003;   |          |                | &#10003;  |          | &#10003;  |
-

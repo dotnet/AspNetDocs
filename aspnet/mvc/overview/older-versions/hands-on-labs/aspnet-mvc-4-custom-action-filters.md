@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/hands-on-labs/aspnet-mvc-4-custom-action-filter
 title: "ASP.NET MVC 4 Custom Action Filters | Microsoft Docs"
 author: rick-anderson
 description: "ASP.NET MVC provides Action Filters for executing filtering logic either before or after an action method is called. Action Filters are custom attributes tha..."
-ms.author: tdykstra
 ms.date: 02/18/2013
 ms.assetid: 969ab824-1b98-4552-81fe-b60ef5fc6887
 msc.legacyurl: /mvc/overview/older-versions/hands-on-labs/aspnet-mvc-4-custom-action-filters
@@ -82,12 +81,12 @@ The filter will extend **ActionFilterAttributeClass** and override **OnActionExe
 
 > [!NOTE]
 > ASP.NET MVC 4 also has default filters providers you can use without creating a custom filter. ASP.NET MVC 4 provides the following types of filters:
-> 
+>
 > - **Authorization** filter, which makes security decisions about whether to execute an action method, such as performing authentication or validating properties of the request.
 > - **Action** filter, which wraps the action method execution. This filter can perform additional processing, such as providing extra data to the action method, inspecting the return value, or canceling execution of the action method
 > - **Result** filter, which wraps execution of the ActionResult object. This filter can perform additional processing of the result, such as modifying the HTTP response.
 > - **Exception** filter, which executes if there is an unhandled exception thrown somewhere in action method, starting with the authorization filters and ending with the execution of the result. Exception filters can be used for tasks such as logging or displaying an error page.
-> 
+>
 > For more information about Filters Providers please visit this MSDN link: ([https://msdn.microsoft.com/library/dd410209.aspx](https://msdn.microsoft.com/library/dd410209.aspx)) .
 
 <a id="AboutLoggingFeature"></a>
@@ -118,12 +117,12 @@ In this task you will create a custom filter attribute class that will contain t
 
 > [!NOTE]
 > The **ActionFilterAttribute** is the base class for all the attribute filters. It provides the following methods to execute a specific logic after and before controller action's execution:
-> 
+>
 > - **OnActionExecuting**(ActionExecutingContext filterContext): Just before the action method is called.
 > - **OnActionExecuted**(ActionExecutedContext filterContext): After the action method is called and before the result is executed (before view render).
 > - **OnResultExecuting**(ResultExecutingContext filterContext): Just before the result is executed (before view render).
 > - **OnResultExecuted**(ResultExecutedContext filterContext): After the result is executed (after the view is rendered).
-> 
+>
 > By overriding any of these methods into a derived class, you can execute your own filtering code.
 
 1. Open the **Begin** solution located at **\Source\Ex01-LoggingActions\Begin** folder.
@@ -134,7 +133,7 @@ In this task you will create a custom filter attribute class that will contain t
 
       > [!NOTE]
       > One of the advantages of using NuGet is that you don't have to ship all the libraries in your project, reducing the project size. With NuGet Power Tools, by specifying the package versions in the Packages.config file, you will be able to download all the required libraries the first time you run the project. This is why you will have to run these steps after you open an existing solution from this lab.
-      > 
+      >
       > For more information, see this article: [https://docs.nuget.org/docs/workflows/using-nuget-without-committing-packages](https://docs.nuget.org/docs/workflows/using-nuget-without-committing-packages).
 2. Add a new C# class into the **Filters** folder and name it *CustomActionFilter.cs*. This folder will store all the custom filters.
 3. Open **CustomActionFilter.cs** and add a reference to **System.Web.Mvc** and **MvcMusicStore.Models** namespaces:
@@ -153,7 +152,7 @@ In this task you will create a custom filter attribute class that will contain t
 
     > [!NOTE]
     > **OnActionExecuting** method is using **Entity Framework** to add a new ActionLog register. It creates and fills a new entity instance with the context information from **filterContext**.
-    > 
+    >
     > You can read more about **ControllerContext** class at [msdn](https://msdn.microsoft.com/library/system.web.mvc.controllercontext.aspx).
 
 <a id="Ex1Task2"></a>
@@ -176,7 +175,7 @@ It is also possible to intercept a specific controller method.
 
    > [!NOTE]
    > When a filter is injected into a controller class, all its actions are also injected. If you would like to apply the filter only for a set of actions, you would have to inject **[CustomActionFilter]** to each one of them:
-   > 
+   >
    > [!code-csharp[Main](aspnet-mvc-4-custom-action-filters/samples/sample6.cs)]
 
 <a id="Ex1Task3"></a>
@@ -195,11 +194,11 @@ In this task, you will test that the logging filter is working. You will start t
 
    > [!NOTE]
    > By default, it will always show one item that is generated when retrieving the existing genres for the menu.
-   > 
+   >
    > For simplicity purposes we're cleaning up the **ActionLog** table each time the application runs so it will only show the logs of each particular task's verification.
-   > 
+   >
    > You might need to remove the following code from the **Session\_Start** method (in the **Global.asax** class), in order to save an historical log for all the actions executed within the Store Controller.
-   > 
+   >
    > [!code-csharp[Main](aspnet-mvc-4-custom-action-filters/samples/sample7.cs)]
 3. Click one of the **Genres** from the menu and perform some actions there, like browsing an available album.
 4. Browse to **/ActionLog** and if the log is empty press **F5** to refresh the page. Check that your visits were tracked:
@@ -238,7 +237,7 @@ In this task, you will create a new Custom Action Filter to inject into the Stor
 
         > [!NOTE]
         > One of the advantages of using NuGet is that you don't have to ship all the libraries in your project, reducing the project size. With NuGet Power Tools, by specifying the package versions in the Packages.config file, you will be able to download all the required libraries the first time you run the project. This is why you will have to run these steps after you open an existing solution from this lab.
-        > 
+        >
         > For more information, see this article: [https://docs.nuget.org/docs/workflows/using-nuget-without-committing-packages](https://docs.nuget.org/docs/workflows/using-nuget-without-committing-packages).
 2. Add a new C# class into the **Filters** folder and name it *MyNewCustomActionFilter.cs*
 3. Open **MyNewCustomActionFilter.cs** and add a reference to **System.Web.Mvc** and the **MvcMusicStore.Models** namespace:
@@ -578,4 +577,3 @@ With code snippets, you have all the code you need at your fingertips. The lab d
 ![Pick the relevant snippet from the list, by clicking on it](aspnet-mvc-4-custom-action-filters/_static/image42.png "Pick the relevant snippet from the list, by clicking on it")
 
 *Pick the relevant snippet from the list, by clicking on it*
-

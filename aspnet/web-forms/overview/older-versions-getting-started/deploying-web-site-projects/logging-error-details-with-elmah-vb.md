@@ -3,7 +3,6 @@ uid: web-forms/overview/older-versions-getting-started/deploying-web-site-projec
 title: "Logging Error Details with ELMAH (VB) | Microsoft Docs"
 author: rick-anderson
 description: "Error Logging Modules And Handlers (ELMAH) offers another approach to logging runtime errors in a production environment. ELMAH is a free, open source error... (VB)"
-ms.author: wpickett
 ms.date: 06/09/2009
 ms.assetid: a5f0439f-18b2-4c89-96ab-75b02c616f46
 msc.legacyurl: /web-forms/overview/older-versions-getting-started/deploying-web-site-projects/logging-error-details-with-elmah-vb
@@ -56,7 +55,7 @@ Next, open Visual Studio and add the assembly to your project by right-clicking 
 
 The `Elmah.dll` assembly includes the classes used by the ELMAH system. These classes fall into one of three categories:
 
-- **HTTP Modules** - an HTTP Module is a class that defines event handlers for `HttpApplication` events, such as the `Error` event. ELMAH includes multiple HTTP Modules, the three most germane ones being: 
+- **HTTP Modules** - an HTTP Module is a class that defines event handlers for `HttpApplication` events, such as the `Error` event. ELMAH includes multiple HTTP Modules, the three most germane ones being:
 
     - `ErrorLogModule` - logs unhandled exceptions to a log source.
     - `ErrorMailModule` - sends the details of an unhandled exception in an email message.
@@ -131,19 +130,19 @@ ELMAH doesn't affect what content is shown to the user when an unhandled excepti
 
 [![Screenshot that displays the error log from a web page.](logging-error-details-with-elmah-vb/_static/image6.png)](logging-error-details-with-elmah-vb/_static/image5.png)
 
-**Figure 3**: `Elmah.axd` Displays the Error Log from a Web Page  
+**Figure 3**: `Elmah.axd` Displays the Error Log from a Web Page
 ([Click to view full-size image](logging-error-details-with-elmah-vb/_static/image7.png))
 
 The error log in **Figure 3** contains six error entries. Each entry includes the HTTP status code (404 or 500, for these errors), the type, the description, the name of the logged on user when the error occurred, and the date and time. Clicking the Details link displays a page that includes the same error message shown in the Error Details Yellow Screen of Death (see **Figure 4**) along with the values of the server variables at the time of the error (see **Figure 5**). You can also view the raw XML in which the error details are saved, which includes additional information such as the values in the HTTP POST header.
 
 [![Screenshot that shows that you can view the error details Y S O D.](logging-error-details-with-elmah-vb/_static/image9.png)](logging-error-details-with-elmah-vb/_static/image8.png)
 
-**Figure 4**: View the Error Details YSOD  
+**Figure 4**: View the Error Details YSOD
 ([Click to view full-size image](logging-error-details-with-elmah-vb/_static/image10.png))
 
 [![Screenshot that shows how to explore the values of the server variables collection at the time of the error.](logging-error-details-with-elmah-vb/_static/image12.png)](logging-error-details-with-elmah-vb/_static/image11.png)
 
-**Figure 5**: Explore the Values of the Server Variables Collection at the Time of the Error  
+**Figure 5**: Explore the Values of the Server Variables Collection at the Time of the Error
 ([Click to view full-size image](logging-error-details-with-elmah-vb/_static/image13.png))
 
 Deploying ELMAH to the production website entails:
@@ -160,7 +159,7 @@ After deploying your site to production, visit the production website and genera
 
 [![Screenshot that shows how, by default, remote visitors can't view the error log web page.](logging-error-details-with-elmah-vb/_static/image15.png)](logging-error-details-with-elmah-vb/_static/image14.png)
 
-**Figure 6**: By Default, Remote Visitors Cannot View the Error Log Web Page  
+**Figure 6**: By Default, Remote Visitors Cannot View the Error Log Web Page
 ([Click to view full-size image](logging-error-details-with-elmah-vb/_static/image16.png))
 
 Recall that in the ELMAH configuration's `<security>` section we set the `allowRemoteAccess` attribute to 0, which prohibits remote users from viewing the error log. It's important to prohibit anonymous visitors from viewing the error log, as the error details might reveal security vulnerabilities or other sensitive information. If you decide to set this attribute to 1 and enable remote access to the error log then it is important to lock down the `elmah.axd` path so that only authorized visitors can access it. This can be achieved by adding a `<location>` element to the `Web.config` file.
@@ -176,7 +175,7 @@ The error log on the production environment can now be viewed by remote users; r
 
 [![Screenshot that shows that unauthorized users are automatically redirected to the login page.](logging-error-details-with-elmah-vb/_static/image18.png)](logging-error-details-with-elmah-vb/_static/image17.png)
 
-**Figure 7**: Unauthorized Users are Automatically Redirected to the Login Page  
+**Figure 7**: Unauthorized Users are Automatically Redirected to the Login Page
 ([Click to view full-size image](logging-error-details-with-elmah-vb/_static/image19.png))
 
 ### Programmatically Logging Errors
@@ -203,7 +202,7 @@ With the above settings in place, whenever a runtime error occurs ELMAH sends an
 
 [![Screenshot that shows how to configure ELMAH to send error details through email.](logging-error-details-with-elmah-vb/_static/image21.png)](logging-error-details-with-elmah-vb/_static/image20.png)
 
-**Figure 8**: You Can Configure ELMAH To Send Error Details Via Email  
+**Figure 8**: You Can Configure ELMAH To Send Error Details Via Email
 ([Click to view full-size image](logging-error-details-with-elmah-vb/_static/image22.png))
 
 ## Only Logging Errors Of Interest
@@ -242,4 +241,3 @@ For more information on the topics discussed in this tutorial, refer to the foll
 > [!div class="step-by-step"]
 > [Previous](logging-error-details-with-asp-net-health-monitoring-vb.md)
 > [Next](precompiling-your-website-vb.md)
-

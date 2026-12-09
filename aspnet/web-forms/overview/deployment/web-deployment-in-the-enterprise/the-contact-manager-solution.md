@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/web-deployment-in-the-enterprise/the-contact-
 title: "The Contact Manager Solution | Microsoft Docs"
 author: jrjlee
 description: "This series of tutorials uses a sample solution&#x2014;the Contact Manager solution&#x2014;to represent an enterprise-scale application with a realistic leve..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: 4d8c8d19-055b-4b70-9ee1-f748f0db3a01
 msc.legacyurl: /web-forms/overview/deployment/web-deployment-in-the-enterprise/the-contact-manager-solution
@@ -14,7 +13,7 @@ msc.type: authoredcontent
 by [Jason Lee](https://github.com/jrjlee)
 
 > This [series of tutorials](web-deployment-in-the-enterprise.md) uses a sample solution&#x2014;the Contact Manager solution&#x2014;to represent an enterprise-scale application with a realistic level of complexity. This topic introduces the Contact Manager solution, describes the key components of the solution, and identifies the challenges in deploying this kind of application to various destination platforms in an enterprise environment.
-> 
+>
 > As you work through the topics in these tutorials, you can use the Contact Manager solution as a reference implementation that demonstrates how you can meet specific challenges in enterprise deployment scenarios. The next topic, [Setting Up the Contact Manager Solution](setting-up-the-contact-manager-solution.md), describes how to download and run the solution on your developer workstation.
 
 ## Solution Overview
@@ -57,4 +56,3 @@ The next topic, [Setting Up the Contact Manager Solution](setting-up-the-contact
 > [!div class="step-by-step"]
 > [Previous](web-deployment-in-the-enterprise.md)
 > [Next](setting-up-the-contact-manager-solution.md)
-

@@ -2,7 +2,6 @@
 title: Adding a View to an MVC app
 author: Rick-Anderson
 description: Adding a view to an MVC app
-ms.author: tdykstra
 ms.date: 01/23/2019
 uid: mvc/overview/getting-started/introduction/adding-a-view
 ---
@@ -12,7 +11,7 @@ by [Rick Anderson](https://twitter.com/RickAndMSFT)
 
 [!INCLUDE [consider RP](~/includes/razor.md)]
 
-In this section you're going to modify the `HelloWorldController` class to use view template files to cleanly encapsulate the process of generating HTML responses to a client. 
+In this section you're going to modify the `HelloWorldController` class to use view template files to cleanly encapsulate the process of generating HTML responses to a client.
 
 You'll create a view template file using the [Razor view engine](../../../../web-pages/overview/getting-started/introducing-razor-syntax-c.md). Razor-based view templates have a *.cshtml* file extension, and provide an elegant way to create HTML output using C#. Razor minimizes the number of characters and keystrokes required when writing a view template, and enables a fast, fluid coding workflow.
 
@@ -23,17 +22,17 @@ Currently the `Index` method returns a string with a message that is hard-coded 
 The `Index` method above uses a view template to generate an HTML response to the browser. Controller methods (also known as [action methods](http://rachelappel.com/asp.net-mvc-actionresults-explained)), such as the `Index` method above, generally return an [ActionResult](https://msdn.microsoft.com/library/system.web.mvc.actionresult.aspx) (or a class derived from [ActionResult](https://msdn.microsoft.com/library/system.web.mvc.actionresult.aspx)), not primitive types like string.
 
 Right click the *Views\HelloWorld* folder and click **Add**, then click **MVC 5 View Page with Layout (Razor)**.
-  
-![Screenshot that shows the Solution Explorer window. The Hello World right click menu and Add submenu are open and M V C 5 View Page with Layout Razor is selected.](adding-a-view/_static/image1.png)   
-  
-In the **Specify Name for Item** dialog box, enter *Index*, and then click **OK**.  
-  
-![Screenshot that shows the Specify Name for item dialog. Index is in the Item name field.](adding-a-view/_static/image2.png)  
-  
-In the **Select a Layout Page** dialog, accept the default **\_Layout.cshtml** and click **OK**.  
-  
-![Screenshot that shows the Select a Layout Page. The Shared subfolder is open and Layout dot c s h t m l is selected.](adding-a-view/_static/image3.png)  
-  
+
+![Screenshot that shows the Solution Explorer window. The Hello World right click menu and Add submenu are open and M V C 5 View Page with Layout Razor is selected.](adding-a-view/_static/image1.png)
+
+In the **Specify Name for Item** dialog box, enter *Index*, and then click **OK**.
+
+![Screenshot that shows the Specify Name for item dialog. Index is in the Item name field.](adding-a-view/_static/image2.png)
+
+In the **Select a Layout Page** dialog, accept the default **\_Layout.cshtml** and click **OK**.
+
+![Screenshot that shows the Select a Layout Page. The Shared subfolder is open and Layout dot c s h t m l is selected.](adding-a-view/_static/image3.png)
+
 In the dialog above, the *Views\Shared* folder is selected in the left pane. If you had a custom layout file in another folder, you could select it. We'll talk about the layout file later in the tutorial
 
 The *MvcMovie\Views\HelloWorld\Index.cshtml* file is created.
@@ -115,14 +114,14 @@ Return to the *HelloWorldController.cs* file and change the `Welcome` method to 
 [!code-csharp[Main](adding-a-view/samples/sample8.cs)]
 
 Now the `ViewBag` object contains data that will be passed to the view automatically. Next, you need a Welcome view template! In the **Build** menu, select **Build Solution** (or Ctrl+Shift+B) to make sure the project is compiled. Right click the *Views\HelloWorld* folder and click **Add**, then click **MVC 5 View Page with Layout (Razor)**.
-  
-![Screenshot that shows the Solution Explorer window. The Hello World right click menu and Add submenu are open. M V C 5 View Page with Layout Razor is selected.](adding-a-view/_static/image10.png)   
-  
-In the **Specify Name for Item** dialog box, enter *Welcome*, and then click **OK**.   
-  
-In the **Select a Layout Page** dialog, accept the default **\_Layout.cshtml** and click **OK**.  
-  
-![Screenshot that shows the Select a Layout Page. The subfolder labeled Shared is open and Layout dot c s h t m l is selected.](adding-a-view/_static/image11.png)   
+
+![Screenshot that shows the Solution Explorer window. The Hello World right click menu and Add submenu are open. M V C 5 View Page with Layout Razor is selected.](adding-a-view/_static/image10.png)
+
+In the **Specify Name for Item** dialog box, enter *Welcome*, and then click **OK**.
+
+In the **Select a Layout Page** dialog, accept the default **\_Layout.cshtml** and click **OK**.
+
+![Screenshot that shows the Select a Layout Page. The subfolder labeled Shared is open and Layout dot c s h t m l is selected.](adding-a-view/_static/image11.png)
 
 The *MvcMovie\Views\HelloWorld\Welcome.cshtml* file is created.
 
@@ -138,11 +137,10 @@ Now data is taken from the URL and passed to the controller using the [model bin
 
 ![Screenshot that shows the M V C Movie Welcome page.](adding-a-view/_static/image12.png)
 
-In the sample above, we used a `ViewBag` object to pass data from the controller to a view. Later in the tutorial, we will use a view model to pass data from a controller to a view. The view model approach to passing data is generally much preferred over the view bag approach. See the blog entry [Dynamic V Strongly Typed Views](/archive/blogs/rickandy/dynamic-v-strongly-typed-views) for more information. 
+In the sample above, we used a `ViewBag` object to pass data from the controller to a view. Later in the tutorial, we will use a view model to pass data from a controller to a view. The view model approach to passing data is generally much preferred over the view bag approach. See the blog entry [Dynamic V Strongly Typed Views](/archive/blogs/rickandy/dynamic-v-strongly-typed-views) for more information.
 
 Well, that was a kind of an &quot;M&quot; for model, but not the database kind. Let's take what we've learned and create a database of movies.
 
 > [!div class="step-by-step"]
 > [Previous](adding-a-controller.md)
 > [Next](adding-a-model.md)
-

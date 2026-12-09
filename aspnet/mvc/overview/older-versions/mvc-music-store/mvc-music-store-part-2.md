@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/mvc-music-store/mvc-music-store-part-2
 title: "Part 2: Controllers | Microsoft Docs"
 author: jongalloway
 description: "This tutorial series details all of the steps taken to build the ASP.NET MVC Music Store sample application. Part 2 covers Controllers."
-ms.author: tdykstra
 ms.date: 04/21/2011
 ms.assetid: 998ce4e1-9d72-435b-8f1c-399a10ae4360
 msc.legacyurl: /mvc/overview/older-versions/mvc-music-store/mvc-music-store-part-2
@@ -13,10 +12,10 @@ msc.type: authoredcontent
 
 by [Jon Galloway](https://github.com/jongalloway)
 
-> The MVC Music Store is a tutorial application that introduces and explains step-by-step how to use ASP.NET MVC and Visual Studio for web development.  
->   
-> The MVC Music Store is a lightweight sample store implementation which sells music albums online, and implements basic site administration, user sign-in, and shopping cart functionality.  
->   
+> The MVC Music Store is a tutorial application that introduces and explains step-by-step how to use ASP.NET MVC and Visual Studio for web development.
+>
+> The MVC Music Store is a lightweight sample store implementation which sells music albums online, and implements basic site administration, user sign-in, and shopping cart functionality.
+>
 > This tutorial series details all of the steps taken to build the ASP.NET MVC Music Store sample application. Part 2 covers Controllers.
 
 With traditional web frameworks, incoming URLs are typically mapped to files on disk. For example: a request for a URL like "/Products.aspx" or "/Products.php" might be processed by a "Products.aspx" or "Products.php" file.
@@ -133,4 +132,3 @@ Let's recap what we've done so far:
 > [!div class="step-by-step"]
 > [Previous](mvc-music-store-part-1.md)
 > [Next](mvc-music-store-part-3.md)
-

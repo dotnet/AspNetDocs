@@ -3,7 +3,6 @@ uid: mvc/overview/getting-started/introduction/examining-the-details-and-delete-
 title: "Examining the MVC Details and Delete Methods | Microsoft Docs"
 author: Rick-Anderson
 description: "In this tutorial, you'll examine the automatically generated Details and Delete methods."
-ms.author: tdykstra
 ms.date: 03/26/2015
 ms.assetid: f1d2a916-626c-4a54-8df4-77e6b9fff355
 msc.legacyurl: /mvc/overview/getting-started/introduction/examining-the-details-and-delete-methods
@@ -59,9 +58,8 @@ After you have built and tested a web application, the next step is to make it a
 
 Feedback is welcome.
 
-— [Rick Anderson](/archive/blogs/rickAndy/) twitter: [@RickAndMSFT](https://twitter.com/RickAndMSFT)  
+— [Rick Anderson](/archive/blogs/rickAndy/) twitter: [@RickAndMSFT](https://twitter.com/RickAndMSFT)
 — [Scott Hanselman](http://www.hanselman.com/blog/) twitter: [@shanselman](https://twitter.com/shanselman)
 
 > [!div class="step-by-step"]
 > [Previous](adding-validation.md)
-

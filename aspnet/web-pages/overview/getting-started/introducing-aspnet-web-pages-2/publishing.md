@@ -3,7 +3,6 @@ uid: web-pages/overview/getting-started/introducing-aspnet-web-pages-2/publishin
 title: Introducing ASP.NET Web Pages - Publishing a Site by Using WebMatrix | Microsoft Docs
 author: Rick-Anderson
 description: This tutorial is the final installment in the tutorial set that introduces ASP.NET Web Pages and Microsoft WebMatrix. It discusses how to publish your site t...
-ms.author: wpickett
 ms.date: 05/28/2015
 ms.assetid: 7e85c70e-1a88-4408-8b3d-29611c7713ed
 msc.legacyurl: /web-pages/overview/getting-started/introducing-aspnet-web-pages-2/publishing
@@ -15,9 +14,9 @@ ms.custom: sfi-image-nochange
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This tutorial is the final installment in the tutorial set that introduces ASP.NET Web Pages and Microsoft WebMatrix. It discusses how to publish your site to the Internet so that others can work with it. It assumes you have completed the series through [Creating a Consistent Look for ASP.NET Web Pages Sites](https://go.microsoft.com/fwlink/?LinkId=251585).
-> 
+>
 > You'll learn how to publish your site using:
-> 
+>
 > - Microsoft Azure
 > - Web Hosting Company
 
@@ -35,8 +34,8 @@ In this tutorial, we'll give you an overview of how to publish. It's not practic
 This tutorial contains four sections:
 
 1. [Setting up the default page](#defaultpage)
-2. Publishing (choose one of the following)  
- a. [Publishing Your Site to Microsoft Azure](#azure)  
+2. Publishing (choose one of the following)
+ a. [Publishing Your Site to Microsoft Azure](#azure)
  b. [Publishing Your Site to a Web Hosting Company](#host)
 3. [Updating the Live Site: Republishing](#update)
 
@@ -184,22 +183,22 @@ Click the **Publish** button in the ribbon. WebMatrix determines what's changed 
 
 ![Screenshot of the Publish Preview dialog box showing the updated files in the changed files list and a message about overwriting remote databases.](publishing/_static/image22.png)
 
-> [!IMPORTANT] 
-> 
+> [!IMPORTANT]
+>
 > By default, WebMatrix publishes your database (*.sdf* file) only the first time you publish the site. Once your site is published and people are interacting with the website, the database on the live site typically has the site's real data. You have to be very careful not to overwrite the live database with the *.sdf* file that's on your computer, which usually contains only test data. That's why you see the warning **Publishing will overwrite any remote databases**, and why the check box for *WebPagesMovies.sdf* is cleared by default.
 
 Click **Continue**. WebMatrix publishes the changed files and shows you a success message, like it did the first time you published.
 
 Go to the live site (you can click the link in the success message if it's still showing) and verify that your change has been published.
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **Editing Files Remotely**
-> 
+>
 > As an alternative to changing your site and then republishing, you can edit remote files directly in WebMatrix. In this scenario, you open a file that's on the service provider, and WebMatrix downloads a copy of it for you to edit. Every time you save the file, WebMatrix sends the changes to the site.
-> 
+>
 > Remote editing is an easy way to make changes to your live site. However, the changes you make this way aren't synchronized with the files in your local site. To synchronize the local files with the remote site, you can download the remote files. This process works much like publishing, except in reverse.
-> 
+>
 > We won't describe more about the remote-editing and remote-download facilities of WebMatrix here. They're quite useful if multiple people have to work on the same site on different computers. For more information, see [Publish and Edit a Remote Site with WebMatrix 2 Beta](https://go.microsoft.com/fwlink/?LinkId=251591).
 
 ## Additional Resources
@@ -208,4 +207,3 @@ Go to the live site (you can click the link in the success message if it's still
 
 > [!div class="step-by-step"]
 > [Previous](layouts.md)
-

@@ -3,7 +3,6 @@ uid: web-forms/overview/getting-started/getting-started-with-aspnet-45-web-forms
 title: "Shopping Cart | Microsoft Docs"
 author: Erikre
 description: "This tutorial series will teach the basics of building an ASP.NET Web Forms application using ASP.NET 4.5 and Microsoft Visual Studio Express 2013 for We..."
-ms.author: wpickett
 ms.date: 09/08/2014
 ms.assetid: 6898c601-6c31-432f-8388-e6843f8a17cb
 msc.legacyurl: /web-forms/overview/getting-started/getting-started-with-aspnet-45-web-forms/shopping-cart
@@ -39,24 +38,24 @@ This tutorial describes the business logic required to add a shopping cart to th
 
 Earlier in this tutorial series, you added pages and code to view product data from a database. In this tutorial, you'll create a shopping cart to manage the products that users are interested in buying. Users will be able to browse and add items to the shopping cart even if they are not registered or logged in. To manage shopping cart access, you will assign users a unique `ID` using a globally unique identifier (GUID) when the user accesses the shopping cart for the first time. You'll store this `ID` using the ASP.NET Session state.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > The ASP.NET Session state is a convenient place to store user-specific information which will expire after the user leaves the site. While misuse of session state can have performance implications on larger sites, light use of session state works well for demonstration purposes. The Wingtip Toys sample project shows how to use session state without an external provider, where session state is stored in-process on the web server hosting the site. For larger sites that provide multiple instances of an application or for sites that run multiple instances of an application on different servers, consider using **Windows Azure Cache Service**. This Cache Service provides a distributed caching service that is external to the web site and solves the problem of using in-process session state. For more information see, [How to Use ASP.NET Session State with Windows Azure Web Sites](/azure/redis/aspnet-session-state-provider).
 
 ### Add CartItem as a Model Class
 
 Earlier in this tutorial series, you defined the schema for the category and product data by creating the `Category` and `Product` classes in the *Models* folder. Now, add a new class to define the schema for the shopping cart. Later in this tutorial, you will add a class to handle data access to the `CartItem` table. This class will provide the business logic to add, remove, and update items in the shopping cart.
 
-1. Right-click the *Models* folder and select **Add** -&gt; **New Item**. 
+1. Right-click the *Models* folder and select **Add** -&gt; **New Item**.
 
     ![Shopping Cart - New Item](shopping-cart/_static/image1.png)
-2. The **Add New Item** dialog box is displayed. Select **Code**, and then select **Class**. 
+2. The **Add New Item** dialog box is displayed. Select **Code**, and then select **Class**.
 
     ![Shopping Cart - Add New Item Dialog](shopping-cart/_static/image2.png)
 3. Name this new class *CartItem.cs*.
-4. Click **Add**.  
+4. Click **Add**.
    The new class file is displayed in the editor.
-5. Replace the default code with the following code:   
+5. Replace the default code with the following code:
 
     [!code-csharp[Main](shopping-cart/samples/sample1.cs)]
 
@@ -69,7 +68,7 @@ The `CartId` property specifies the `ID` of the user that is associated with the
 In addition to adding the `CartItem` class, you will need to update the database context class that manages the entity classes and that provides data access to the database. To do this, you will add the newly created `CartItem` model class to the `ProductContext` class.
 
 1. In **Solution Explorer**, find and open the *ProductContext.cs* file in the *Models* folder.
-2. Add the highlighted code to the *ProductContext.cs* file as follows:  
+2. Add the highlighted code to the *ProductContext.cs* file as follows:
 
     [!code-csharp[Main](shopping-cart/samples/sample2.cs?highlight=14)]
 
@@ -103,7 +102,7 @@ The `ShoppingCart` class will be added to a separate folder in the application s
 1. In **Solution Explorer**, right-click the **WingtipToys**project and select **Add**-&gt;**New Folder**. Name the new folder *Logic*.
 2. Right-click the *Logic* folder and then select **Add** -&gt; **New Item**.
 3. Add a new class file named *ShoppingCartActions.cs*.
-4. Replace the default code with the following code:   
+4. Replace the default code with the following code:
 
     [!code-csharp[Main](shopping-cart/samples/sample3.cs)]
 
@@ -117,19 +116,19 @@ The `GetCartItems` method returns a list of shopping cart items for the user. La
 
 As mentioned earlier, you will create a processing page named *AddToCart.aspx* that will be used to add new products to the shopping cart of the user. This page will call the `AddToCart` method in the `ShoppingCart` class that you just created. The *AddToCart.aspx* page will expect that a product `ID` is passed to it. This product `ID` will be used when calling the `AddToCart` method in the `ShoppingCart` class.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > You will be modifying the code-behind (*AddToCart.aspx.cs*) for this page, not the page UI (*AddToCart.aspx*).
 
 #### To create the Add-To-Cart functionality:
 
-1. In **Solution Explorer**, right-click the **WingtipToys**project, click **Add** -&gt; **New Item**.  
+1. In **Solution Explorer**, right-click the **WingtipToys**project, click **Add** -&gt; **New Item**.
    The **Add New Item** dialog box is displayed.
-2. Add a standard new page (Web Form) to the application named *AddToCart.aspx*. 
+2. Add a standard new page (Web Form) to the application named *AddToCart.aspx*.
 
     ![Shopping Cart - Add Web Form](shopping-cart/_static/image4.png)
 3. In **Solution Explorer**, right-click the *AddToCart.aspx* page and then click **View Code**. The *AddToCart.aspx.cs* code-behind file is opened in the editor.
-4. Replace the existing code in the *AddToCart.aspx.cs* code-behind with the following:   
+4. Replace the existing code in the *AddToCart.aspx.cs* code-behind with the following:
 
     [!code-csharp[Main](shopping-cart/samples/sample4.cs)]
 
@@ -141,11 +140,11 @@ As previously mentioned, a user `ID` is used to identify the products that are a
 
 The *ShoppingCart.aspx* page will display the products that the user has added to their shopping cart. It will also provide the ability to add, remove and update items in the shopping cart.
 
-1. In **Solution Explorer**, right-click **WingtipToys**, click **Add** -&gt; **New Item**.  
+1. In **Solution Explorer**, right-click **WingtipToys**, click **Add** -&gt; **New Item**.
    The **Add New Item** dialog box is displayed.
 2. Add a new page (Web Form) that includes a master page by selecting **Web Form using Master Page**. Name the new page *ShoppingCart.aspx*.
 3. Select **Site.Master** to attach the master page to the newly created *.aspx* page.
-4. In the *ShoppingCart.aspx* page, replace the existing markup with the following markup:   
+4. In the *ShoppingCart.aspx* page, replace the existing markup with the following markup:
 
     [!code-aspx[Main](shopping-cart/samples/sample5.aspx)]
 
@@ -156,7 +155,7 @@ The *ShoppingCart.aspx* page includes a **GridView** control named `CartList`. T
 Next, you add code to the *ShoppingCart.aspx.cs* code-behind to retrieve and populate the Shopping Cart UI.
 
 1. In **Solution Explorer**, right-click the *ShoppingCart.aspx* page and then click **View Code**. The *ShoppingCart.aspx.cs* code-behind file is opened in the editor.
-2. Replace the existing code with the following:  
+2. Replace the existing code with the following:
 
     [!code-csharp[Main](shopping-cart/samples/sample6.cs)]
 
@@ -169,7 +168,7 @@ When either the *ProductList.aspx* or the *ProductDetails.aspx* page is displaye
 Now, you'll add an **Add to Cart** link to both the *ProductList.aspx* page and the *ProductDetails.aspx* page. This link will include the product `ID` that is retrieved from the database.
 
 1. In **Solution Explorer**, find and open the page named *ProductList.aspx*.
-2. Add the markup highlighted in yellow to the *ProductList.aspx* page so that the entire page appears as follows:  
+2. Add the markup highlighted in yellow to the *ProductList.aspx* page so that the entire page appears as follows:
 
     [!code-aspx[Main](shopping-cart/samples/sample7.aspx?highlight=50-54)]
 
@@ -177,18 +176,18 @@ Now, you'll add an **Add to Cart** link to both the *ProductList.aspx* page and 
 
 Run the application to see how you add products to the shopping cart.
 
-1. Press **F5** to run the application.  
+1. Press **F5** to run the application.
  After the project recreates the database, the browser will open and show the *Default.aspx* page.
-2. Select **Cars** from the category navigation menu.  
- The *ProductList.aspx* page is displayed showing only products included in the "Cars" category. 
+2. Select **Cars** from the category navigation menu.
+ The *ProductList.aspx* page is displayed showing only products included in the "Cars" category.
 
     ![Shopping Cart - Cars](shopping-cart/_static/image5.png)
-3. Click the **Add to Cart** link next to the first product listed (the convertible car).   
- The *ShoppingCart.aspx* page is displayed, showing the selection in your shopping cart. 
+3. Click the **Add to Cart** link next to the first product listed (the convertible car).
+ The *ShoppingCart.aspx* page is displayed, showing the selection in your shopping cart.
 
     ![Shopping Cart - Cart](shopping-cart/_static/image6.png)
 4. View additional products by selecting **Planes** from the category navigation menu.
-5. Click the **Add to Cart** link next to the first product listed.  
+5. Click the **Add to Cart** link next to the first product listed.
  The *ShoppingCart.aspx* page is displayed with the additional item.
 6. Close the browser.
 
@@ -197,14 +196,14 @@ Run the application to see how you add products to the shopping cart.
 In addition to adding products to the shopping cart, you will add a `GetTotal` method to the `ShoppingCart` class and display the total order amount in the shopping cart page.
 
 1. In **Solution Explorer**, open the *ShoppingCartActions.cs* file in the *Logic* folder.
-2. Add the following `GetTotal` method highlighted in yellow to the `ShoppingCart` class, so that the class appears as follows:   
+2. Add the following `GetTotal` method highlighted in yellow to the `ShoppingCart` class, so that the class appears as follows:
 
     [!code-csharp[Main](shopping-cart/samples/sample8.cs?highlight=85-97)]
 
 First, the `GetTotal` method gets the ID of the shopping cart for the user. Then the method gets the cart total by multiplying the product price by the product quantity for each product listed in the cart.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > The above code uses the nullable type "`int?`". Nullable types can represent all the values of an underlying type, and also as a null value. For more information see, [Using Nullable Types](https://msdn.microsoft.com/library/2cf62fcy(v=vs.110).aspx).
 
 ### Modify the Shopping Cart Display
@@ -212,7 +211,7 @@ First, the `GetTotal` method gets the ID of the shopping cart for the user. Then
 Next you'll modify the code for the *ShoppingCart.aspx* page to call the `GetTotal` method and display that total on the *ShoppingCart.aspx* page when the page loads.
 
 1. In **Solution Explorer**, right-click the *ShoppingCart.aspx* page and select **View Code**.
-2. In the *ShoppingCart.aspx.cs* file, update the `Page_Load` handler by adding the following code highlighted in yellow:   
+2. In the *ShoppingCart.aspx.cs* file, update the `Page_Load` handler by adding the following code highlighted in yellow:
 
     [!code-csharp[Main](shopping-cart/samples/sample9.cs?highlight=16-31)]
 
@@ -222,15 +221,15 @@ When the *ShoppingCart.aspx* page loads, it loads the shopping cart object and t
 
 Run the application now to see how you can not only add a product to the shopping cart, but you can see the shopping cart total.
 
-1. Press **F5** to run the application.  
+1. Press **F5** to run the application.
  The browser will open and show the *Default.aspx* page.
 2. Select **Cars** from the category navigation menu.
-3. Click the **Add To Cart** link next to the first product.   
- The *ShoppingCart.aspx* page is displayed with the order total. 
+3. Click the **Add To Cart** link next to the first product.
+ The *ShoppingCart.aspx* page is displayed with the order total.
 
     ![Shopping Cart - Cart Total](shopping-cart/_static/image7.png)
 4. Add some other products (for example, a plane) to the cart.
-5. The *ShoppingCart.aspx* page is displayed with an updated total for all the products you've added. 
+5. The *ShoppingCart.aspx* page is displayed with an updated total for all the products you've added.
 
     ![Shopping Cart - Multiple Products](shopping-cart/_static/image8.png)
 6. Stop the running app by closing the browser window.
@@ -240,7 +239,7 @@ Run the application now to see how you can not only add a product to the shoppin
 To allow the users to modify the shopping cart, you'll add an **Update** button and a **Checkout** button to the shopping cart page. The **Checkout** button is not used until later in this tutorial series.
 
 1. In **Solution Explorer**, open the *ShoppingCart.aspx* page in the root of the web application project.
-2. To add the **Update** button and the **Checkout** button to the *ShoppingCart.aspx* page, add the markup highlighted in yellow to the existing markup, as shown in the following code:   
+2. To add the **Update** button and the **Checkout** button to the *ShoppingCart.aspx* page, add the markup highlighted in yellow to the existing markup, as shown in the following code:
 
     [!code-aspx[Main](shopping-cart/samples/sample10.aspx?highlight=36-45)]
 
@@ -249,7 +248,7 @@ When the user clicks the **Update** button, the `UpdateBtn_Click` event handler 
 Next, you can update the code contained in the *ShoppingCart.aspx.cs* file to loop through the cart items and call the `RemoveItem` and `UpdateItem` methods.
 
 1. In **Solution Explorer**, open the *ShoppingCart.aspx.cs* file in the root of the web application project.
-2. Add the following code sections highlighted in yellow to the *ShoppingCart.aspx.cs* file:   
+2. Add the following code sections highlighted in yellow to the *ShoppingCart.aspx.cs* file:
 
     [!code-csharp[Main](shopping-cart/samples/sample11.cs?highlight=9-11,33,44-89)]
 
@@ -260,7 +259,7 @@ When the user clicks the **Update** button on the *ShoppingCart.aspx* page, the 
 On the *ShoppingCart.aspx* page, you can see controls have been added for updating the quantity of an item and removing an item. Now, add the code that will make these controls work.
 
 1. In **Solution Explorer**, open the *ShoppingCartActions.cs* file in the *Logic* folder.
-2. Add the following code highlighted in yellow to the *ShoppingCartActions.cs* class file:   
+2. Add the following code highlighted in yellow to the *ShoppingCartActions.cs* class file:
 
     [!code-csharp[Main](shopping-cart/samples/sample12.cs?highlight=99-213)]
 
@@ -275,10 +274,10 @@ In the next tutorial, you will use the `EmptyCart` method to clear the shopping 
 To allow the user to view the total number of items in the shopping cart, you will add a counter to the *Site.Master* page. This counter will also act as a link to the shopping cart.
 
 1. In **Solution Explorer**, open the *Site.Master* page.
-2. Modify the markup by adding the shopping cart counter link as shown in yellow to the navigation section so it appears as follows:  
+2. Modify the markup by adding the shopping cart counter link as shown in yellow to the navigation section so it appears as follows:
 
     [!code-html[Main](shopping-cart/samples/sample13.html?highlight=6)]
-3. Next, update the code-behind of the *Site.Master.cs* file by adding the code highlighted in yellow as follows:  
+3. Next, update the code-behind of the *Site.Master.cs* file by adding the code highlighted in yellow as follows:
 
     [!code-csharp[Main](shopping-cart/samples/sample14.cs?highlight=11,77-84)]
 
@@ -288,15 +287,15 @@ Before the page is rendered as HTML, the `Page_PreRender` event is raised. In th
 
 You can run the application now to see how you can add, delete, and update items in the shopping cart. The shopping cart total will reflect the total cost of all items in the shopping cart.
 
-1. Press **F5** to run the application.  
+1. Press **F5** to run the application.
  The browser opens and shows the *Default.aspx* page.
 2. Select **Cars** from the category navigation menu.
-3. Click the **Add To Cart** link next to the first product.   
+3. Click the **Add To Cart** link next to the first product.
  The *ShoppingCart.aspx* page is displayed with the order total.
 4. Select **Planes** from the category navigation menu.
 5. Click the **Add To Cart** link next to the first product.
 6. Set the quantity of the first item in the shopping cart to 3 and select the **Remove Item** check box of the second item.<a id="a"></a>
-7. Click the **Update** button to update the shopping cart page and display the new order total. 
+7. Click the **Update** button to update the shopping cart page and display the new order total.
 
     ![Shopping Cart - Cart Update](shopping-cart/_static/image9.png)
 
@@ -315,4 +314,3 @@ In order to understand how the described functionality works in a real business 
 > [!div class="step-by-step"]
 > [Previous](display_data_items_and_details.md)
 > [Next](checkout-and-payment-with-paypal.md)
-

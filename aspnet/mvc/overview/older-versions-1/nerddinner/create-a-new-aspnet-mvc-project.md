@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/nerddinner/create-a-new-aspnet-mvc-project
 title: "Create a New ASP.NET MVC Project | Microsoft Docs"
 author: rick-anderson
 description: "Step 1 shows you how to put the basic NerdDinner application structure in place."
-ms.author: tdykstra
 ms.date: 07/27/2010
 ms.assetid: 7e0e9928-8fdc-4b74-9882-55fac0976628
 msc.legacyurl: /mvc/overview/older-versions-1/nerddinner/create-a-new-aspnet-mvc-project
@@ -17,9 +16,9 @@ by [Microsoft](https://github.com/microsoft)
 [Download PDF](http://aspnetmvcbook.s3.amazonaws.com/aspnetmvc-nerdinner_v1.pdf)
 
 > This is step 1 of a free ["NerdDinner" application tutorial](introducing-the-nerddinner-tutorial.md) that walks-through how to build a small, but complete, web application using ASP.NET MVC 1.
-> 
+>
 > Step 1 shows you how to put the basic NerdDinner application structure in place.
-> 
+>
 > If you are using ASP.NET MVC 3, we recommend you follow the [Getting Started With MVC 3](../../older-versions/getting-started-with-aspnet-mvc3/cs/intro-to-aspnet-mvc-3.md) or [MVC Music Store](../../older-versions/mvc-music-store/mvc-music-store-part-1.md) tutorials.
 
 ## NerdDinner Step 1: File-&gt;New Project
@@ -130,4 +129,3 @@ We've now got a basic application structure in place. Let's now [create a databa
 > [!div class="step-by-step"]
 > [Previous](introducing-the-nerddinner-tutorial.md)
 > [Next](create-a-database.md)
-

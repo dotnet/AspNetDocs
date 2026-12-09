@@ -3,7 +3,6 @@ uid: mvc/overview/releases/whats-new-in-aspnet-mvc-52
 title: "What’s New in ASP.NET MVC 5.2 | Microsoft Docs"
 author: rick-anderson
 description: "These notes cover what's new in ASP.NET MVC 5.2, including software requirements, new features, known issues, and breaking changes."
-ms.author: tdykstra
 ms.date: 12/25/2014
 ms.assetid: 97972587-2720-48b4-b158-f35f2e855fbf
 msc.legacyurl: /mvc/overview/releases/whats-new-in-aspnet-mvc-52
@@ -11,19 +10,14 @@ msc.type: authoredcontent
 ---
 # What’s New in ASP.NET MVC 5.2
 
-by [Microsoft](https://github.com/microsoft)
-
-This topic describes what's new for ASP.NET MVC 5.2, [Microsoft.AspNet.MVC 5.2.2]() and [ASP.NET MVC 5.2.3 Beta]()
+This article describes what's new for ASP.NET MVC 5.2, Microsoft.AspNet.MVC 5.2.2, and ASP.NET MVC 5.2.3 Beta.
 
 - [Software Requirements](#softRequire)
 - [Download](#download)
 - [Documentation](#documentation)
 - [New Features in ASP.NET MVC 5.2](#new-features)
-
-    - [Attribute routing improvements](#attributerouting)
+  - [Attribute routing improvements](#attributerouting)
 - [Known Issues and Breaking Changes](#knownbreakingchanges)
-- [Bug Fixes]()
-- [Microsoft.AspNet.MVC 5.2.2]()
 
 <a id="softRequire"></a>
 ## Software Requirements
@@ -57,10 +51,10 @@ Customizing IDirectRouteProvider will be easiest by extending our default implem
 
 With the new attribute routing extensibility of IDirectRouteProvider, a user could do the following:
 
-1. Support Inheritance of attribute routes. For example, in the following scenario Blog and Store controllers are using an attribute route convention that is defined by the BaseController. 
+1. Support Inheritance of attribute routes. For example, in the following scenario Blog and Store controllers are using an attribute route convention that is defined by the BaseController.
 
     [!code-csharp[Main](whats-new-in-aspnet-mvc-52/samples/sample1.cs)]
-2. Automatically generate route names for attribute routes. 
+2. Automatically generate route names for attribute routes.
 
     [!code-csharp[Main](whats-new-in-aspnet-mvc-52/samples/sample2.cs)]
 3. Modify route prefixes in one central place before the routes get added to the route table.
@@ -85,7 +79,7 @@ Microsoft.jQuery.Unobtrusive.Validation requires jQuery &gt;=1.8 and jQuery.Vali
 
 jQuery.Validation nuget package version 1.11.1 is the last known version which recognizes following valid email addresses. Any later versions might not be able to recognize them. For example:
 
-E-Mail Address Internationalization (EAI) standard (e.g., [&#29992;&#25143;@domain.com](mailto:&#29992;&#25143;@domain.com))   
+E-Mail Address Internationalization (EAI) standard (e.g., [&#29992;&#25143;@domain.com](mailto:&#29992;&#25143;@domain.com))
  EAI + Internationalized Resource Identifiers (IRIs) (eg., [&#29992;&#25143;@&#1076;&#1086;&#1084;&#1077;&#1085;.&#1088;&#1092;](mailto:&#29992;&#25143;@&#1076;&#1086;&#1084;&#1077;&#1085;.&#1088;&#1092;))
 
 The issue is reported at [https://github.com/jzaefferer/jquery-validation/issues/1222](https://github.com/jzaefferer/jquery-validation/issues/1222)
@@ -93,6 +87,3 @@ The issue is reported at [https://github.com/jzaefferer/jquery-validation/issues
 ### Syntax Highlighting for Razor Views in Visual Studio 2013
 
 If you update to ASP.NET MVC 5.2 without updating Visual Studio 2013, you will not get Visual Studio editor support for syntax highlighting while editing the Razor views. You will need to update Visual Studio 2013 to get this support.
-
-
-

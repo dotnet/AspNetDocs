@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/using-the-html5-and-jquery-ui-datepicker-popup-
 title: Using the HTML5 and jQuery UI Datepicker Popup Calendar with ASP.NET MVC - Part 1 | Microsoft Docs
 author: Rick-Anderson
 description: This first part of the tutorial series will teach you the basics of how to work with editor templates, display templates, and the jQuery UI datepicker popup calendar in an ASP.NET MV...
-ms.author: wpickett
 ms.date: 08/29/2011
 ms.assetid: c23d27f7-b0cf-44f2-8445-fb69e045c674
 msc.legacyurl: /mvc/overview/older-versions/using-the-html5-and-jquery-ui-datepicker-popup-calendar-with-aspnet-mvc/using-the-html5-and-jquery-ui-datepicker-popup-calendar-with-aspnet-mvc-part-1
@@ -47,10 +46,10 @@ Here's what you'll learn:
 
 ### Getting Started
 
-If you don't already have the movie-listing application from the starter project, download it: 
+If you don't already have the movie-listing application from the starter project, download it:
 
 * [Download](https://code.msdn.microsoft.com/Introduction-to-MVC-3-10d1b098).
-* In Windows Explorer, right-click the *MvcMovie.zip* file and select **Properties**. 
+* In Windows Explorer, right-click the *MvcMovie.zip* file and select **Properties**.
 * In the **MvcMovie.zip Properties** dialog box, select **Unblock**. (Unblocking prevents a security warning that occurs when you try to use a *.zip* file that you've downloaded from the web.)
 
 ![Screenshot showing the Mvc Movie dot zip Properties box with the Security section and Unblock button highlighted with a red rectangle.](using-the-html5-and-jquery-ui-datepicker-popup-calendar-with-aspnet-mvc-part-1/_static/image2.png)

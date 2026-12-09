@@ -3,7 +3,6 @@ uid: web-api/overview/older-versions/self-host-a-web-api
 title: Self-Host ASP.NET Web API 1 (C#) - ASP.NET 4.x
 author: rick-anderson
 description: Tutorial with code shows how to host a web API inside a console application using ASP.Net 4.x and Visual Studio 2012.
-ms.author: tdykstra
 ms.date: 01/26/2012
 ms.assetid: be5ab1e2-4140-4275-ac59-ca82a1bac0c1
 msc.legacyurl: /web-api/overview/older-versions/self-host-a-web-api
@@ -13,13 +12,13 @@ msc.type: authoredcontent
 
 by Mike Wasson
 
-> This tutorial shows how to host a web API inside a console application. ASP.NET Web API does not require IIS. You can self-host a web API in your own host process. 
-> 
+> This tutorial shows how to host a web API inside a console application. ASP.NET Web API does not require IIS. You can self-host a web API in your own host process.
+>
 > **New applications should use OWIN to self-host Web API.** See [Use OWIN to Self-Host ASP.NET Web API 2](../hosting-aspnet-web-api/use-owin-to-self-host-web-api.md).
-> 
+>
 > ## Software versions used in the tutorial
-> 
-> 
+>
+>
 > - Web API 1
 > - Visual Studio 2012
 
@@ -180,4 +179,3 @@ This should output the following. (Remember to run the SelfHost application firs
 [!code-console[Main](self-host-a-web-api/samples/sample11.cmd)]
 
 ![Screenshot of the console window showing an outputted list of products associated with I D and categories.](self-host-a-web-api/_static/image7.png)
-

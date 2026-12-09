@@ -3,7 +3,6 @@ uid: whitepapers/side-by-side-with-10
 title: "ASP.NET Side-by-Side Execution of .NET Framework 1.0 and 1.1 | Microsoft Docs"
 author: rick-anderson
 description: "This whitepaper describes how to install both .NET 1.0 and .NET 1.1 on your machine, allowing an ASP.NET Web application to run on either version of the fram..."
-ms.author: wpickett
 ms.date: 02/10/2010
 ms.assetid: bdea2003-e964-4db5-9092-d56cc7560616
 msc.legacyurl: /whitepapers/side-by-side-with-10
@@ -12,7 +11,7 @@ msc.type: content
 # ASP.NET Side-by-Side Execution of .NET Framework 1.0 and 1.1
 
 > This whitepaper describes how to install both .NET 1.0 and .NET 1.1 on your machine, allowing an ASP.NET Web application to run on either version of the framework.
-> 
+>
 > Applies to ASP.NET 1.0 and ASP.NET 1.1.
 
 In ASP.NET, applications are said to be running side by side when they are installed on the same computer, but use different versions of the .NET Framework. The following topic describes how to configure ASP.NET applications for side-by-side execution and provides detailed steps to:
@@ -44,14 +43,14 @@ To prevent the automatic remapping of the entire ASP.NET application to the newe
 1. Go to **Start**.
 2. Click on **run**.
 3. Type **cmd**.
-4. Click **OK**.  
-  
+4. Click **OK**.
+
     ![Screenshot that shows to prevent total remapping of ASP.NET application to newer version, go to 1. Start, 2. Click on Run, 3. Type "cmd" in the dialog box and 4. Click "OK."](side-by-side-with-10/_static/image1.gif)
-5. From the command prompt, type the following line to start the installation of the .NET Framework: **Dotnetfx.exe /c:"install /noaspupgrade?**.  
-  
+5. From the command prompt, type the following line to start the installation of the .NET Framework: **Dotnetfx.exe /c:"install /noaspupgrade?**.
+
     ![Screenshot that shows from the command prompt, type the following line to start the installation of the .NET Framework: Dotnetfx.exe /c:"install /noaspupgrade?](side-by-side-with-10/_static/image2.gif)
-6. Click **Yes** in the Microsoft .NET Framework 1.1 Setup. This will start the setup process of the .NET Framework 1.1.  
-  
+6. Click **Yes** in the Microsoft .NET Framework 1.1 Setup. This will start the setup process of the .NET Framework 1.1.
+
     ![Screenshot that shows Click Yes in the Microsoft .NET Framework 1.1 Setup. This will start the setup process of the .NET Framework 1.1.](side-by-side-with-10/_static/image3.gif)
 
 <a id="2"></a>
@@ -79,12 +78,12 @@ The path defines the Web application IIS metadata path, which is defined in the 
 
 Note You can also use a tool called the Metabase Editor to get the metabase path.
 
-- Run Aspnet\_regiis.exe -s W3SVC/1/ROOT/Portal to update the portal IIS script map and its subapplication.  
-  
+- Run Aspnet\_regiis.exe -s W3SVC/1/ROOT/Portal to update the portal IIS script map and its subapplication.
+
     ![Screenshot that shows to run Aspnet\_regiis.exe -s W 3 S V C slash 1 slash ROOT slash Portal to update the portal I I S script map and its subapplication.](side-by-side-with-10/_static/image5.gif)
 
-- Run Aspnet\_regiis.exe -sn W3SVC/1/ROOT/Portal to update the portal IIS script map, without affecting applications in the portal?s subdirectories.  
-  
+- Run Aspnet\_regiis.exe -sn W3SVC/1/ROOT/Portal to update the portal IIS script map, without affecting applications in the portal?s subdirectories.
+
     ![Screenshot that shows to Run Aspnet\_regiis.exe -sn W 3 S V C slash 1 slash ROOT slash Portal to update the portal I I S script map, without affecting applications in the portal's subdirectories.](side-by-side-with-10/_static/image6.gif)
 
 <a id="3"></a>
@@ -97,22 +96,21 @@ An administrator can use the Internet Service Manager to find which version of t
 
 1. Go to **Start**.
 2. Click on **run**.
-3. Type **inetmgr**.  
-  
-    ![Screenshot that shows to start Internet Service Manager 1. Go to Start, 2. Click on run, and 3. Type inetmgr. Then click OK.](side-by-side-with-10/_static/image7.gif)
-4. From the Internet Service Manager, select the Web application whose version of the .NET Framework you want to know.  
-  
-    ![Screenshot that shows from the Internet Service Manager, select the Web application whose version of the .NET Framework you want to know. Here, Portal is selected.](side-by-side-with-10/_static/image8.gif)
-5. Right-click on the Web application, and click on **Properties.**  
-  
-    ![Screenshot that shows to right-click on the Web application, and click on Properties.](side-by-side-with-10/_static/image9.gif)
-6. From the Property window, select **Configuration.**  
-  
-    ![Screenshot that shows from the Property window, select Configuration.](side-by-side-with-10/_static/image10.gif)
-7. From the application mapping table, select **.aspx**, and click **Edit**.  
-  
-    ![Screenshot that shows from the application mapping table, select .a s p x, and click Edit.](side-by-side-with-10/_static/image11.gif)
-8. From the **Executable** text box, look at the version directory by scrolling. If the version directory is v.1.1.4322, the application is mapped to .NET Framework 1.1. Conversely, if the version directory is v1.0.3705, the application is mapped to .NET Framework 1.0.  
-  
-    ![Screenshot that shows the Executable text box and the version directory v . 1 .1 . 4 3 2 2 from scrolling, which is mapped to a .NET Framework 1.1.](side-by-side-with-10/_static/image12.gif)
+3. Type **inetmgr**.
 
+    ![Screenshot that shows to start Internet Service Manager 1. Go to Start, 2. Click on run, and 3. Type inetmgr. Then click OK.](side-by-side-with-10/_static/image7.gif)
+4. From the Internet Service Manager, select the Web application whose version of the .NET Framework you want to know.
+
+    ![Screenshot that shows from the Internet Service Manager, select the Web application whose version of the .NET Framework you want to know. Here, Portal is selected.](side-by-side-with-10/_static/image8.gif)
+5. Right-click on the Web application, and click on **Properties.**
+
+    ![Screenshot that shows to right-click on the Web application, and click on Properties.](side-by-side-with-10/_static/image9.gif)
+6. From the Property window, select **Configuration.**
+
+    ![Screenshot that shows from the Property window, select Configuration.](side-by-side-with-10/_static/image10.gif)
+7. From the application mapping table, select **.aspx**, and click **Edit**.
+
+    ![Screenshot that shows from the application mapping table, select .a s p x, and click Edit.](side-by-side-with-10/_static/image11.gif)
+8. From the **Executable** text box, look at the version directory by scrolling. If the version directory is v.1.1.4322, the application is mapped to .NET Framework 1.1. Conversely, if the version directory is v1.0.3705, the application is mapped to .NET Framework 1.0.
+
+    ![Screenshot that shows the Executable text box and the version directory v . 1 .1 . 4 3 2 2 from scrolling, which is mapped to a .NET Framework 1.1.](side-by-side-with-10/_static/image12.gif)

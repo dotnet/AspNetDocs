@@ -3,7 +3,6 @@ uid: whitepapers/aspnet-and-web-tools-20122-release-notes
 title: "Release Notes for ASP.NET and Web Tools 2012.2"
 author: rick-anderson
 description: "This document describes the release of ASP.NET and Web Tools 2012.2. It is an update to Visual Studio Web Tooling and ASP.NET."
-ms.author: wpickett
 ms.date: 02/14/2013
 ms.assetid: bdb18d02-9f61-4676-836d-6fdea94f9282
 msc.legacyurl: /whitepapers/aspnet-and-web-tools-20122-release-notes
@@ -33,11 +32,11 @@ msc.type: content
 
 ASP.NET and Web Tools 2012.2 for Visual Studio 2012 can be installed using [Web Platform installer](https://www.microsoft.com/web/handlers/webpi.ashx?command=getinstallerredirect&appid=ASPDOTNETandWebTools2012_2). This is an update to Visual Studio 2012 or Visual Studio Express 2012 for Web, which is required. If you do not have Visual Studio installed, Visual Studio Express 2012 for Web will be installed.
 
-You can also install ASP.NET and Web Tools 2012.2 manually. You must have Visual Studio 2012 or Visual Studio Express 2012 for Web installed. Then use the following instructions: 
+You can also install ASP.NET and Web Tools 2012.2 manually. You must have Visual Studio 2012 or Visual Studio Express 2012 for Web installed. Then use the following instructions:
 
 1. Download [ASP.NET and Web Frameworks 2012.2](https://download.microsoft.com/download/6/5/6/6562AFBE-9503-4E64-970C-1427133FCD73/AspNetWebTools2012Setup.exe) installer from Download Center.
 2. When prompted click Run. You can also save the file to run it later.
-3. Verify the version of Visual Studio you will update. You can do this by launching the Visual Studio you wish to update. Then click the Help menu item.   
+3. Verify the version of Visual Studio you will update. You can do this by launching the Visual Studio you wish to update. Then click the Help menu item.
 
     ![Screenshot of the Visual Studio help menu. The menu entry titled About Microsoft Visual Studio Express 2012 for Web is highlighted.](aspnet-and-web-tools-20122-release-notes/_static/image1.jpg)
 
@@ -70,12 +69,12 @@ This section describes features that have been introduced in the ASP.NET and Web
 <a id="_Tooling"></a>
 ### Tooling
 
-- Page Inspector 
+- Page Inspector
 
     - Support JavaScript selection mapping allowing Page Inspector to map items that were dynamically added to the page back to the corresponding JavaScript code.
     - The ability to see CSS updates in real-time.
     - For more information, read [CSS Auto-Sync and JavaScript Selection Mapping in Page Inspector](https://devblogs.microsoft.com/dotnet/css-auto-sync-and-javascript-selection-mapping-in-page-inspector/).
-- Editor 
+- Editor
 
     - Support syntax highlighting for CoffeeScript, Mustache, Handlebars, and JsRender.
     - The HTML editor provides Intellisense for Knockout bindings.
@@ -87,7 +86,7 @@ This section describes features that have been introduced in the ASP.NET and Web
 ### Web Publishing
 
 - Web site projects now have the same publishing experience as Web Application projects including publishing to Windows Azure Web Sites.
-- Selective publish &#8211; for one or more files you can perform the following actions (after publishing to a Web Deploy endpoint): 
+- Selective publish &#8211; for one or more files you can perform the following actions (after publishing to a Web Deploy endpoint):
 
     - Publish selected files.
     - See the difference between a local file and a remote file.
@@ -191,7 +190,7 @@ If VS is open during installation of Microsoft ASP.NET and Web Tools 2012.2, Vis
 
 #### Canceling ASP.NET and Web Tools 2012.2 setup in the middle of installation
 
-Canceling ASP.NET and Web Tools 2012.2 setup in the middle of installation will leave Visual Studio in a bad state. To address this problem follow these steps: 
+Canceling ASP.NET and Web Tools 2012.2 setup in the middle of installation will leave Visual Studio in a bad state. To address this problem follow these steps:
 
 - Go to Add Remove Programs
 - Uninstall Microsoft ASP.NET and Web Tools 2012.2, if present.
@@ -266,16 +265,15 @@ With JQuery 1.9/Knockout 2.2.1 update, when running default MVC SPA project, new
 
 To workaround reference [http://knockoutjs.com/documentation/hasfocus-binding.html](http://knockoutjs.com/documentation/hasfocus-binding.html), and make similar fix to the following sample code:
 
-File todo.model.js  
- function todolist(data), add following:  
+File todo.model.js
+ function todolist(data), add following:
  **self.isSelected = ko.observable(false);**
 
-function todoList.prototype.addTodo, add the following blacked text:  
- **self.isSelected(true);**  
+function todoList.prototype.addTodo, add the following blacked text:
+ **self.isSelected(true);**
  self.newTodoTitle(&quot;&quot;);
 
-File index.cshtml, add the following blacked text:  
- &lt;form data-bind=&quot;submit: addTodo&quot;&gt;  
- &lt;input class=&quot;addTodo&quot; type=&quot;text&quot; data-bind=&quot;value: newTodoTitle, placeholder: 'Type here to add', blurOnEnter: true, **hasfocus: isSelected**, event: { blur: addTodo }&quot; /&gt;  
+File index.cshtml, add the following blacked text:
+ &lt;form data-bind=&quot;submit: addTodo&quot;&gt;
+ &lt;input class=&quot;addTodo&quot; type=&quot;text&quot; data-bind=&quot;value: newTodoTitle, placeholder: 'Type here to add', blurOnEnter: true, **hasfocus: isSelected**, event: { blur: addTodo }&quot; /&gt;
  &lt;/form&gt;
-

@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/getting-started-with-aspnet-mvc3/cs/adding-a-ne
 title: "Adding a New Field to the Movie Model and Table (C#) | Microsoft Docs"
 author: Rick-Anderson
 description: "Learn how to add a rating property, manage model and database schema differences, and automatically re-create the database on model changes."
-ms.author: tdykstra
 ms.date: 01/12/2011
 ms.assetid: b4e76c1a-f66e-43a0-aa72-f39df79c07c1
 msc.legacyurl: /mvc/overview/older-versions/getting-started-with-aspnet-mvc3/cs/adding-a-new-field
@@ -15,16 +14,16 @@ by [Rick Anderson](https://twitter.com/RickAndMSFT)
 
 > > [!NOTE]
 > > An updated version of this tutorial is available [here](../../../getting-started/introduction/getting-started.md) that uses ASP.NET MVC 5 and Visual Studio 2013. It's more secure, much simpler to follow and demonstrates more features.
-> 
-> 
+>
+>
 > This tutorial will teach you the basics of building an ASP.NET MVC Web application using Microsoft Visual Web Developer 2010 Express Service Pack 1, which is a free version of Microsoft Visual Studio. Before you start, make sure you've installed the prerequisites listed below. You can install all of them by clicking the following link: [Web Platform Installer](https://my.visualstudio.com/Downloads?q=visual%20studio%202010%20service%20pack%201). Alternatively, you can individually install the prerequisites using the following links:
-> 
+>
 > - [Visual Studio Web Developer Express SP1 prerequisites](https://my.visualstudio.com/Downloads?q=visual%20studio%202010%20service%20pack%201)
 > - [ASP.NET MVC 3 Tools Update](https://www.microsoft.com/web/gallery/install.aspx?appsxml=&amp;appid=MVC3)
 > - [SQL Server Compact 4.0](https://www.microsoft.com/en-US/download/details.aspx?id=30709)(runtime + tools support)
-> 
+>
 > If you're using Visual Studio 2010 instead of Visual Web Developer 2010, install the prerequisites by clicking the following link: [Visual Studio 2010 prerequisites](https://www.microsoft.com/web/gallery/install.aspx?appsxml=&amp;appid=VS2010SP1Pack).
-> 
+>
 > A Visual Web Developer project with C# source code is available to accompany this topic. [Download the C# version](https://code.msdn.microsoft.com/Introduction-to-MVC-3-10d1b098). If you prefer Visual Basic, switch to the [Visual Basic version](../vb/intro-to-aspnet-mvc-3.md) of this tutorial.
 
 In this section you'll make some changes to the model classes and learn how you can update the database schema to match the model changes.
@@ -74,8 +73,8 @@ For this tutorial, we'll use the first approach — you'll have the Entity Frame
 
 Let's update the application so that Code First automatically drops and re-creates the database anytime you change the model for the application.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > **Warning** You should enable this approach of automatically dropping and re-creating the database only when you're using a development or test database, and *never* on a production database that contains real data. Using it on a production server can lead to data loss.
 
 In **Solution Explorer**, right click the *Models* folder, select **Add**, and then select **Class**.
@@ -125,4 +124,3 @@ In this section you saw how you can modify model objects and keep the database i
 > [!div class="step-by-step"]
 > [Previous](examining-the-edit-methods-and-edit-view.md)
 > [Next](adding-validation-to-the-model.md)
-

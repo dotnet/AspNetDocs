@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/hands-on-labs/aspnet-mvc-4-models-and-data-acce
 title: "ASP.NET MVC 4 Models and Data Access | Microsoft Docs"
 author: rick-anderson
 description: "Note: This Hands-on Lab assumes you have basic knowledge of ASP.NET MVC. If you have not used ASP.NET MVC before, we recommend you to go over ASP.NET MVC 4..."
-ms.author: tdykstra
 ms.date: 02/18/2013
 ms.assetid: 634ea84b-f904-4afe-b71b-49cccef4d9cc
 msc.legacyurl: /mvc/overview/older-versions/hands-on-labs/aspnet-mvc-4-models-and-data-access
@@ -47,7 +46,7 @@ The benefits of using this approach is that the Model remains independent from t
 
 > [!NOTE]
 > This Lab is based on ASP.NET MVC 4 and a version of the Music Store sample application customized and minimized to fit only the features shown in this Hands-On Lab.
-> 
+>
 > If you wish to explore the whole **Music Store** tutorial application you can find it in [MVC-Music-Store](https://github.com/evilDave/MVC-Music-Store).
 
 <a id="Prerequisites"></a>
@@ -224,7 +223,7 @@ In this task, you will update the StoreController class so that, instead of usin
 
     > [!NOTE]
     > You are using a capability of .NET called **LINQ** (language-integrated query) to write strongly-typed query expressions against these collections - which will execute code against the database and return objects that you can program against.
-    > 
+    >
     > For more information about LINQ, please visit the [msdn site](https://msdn.microsoft.com/library/bb397926&amp;#040;v=vs.110&amp;#041;.aspx).
 3. Update **Index** action method to retrieve all the genres.
 
@@ -332,7 +331,7 @@ Now that you have already configured the connection to the database, you will li
 
     > [!NOTE]
     > To work with Code First conventions, the class Genre must have a primary key property that will be automatically detected.
-    > 
+    >
     > You can read more about Code First Conventions in this [msdn article](https://msdn.microsoft.com/library/hh161541&amp;#040;v=vs.103&amp;#041;.aspx).
 2. Now, open the POCO model class **Album** from **Models** project folder and include the foreign keys, create properties with the names **GenreId** and **ArtistId**. This class already have the **GenreId** for the primary key.
 
@@ -374,7 +373,7 @@ In this task, you will update the StoreController class so that, instead of usin
 
 > [!NOTE]
 > This task is in common with Exercise 1.
-> 
+>
 > If you completed Exercise 1 you will note these steps are the same in both approaches (Database first or Code first). They are different in how the data is linked with the model, but the access to data entities is yet transparent from the controller.
 
 1. Open **Controllers\StoreController.cs** and add the following field to the class to hold an instance of the **MusicStoreEntities** class, named **storeDB**:
@@ -390,7 +389,7 @@ In this task, you will update the StoreController class so that, instead of usin
 
     > [!NOTE]
     > You are using a capability of .NET called **LINQ** (language-integrated query) to write strongly-typed query expressions against these collections - which will execute code against the database and return objects that you can program against.
-    > 
+    >
     > For more information about LINQ, please visit the [msdn site](https://msdn.microsoft.com/library/bb397926(v=vs.110).aspx).
 3. Update **Index** action method to retrieve all the genres.
 
@@ -456,9 +455,9 @@ In this task, you will change the **StoreController** class to access the databa
 
 > [!NOTE]
 > To populate a collection of the entity, you need to use the **Include** method to specify you want to retrieve the albums too. You can use the .**Single()** extension in LINQ because in this case only one genre is expected for an album. The **Single()** method takes a Lambda expression as a parameter, which in this case specifies a single Genre object such that its name matches the value defined.
-> 
+>
 > You will take advantage of a feature that allows you to indicate other related entities you want loaded as well when the Genre object is retrieved. This feature is called **Query Result Shaping**, and enables you to reduce the number of times needed to access the database to retrieve information. In this scenario, you will want to pre-fetch the Albums for the Genre you retrieve.
-> 
+>
 > The query includes **Genres.Include(&quot;Albums&quot;)** to indicate that you want related albums as well. This will result in a more efficient application, since it will retrieve both Genre and Album data in a single database request.
 
 <a id="Ex3Task2"></a>
@@ -740,4 +739,3 @@ With code snippets, you have all the code you need at your fingertips. The lab d
 ![Pick the relevant snippet from the list, by clicking on it](aspnet-mvc-4-models-and-data-access/_static/image56.png "Pick the relevant snippet from the list, by clicking on it")
 
 *Pick the relevant snippet from the list, by clicking on it*
-

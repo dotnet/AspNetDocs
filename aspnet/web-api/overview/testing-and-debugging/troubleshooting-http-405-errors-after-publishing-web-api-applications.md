@@ -3,7 +3,6 @@ uid: web-api/overview/testing-and-debugging/troubleshooting-http-405-errors-afte
 title: Troubleshoot Web API2 apps that work in Visual Studio and fail on a production IIS server
 author: rmcmurray
 description: Troubleshoot Web API2 apps that work in Visual Studio and fail on a production IIS server
-ms.author: tdykstra
 ms.date: 01/23/2019
 ms.assetid: 07ec7d37-023f-43ea-b471-60b08ce338f7
 msc.legacyurl: /web-api/overview/testing-and-debugging/troubleshooting-http-405-errors-after-publishing-web-api-applications
@@ -13,12 +12,12 @@ msc.type: authoredcontent
 # Troubleshoot Web API2 apps that work in Visual Studio and fail on a production IIS server
 
 > This doc explains how to troubleshoot Web API2 apps that are deployed to a production IIS server. It addresses common HTTP 405 and 501 errors.
-> 
+>
 > ## Software used in this tutorial
-> 
-> 
+>
+>
 > - [Internet Information Services (IIS)](https://www.iis.net/) (version 7 or later)
-> - [Web API](../../index.md) 
+> - [Web API](../../index.md)
 
 Web API apps typically use several HTTP verbs: GET, POST, PUT, DELETE, and sometimes PATCH. That being said, developers may run into situations where those verbs are implemented by another IIS module on their production IIS server, which leads to a situation where a Web API controller that works correctly in Visual Studio or on a development server will return an HTTP 405 error when it is deployed to a production IIS server.
 
@@ -94,4 +93,3 @@ To resolve that issue, you would need to reinstall any application that is attem
 ## Summary
 
 HTTP 405 errors are caused when an HTTP method is not allowed by a web server for a requested URL. This condition is often seen when a particular handler has been defined for a specific verb, and that handler is overriding the handler that you expect to process the request.
-

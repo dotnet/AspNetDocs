@@ -3,7 +3,6 @@ uid: web-forms/overview/ajax-control-toolkit/getting-started/using-ajax-control-
 title: "Using AJAX Control Toolkit Controls and Control Extenders (VB) | Microsoft Docs"
 author: rick-anderson
 description: "Learn how to add AJAX Control Toolkit controls and extenders to your ASP.NET pages. (VB)"
-ms.author: tdykstra
 ms.date: 05/12/2009
 ms.assetid: 763650a9-ffde-46a9-b779-7a9145dd5d88
 msc.legacyurl: /web-forms/overview/ajax-control-toolkit/getting-started/using-ajax-control-toolkit-controls-and-control-extenders-vb
@@ -17,8 +16,8 @@ by [Microsoft](https://github.com/microsoft)
 
 The AJAX Control Toolkit contains a set of controls and control extenders. In this brief tutorial, you learn how to add both controls and control extenders to an ASP.NET page.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > For instructions on installing the AJAX Control Toolkit and adding the AJAX Control Toolkit to the Visual Studio/Visual Web Developer toolbox, see the tutorial [Get Started with the AJAX Control Toolkit](get-started-with-the-ajax-control-toolkit-vb.md).
 
 ## Using AJAX Control Toolkit Controls
@@ -88,4 +87,3 @@ A single ASP.NET control can be extended by multiple control extenders. The prop
 > [!div class="step-by-step"]
 > [Previous](get-started-with-the-ajax-control-toolkit-vb.md)
 > [Next](creating-a-custom-ajax-control-toolkit-control-extender-vb.md)
-

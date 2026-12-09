@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/overview/understanding-the-asp-net-mvc-execut
 title: "Understanding the ASP.NET MVC Execution Process | Microsoft Docs"
 author: rick-anderson
 description: "Learn how the ASP.NET MVC framework processes a browser request step-by-step."
-ms.author: tdykstra
 ms.date: 01/27/2009
 ms.assetid: d1608db3-660d-4079-8c15-f452ff01f1db
 msc.legacyurl: /mvc/overview/older-versions-1/overview/understanding-the-asp-net-mvc-execution-process
@@ -30,23 +29,22 @@ The module and handler are the entry points to the ASP.NET MVC framework. They p
 
 The following lists the stages of execution for an MVC Web project:
 
-- Receive first request for the application 
+- Receive first request for the application
 
     - In the Global.asax file, **Route** objects are added to the **RouteTable** object.
-- Perform routing 
+- Perform routing
 
     - The **UrlRoutingModule** module uses the first matching **Route** object in the **RouteTable** collection to create the **RouteData** object, which it then uses to create a **RequestContext** (**IHttpContext**) object.
-- Create MVC request handler 
+- Create MVC request handler
 
     - The **MvcRouteHandler** object creates an instance of the **MvcHandler** class and passes it the **RequestContext** instance.
-- Create controller 
+- Create controller
 
     - The **MvcHandler** object uses the **RequestContext** instance to identify the **IControllerFactory** object (typically an instance of the **DefaultControllerFactory** class) to create the controller instance with.
 - Execute controller - The **MvcHandler** instance calls the controller s **Execute** method. |
-- Invoke action 
+- Invoke action
 
     - Most controllers inherit from the **Controller** base class. For controllers that do so, the **ControllerActionInvoker** object that is associated with the controller determines which action method of the controller class to call, and then calls that method.
-- Execute result 
+- Execute result
 
     - A typical action method might receive user input, prepare the appropriate response data, and then execute the result by returning a result type. The built-in result types that can be executed include the following: **ViewResult** (which renders a view and is the most-often used result type), **RedirectToRouteResult**, **RedirectResult**, **ContentResult**, **JsonResult**, and **EmptyResult**.
-

@@ -3,7 +3,6 @@ uid: visual-studio/overview/2012/aspnet-and-web-tools-20131-for-visual-studio-20
 title: "Release Notes for ASP.NET and Web Tools 2013.1 for Visual Studio 2012 | Microsoft Docs"
 author: rick-anderson
 description: "This document describes the release of ASP.NET and Web Tools 2013.1 for Visual Studio 2012."
-ms.author: tdykstra
 ms.date: 11/13/2013
 ms.assetid: ca26e5bb-630e-41d2-8512-2a9386c431cb
 msc.legacyurl: /visual-studio/overview/2012/aspnet-and-web-tools-20131-for-visual-studio-2012
@@ -147,7 +146,7 @@ To correct this problem, configure Visual Studio Express to work with the MSIL i
 1. Open Command Prompt in the Administrator mode.
 2. Go to %ProgramFiles%\Microsoft Visual Studio 11.0\Common7\IDE or %ProgramFiles(x86)%\Microsoft Visual Studio 11.0\Common7\IDE (for 64 bit Windows).
 3. Open VWDExpress.exe.config in a text editor.
-4. Add the following line under the &lt;configuration&gt;/&lt;runtime&gt; element:  
+4. Add the following line under the &lt;configuration&gt;/&lt;runtime&gt; element:
 
     [!code-xml[Main](aspnet-and-web-tools-20131-for-visual-studio-2012/samples/sample5.xml)]
 5. Restart Visual Studio Express 2012 for Web.
@@ -187,6 +186,5 @@ You see this error because Visual Studio 2012 does not enable the ASP.NET 4.5 fe
 Alternatively, you can enable ASP.NET 4.5 through the command line.
 
 1. Open Command Prompt in the Administrator mode.
-2. Run the following command to enable ASP.NET 4.5.  
+2. Run the following command to enable ASP.NET 4.5.
     `dism /Online /Enable-Feature /FeatureName:NetFx4Extended-ASPNET45 /Quiet /NoRestart`
-

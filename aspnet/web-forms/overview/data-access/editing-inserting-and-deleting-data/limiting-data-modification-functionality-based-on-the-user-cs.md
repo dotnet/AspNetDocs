@@ -3,7 +3,6 @@ uid: web-forms/overview/data-access/editing-inserting-and-deleting-data/limiting
 title: "Limiting Data Modification Functionality Based on the User (C#) | Microsoft Docs"
 author: rick-anderson
 description: "In a web application that allows users to edit data, different user accounts may have different data-editing privileges. In this tutorial we'll examine how t... (C#)"
-ms.author: wpickett
 ms.date: 07/17/2006
 ms.assetid: 2b251c82-77cf-4e36-baa9-b648eddaa394
 msc.legacyurl: /web-forms/overview/data-access/editing-inserting-and-deleting-data/limiting-data-modification-functionality-based-on-the-user-cs
@@ -162,7 +161,7 @@ With this configuration complete, our page now lists the products provided by th
 > [!NOTE]
 > With the addition of this editable GridView the `Suppliers` DropDownList s `SelectedIndexChanged` event handler should be updated to return the GridView to a read-only state. Otherwise, if a different supplier is selected while in the middle of editing product information, the corresponding index in the GridView for the new supplier will also be editable. To prevent this, simply set the GridView s `EditIndex` property to `-1` in the `SelectedIndexChanged` event handler.
 
-Also, recall that it is important that the GridView s view state be enabled (the default behavior). If you set the GridView s `EnableViewState` property to `false`, you run the risk of having concurrent users unintentionally deleting or editing records. 
+Also, recall that it is important that the GridView s view state be enabled (the default behavior). If you set the GridView s `EnableViewState` property to `false`, you run the risk of having concurrent users unintentionally deleting or editing records.
 
 ## Step 5: Disallow Editing for Discontinued Products When Show/Edit ALL Suppliers is Not Selected
 
@@ -203,4 +202,3 @@ Scott Mitchell, author of seven ASP/ASP.NET books and founder of 4GuysFromRolla.
 > [!div class="step-by-step"]
 > [Previous](adding-client-side-confirmation-when-deleting-cs.md)
 > [Next](an-overview-of-inserting-updating-and-deleting-data-vb.md)
-

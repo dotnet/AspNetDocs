@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/models-data/creating-model-classes-with-the-e
 title: "Creating Model Classes with the Entity Framework (C#) | Microsoft Docs"
 author: rick-anderson
 description: "In this tutorial, you learn how to use ASP.NET MVC with the Microsoft Entity Framework. You learn how to use the Entity Wizard to create an ADO.NET Entity Da... (C#)"
-ms.author: tdykstra
 ms.date: 01/27/2009
 ms.assetid: 61644169-e8b1-45dd-bf96-9c2301b69879
 msc.legacyurl: /mvc/overview/older-versions-1/models-data/creating-model-classes-with-the-entity-framework-cs
@@ -25,8 +24,8 @@ This tutorial assumes that you have Visual Studio 2008 or Visual Web Developer 2
 
 > [https://www.asp.net/downloads/](https://www.asp.net/downloads)
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > There is no essential connection between ASP.NET MVC and the Microsoft Entity Framework. There are several alternatives to the Entity Framework that you can use with ASP.NET MVC. For example, you can build your MVC Model classes using other O/RM tools such as Microsoft LINQ to SQL, NHibernate, or SubSonic.
 
 ## Creating the Movie Sample Database
@@ -205,4 +204,3 @@ First, we discussed how you can use the Entity Data Model Wizard to generate an 
 
 > [!div class="step-by-step"]
 > [Next](creating-model-classes-with-linq-to-sql-cs.md)
-

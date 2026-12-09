@@ -3,7 +3,6 @@ uid: web-forms/overview/presenting-and-managing-data/model-binding/sorting-pagin
 title: "Sorting, paging, and filtering data with model binding and web forms | Microsoft Docs"
 author: Rick-Anderson
 description: "This tutorial series demonstrates some basic aspects of using model binding with an ASP.NET Web Forms project. Model binding makes data interaction more straight-..."
-ms.author: wpickett
 ms.date: 02/27/2014
 ms.assetid: 266e7866-e327-4687-b29d-627a0925e87d
 msc.legacyurl: /web-forms/overview/presenting-and-managing-data/model-binding/sorting-paging-and-filtering-data
@@ -14,11 +13,11 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This tutorial series demonstrates basic aspects of using model binding with an ASP.NET Web Forms project. Model binding makes data interaction more straight-forward than dealing with data source objects (such as ObjectDataSource or SqlDataSource). This series starts with introductory material and moves to more advanced concepts in later tutorials.
-> 
+>
 > This tutorial shows how to add sorting, paging, and filtering of the data through model binding.
-> 
+>
 > This tutorial builds on the project created in the first [part](retrieving-data.md) of the series.
-> 
+>
 > You can [download](https://go.microsoft.com/fwlink/?LinkId=286116) the complete project in C# or VB. The downloadable code works with either Visual Studio 2012 or Visual Studio 2013. It uses the Visual Studio 2012 template, which is slightly different than the Visual Studio 2013 template shown in this tutorial.
 
 ## What you'll build
@@ -93,4 +92,3 @@ In the next [tutorial](integrating-jquery-ui.md) you will enhance the UI by inte
 > [!div class="step-by-step"]
 > [Previous](updating-deleting-and-creating-data.md)
 > [Next](integrating-jquery-ui.md)
-

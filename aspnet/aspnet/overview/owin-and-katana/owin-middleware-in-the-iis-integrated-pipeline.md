@@ -3,7 +3,6 @@ uid: aspnet/overview/owin-and-katana/owin-middleware-in-the-iis-integrated-pipel
 title: "OWIN Middleware in the IIS integrated pipeline | Microsoft Docs"
 author: Praburaj
 description: "This article shows how to run OWIN middleware Components (OMCs) in the IIS integrated pipeline, and how to set the pipeline event an OMC runs on. You should..."
-ms.author: tdykstra
 ms.date: 11/07/2013
 ms.assetid: d031c021-33c2-45a5-bf9f-98f8fa78c2ab
 msc.legacyurl: /aspnet/overview/owin-and-katana/owin-middleware-in-the-iis-integrated-pipeline
@@ -19,7 +18,7 @@ Although [OWIN](an-overview-of-project-katana.md) middleware components (OMCs) a
 
 [!code-console[Main](owin-middleware-in-the-iis-integrated-pipeline/samples/sample1.cmd)]
 
-This means that all application frameworks, even those that are not yet able to run outside of IIS and System.Web, can benefit from existing OWIN middleware components. 
+This means that all application frameworks, even those that are not yet able to run outside of IIS and System.Web, can benefit from existing OWIN middleware components.
 
 > [!NOTE]
 > All of the `Microsoft.Owin.Security.*` packages shipping with the new Identity System in Visual Studio 2013 (for example: Cookies, Microsoft Account, Google, Facebook, Twitter, [Bearer Token](http://self-issued.info/docs/draft-ietf-oauth-v2-bearer.html), OAuth, Authorization server, JWT, Azure Active directory, and Active directory federation services) are authored as OMCs, and can be used in both self-hosted and IIS-hosted scenarios.
@@ -35,10 +34,10 @@ If we compare an OMC to that of an [HttpModule](https://msdn.microsoft.com/libra
 In order for an OMC to participate in this same, event-based execution ordering, the [Katana](an-overview-of-project-katana.md) runtime code scans through the [startup configuration](owin-startup-class-detection.md) and subscribes each of the middleware components to an integrated pipeline event. For example, the following OMC and registration code enables you to see the default event registration of middleware components. (For more detailed instructions on creating an OWIN startup class, see [OWIN Startup Class Detection](owin-startup-class-detection.md).)
 
 1. Create an empty web application project and name it **owin2**.
-2. From the Package Manager Console (PMC), run the following command: 
+2. From the Package Manager Console (PMC), run the following command:
 
     [!code-console[Main](owin-middleware-in-the-iis-integrated-pipeline/samples/sample3.cmd)]
-3. Add an `OWIN Startup Class` and name it `Startup`. Replace the generated code with the following (the changes are highlighted):  
+3. Add an `OWIN Startup Class` and name it `Startup`. Replace the generated code with the following (the changes are highlighted):
 
     [!code-csharp[Main](owin-middleware-in-the-iis-integrated-pipeline/samples/sample4.cs?highlight=5-7,15-36)]
 4. Hit F5 to run the app.
@@ -78,7 +77,7 @@ Owin middleware components (OMC) can be configured to run at the following OWIN 
 
     [!code-csharp[Main](owin-middleware-in-the-iis-integrated-pipeline/samples/sample10.cs?highlight=13,19)]
 
-   The output window will display: 
+   The output window will display:
 
     [!code-console[Main](owin-middleware-in-the-iis-integrated-pipeline/samples/sample11.cmd)]
 

@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/nerddinner/create-a-database
 title: "Create a Database | Microsoft Docs"
 author: rick-anderson
 description: "Step 2 shows the steps to create the database holding all of the dinner and RSVP data for our NerdDinner application."
-ms.author: tdykstra
 ms.date: 07/27/2010
 ms.assetid: 983f3ffa-08b8-4868-b8c9-aa34593fc683
 msc.legacyurl: /mvc/overview/older-versions-1/nerddinner/create-a-database
@@ -16,9 +15,9 @@ by [Microsoft](https://github.com/microsoft)
 [Download PDF](http://aspnetmvcbook.s3.amazonaws.com/aspnetmvc-nerdinner_v1.pdf)
 
 > This is step 2 of a free ["NerdDinner" application tutorial](introducing-the-nerddinner-tutorial.md) that walks-through how to build a small, but complete, web application using ASP.NET MVC 1.
-> 
+>
 > Step 2 shows the steps to create the database holding all of the dinner and RSVP data for our NerdDinner application.
-> 
+>
 > If you are using ASP.NET MVC 3, we recommend you follow the [Getting Started With MVC 3](../../older-versions/getting-started-with-aspnet-mvc3/cs/intro-to-aspnet-mvc-3.md) or [MVC Music Store](../../older-versions/mvc-music-store/mvc-music-store-part-1.md) tutorials.
 
 ## NerdDinner Step 2: Creating the Database
@@ -124,4 +123,3 @@ We've finished creating our database. Let's now create model classes that we can
 > [!div class="step-by-step"]
 > [Previous](create-a-new-aspnet-mvc-project.md)
 > [Next](build-a-model-with-business-rule-validations.md)
-

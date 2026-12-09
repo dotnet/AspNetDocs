@@ -3,7 +3,6 @@ uid: single-page-application/overview/templates/backbonejs-template
 title: "Backbone Template | Microsoft Docs"
 author: madskristensen
 description: "Backbone.js SPA Template"
-ms.author: tdykstra
 ms.date: 04/04/2013
 ms.assetid: 00aca413-f067-4108-9bd1-cf21e64a2646
 msc.legacyurl: /single-page-application/overview/templates/backbonejs-template
@@ -15,7 +14,7 @@ ms.custom: sfi-image-nochange
 by [Mads Kristensen](https://github.com/madskristensen)
 
 > The Backbone SPA Template was written by Kazi Manzur Rashid
-> 
+>
 > [Download the Backbone.js SPA Template](https://go.microsoft.com/fwlink/?LinkId=293631)
 
 The Backbone.js SPA template is designed to get you started quickly building interactive client-side web apps using [Backbone.js.](http://backbonejs.org/)
@@ -127,4 +126,3 @@ To send email, the template uses [Postal](http://aboutcode.net/postal). However,
 ## GitHub
 
 You can also find the Backbone.js SPA template on [GitHub](https://github.com/kazimanzurrashid/AspNetMvcBackboneJsSpa).
-

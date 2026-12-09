@@ -3,7 +3,6 @@ uid: web-forms/overview/performance-and-caching/using-asynchronous-methods-in-as
 title: Using Asynchronous Methods in ASP.NET 4.5 | Microsoft Docs
 author: Rick-Anderson
 description: This tutorial will teach you the basics of building an asynchronous ASP.NET Web Forms application using Visual Studio Express 2012 for Web, which is a free...
-ms.author: wpickett
 ms.date: 01/02/2019
 ms.assetid: a585c9a2-7c8e-478b-9706-90f3739c50d1
 msc.legacyurl: /web-forms/overview/performance-and-caching/using-asynchronous-methods-in-aspnet-45
@@ -14,7 +13,7 @@ msc.type: authoredcontent
 by [Rick Anderson](https://twitter.com/RickAndMSFT)
 
 > This tutorial will teach you the basics of building an asynchronous ASP.NET Web Forms application using [Visual Studio Express 2012 for Web](https://www.microsoft.com/visualstudio/11), which is a free version of Microsoft Visual Studio. You can also use [Visual Studio 2012](https://www.microsoft.com/visualstudio/11). The following sections are included in this tutorial.
-> 
+>
 > - [How Requests Are Processed by the Thread Pool](#HowRequestsProcessedByTP)
 > - [Choosing Synchronous or Asynchronous Methods](#ChoosingSyncVasync)
 > - [The Sample Application](#SampleApp)
@@ -23,8 +22,8 @@ by [Rick Anderson](https://twitter.com/RickAndMSFT)
 > - [Performing Multiple Operations in Parallel](#Parallel)
 > - [Using a Cancellation Token](#CancelToken)
 > - [Server Configuration for High Concurrency/High Latency Web Service Calls](#ServerConfig)
-> 
-> A complete sample is provided for this tutorial at  
+>
+> A complete sample is provided for this tutorial at
 > [https://github.com/RickAndMSFT/Async-ASP.NET/](https://github.com/RickAndMSFT/Async-ASP.NET/) on the [GitHub](https://github.com/) site.
 
 ASP.NET 4.5 Web Pages in combination [.NET 4.5](https://msdn.microsoft.com/library/w0x726c2(VS.110).aspx) enables you to register asynchronous methods that return an object of type [Task](https://msdn.microsoft.com/library/system.threading.tasks.task.aspx). The .NET Framework 4 introduced an asynchronous programming concept referred to as a [Task](https://msdn.microsoft.com/library/system.threading.tasks.task.aspx) and ASP.NET 4.5 supports [Task](https://msdn.microsoft.com/library/system.threading.tasks.task.aspx). Tasks are represented by the **Task** type and related types in the [System.Threading.Tasks](https://msdn.microsoft.com/library/system.threading.tasks.aspx) namespace. The .NET Framework 4.5 builds on this asynchronous support with the [await](https://msdn.microsoft.com/library/hh156528(VS.110).aspx) and [async](https://msdn.microsoft.com/library/hh156513(VS.110).aspx) keywords that make working with [Task](https://msdn.microsoft.com/library/system.threading.tasks.task.aspx) objects much less complex than previous asynchronous approaches. The [await](https://msdn.microsoft.com/library/hh156528(VS.110).aspx) keyword is syntactical shorthand for indicating that a piece of code should asynchronously wait on some other piece of code. The [async](https://msdn.microsoft.com/library/hh156513(VS.110).aspx) keyword represents a hint that you can use to mark methods as task-based asynchronous methods. The combination of **await**, **async**, and the **Task** object makes it much easier for you to write asynchronous code in .NET 4.5. The new model for asynchronous methods is called the *Task-based Asynchronous Pattern* (**TAP**). This tutorial assumes you have some familiarity with asynchronous programing using [await](https://msdn.microsoft.com/library/hh156528(VS.110).aspx) and [async](https://msdn.microsoft.com/library/hh156513(VS.110).aspx) keywords and the [Task](https://msdn.microsoft.com/library/system.threading.tasks.task.aspx) namespace.
@@ -37,8 +36,8 @@ For more information on the using [await](https://msdn.microsoft.com/library/hh1
 
 ## <a id="HowRequestsProcessedByTP"></a>  How Requests Are Processed by the Thread Pool
 
-On the web server, the .NET Framework maintains a pool of threads that are used to service ASP.NET requests. When a request arrives, a thread from the pool is dispatched to process that request. If the request is processed synchronously, the thread that processes the request is busy while the request is being processed, and that thread cannot service another request.   
-  
+On the web server, the .NET Framework maintains a pool of threads that are used to service ASP.NET requests. When a request arrives, a thread from the pool is dispatched to process that request. If the request is processed synchronously, the thread that processes the request is busy while the request is being processed, and that thread cannot service another request.
+
 This might not be a problem, because the thread pool can be made large enough to accommodate many busy threads. However, the number of threads in the thread pool is limited (the default maximum for .NET 4.5 is 5,000). In large applications with high concurrency of long-running requests, all available threads might be busy. This condition is known as thread starvation. When this condition is reached, the web server queues requests. If the request queue becomes full, the web server rejects requests with an HTTP 503 status (Server Too Busy). The CLR thread pool has limitations on new thread injections. If concurrency is bursty (that is, your web site can suddenly get a large number of requests) and all available request threads are busy because of backend calls with high latency, the limited thread injection rate can make your application respond very poorly. Additionally, each new thread added to the thread pool has overhead (such as 1 MB of stack memory). A web application using synchronous methods to service high latency calls where the thread pool grows to the .NET 4.5 default maximum of 5, 000 threads would consume approximately 5 GB more memory than an application able the service the same requests using asynchronous methods and only 50 threads. When you're doing asynchronous work, you're not always using a thread. For example, when you make an asynchronous web service request, ASP.NET will not be using any threads between the **async** method call and the **await**. Using the thread pool to service requests with high latency can lead to a large memory footprint and poor utilization of the server hardware.
 
 ## Processing Asynchronous Requests
@@ -64,8 +63,8 @@ In general, use asynchronous methods for the following conditions:
 - When the benefit of switching threads outweighs the cost of the context switch. In general, you should make a method asynchronous if the synchronous method blocks the ASP.NET request thread while doing no work. By making the call asynchronous, the ASP.NET request thread is not blocked doing no work while it waits for the web service request to complete.
 - Testing shows that the blocking operations are a bottleneck in site performance and that IIS can service more requests by using asynchronous methods for these blocking calls.
 
-  The downloadable sample shows how to use asynchronous methods effectively. The sample provided was designed to provide a simple demonstration of asynchronous programming in ASP.NET 4.5. The sample is not intended to be a reference architecture for asynchronous programming in ASP.NET. The sample program calls [ASP.NET Web API](../../../web-api/index.md) methods which in turn call [Task.Delay](https://msdn.microsoft.com/library/hh139096(VS.110).aspx) to simulate long-running web service calls. Most production applications will not show such obvious benefits to using asynchronous Methods.   
-  
+  The downloadable sample shows how to use asynchronous methods effectively. The sample provided was designed to provide a simple demonstration of asynchronous programming in ASP.NET 4.5. The sample is not intended to be a reference architecture for asynchronous programming in ASP.NET. The sample program calls [ASP.NET Web API](../../../web-api/index.md) methods which in turn call [Task.Delay](https://msdn.microsoft.com/library/hh139096(VS.110).aspx) to simulate long-running web service calls. Most production applications will not show such obvious benefits to using asynchronous Methods.
+
 Few applications require all methods to be asynchronous. Often, converting a few synchronous methods to asynchronous methods provides the best efficiency increase for the amount of work required.
 
 ## <a id="SampleApp"></a>  The Sample Application
@@ -78,7 +77,7 @@ You can download the sample application from [https://github.com/RickAndMSFT/Asy
 
 ## <a id="GizmosSynch"></a>  The Gizmos Synchronous Page
 
- The following code shows the `Page_Load` synchronous method that is used to display a list of gizmos. (For this article, a gizmo is a fictional mechanical device.) 
+ The following code shows the `Page_Load` synchronous method that is used to display a list of gizmos. (For this article, a gizmo is a fictional mechanical device.)
 
 [!code-csharp[Main](using-asynchronous-methods-in-aspnet-45/samples/sample1.cs)]
 
@@ -86,7 +85,7 @@ The following code shows the `GetGizmos` method of the gizmo service.
 
 [!code-csharp[Main](using-asynchronous-methods-in-aspnet-45/samples/sample2.cs)]
 
-The `GizmoService GetGizmos` method passes a URI to an ASP.NET Web API HTTP service which returns a list of gizmos data. The *WebAPIpgw* project contains the implementation of the Web API `gizmos, widget` and `product` controllers.  
+The `GizmoService GetGizmos` method passes a URI to an ASP.NET Web API HTTP service which returns a list of gizmos data. The *WebAPIpgw* project contains the implementation of the Web API `gizmos, widget` and `product` controllers.
 The following image shows the gizmos page from the sample project.
 
 ![Screenshot of the Sync Gizmos web browser page showing the the table of gizmos with corresponding details as entered into the web API controllers.](using-asynchronous-methods-in-aspnet-45/_static/image1.png)
@@ -127,7 +126,7 @@ The following code shows the `GetGizmos` and `GetGizmosAsync` methods.
 
 [!code-csharp[Main](using-asynchronous-methods-in-aspnet-45/samples/sample7.cs?highlight=1,4-8)]
 
- The asynchronous changes are similar to those made to the **GizmosAsync** above. 
+ The asynchronous changes are similar to those made to the **GizmosAsync** above.
 
 - The method signature was annotated with the [async](https://msdn.microsoft.com/library/hh156513(VS.110).aspx) keyword, the return type was changed to `Task<List<Gizmo>>`, and *Async* was appended to the method name.
 - The asynchronous [HttpClient](https://msdn.microsoft.com/library/system.net.http.httpclient(VS.110).aspx) class is used instead of the synchronous [WebClient](https://msdn.microsoft.com/library/system.net.webclient.aspx) class.
@@ -180,17 +179,17 @@ In the sample application provided, selecting the *GizmosCancelAsync* link calls
 To realize the benefits of an asynchronous web application, you might need to make some changes to the default server configuration. Keep the following in mind when configuring and stress testing your asynchronous web application.
 
 - Windows 7, Windows Vista, Window 8, and all Windows client operating systems have a maximum of 10 concurrent requests. You'll need a Windows Server operating system to see the benefits of asynchronous methods under high load.
-- Register .NET 4.5 with IIS from an elevated command prompt using the following command:  
-  %windir%\Microsoft.NET\Framework64 \v4.0.30319\aspnet\_regiis -i  
+- Register .NET 4.5 with IIS from an elevated command prompt using the following command:
+  %windir%\Microsoft.NET\Framework64 \v4.0.30319\aspnet\_regiis -i
   See    [ASP.NET IIS Registration Tool (Aspnet\_regiis.exe)](https://msdn.microsoft.com/library/k6h9cz8h.aspx)
 - You might need to increase the [HTTP.sys](https://www.iis.net/learn/get-started/introduction-to-iis/introduction-to-iis-architecture) queue limit from the default value of 1,000 to 5,000. If the setting is too low, you may see [HTTP.sys](https://www.iis.net/learn/get-started/introduction-to-iis/introduction-to-iis-architecture) reject requests with a HTTP 503 status. To change the HTTP.sys queue limit:
 
     - Open IIS manager and navigate to the Application Pools pane.
-    - Right click on the target application pool and select **Advanced Settings**.  
+    - Right click on the target application pool and select **Advanced Settings**.
         ![Screenshot of the Internet Information Services Manager showing the Advanced Settings menu highlighted with a red rectangle.](using-asynchronous-methods-in-aspnet-45/_static/image4.png)
-    - In the **Advanced Settings** dialog box, change *Queue Length* from 1,000 to 5,000.  
-        ![Screenshot of the Advanced Settings dialog box showing the Queue Length field set to 1000 and highlighted with a red rectangle.](using-asynchronous-methods-in-aspnet-45/_static/image5.png)  
-  
+    - In the **Advanced Settings** dialog box, change *Queue Length* from 1,000 to 5,000.
+        ![Screenshot of the Advanced Settings dialog box showing the Queue Length field set to 1000 and highlighted with a red rectangle.](using-asynchronous-methods-in-aspnet-45/_static/image5.png)
+
   Note in the images above, the .NET framework is listed as v4.0, even though the application pool is using .NET 4.5. To understand this discrepancy, see the following:
 
 - [.NET Versioning and Multi-Targeting - .NET 4.5 is an in-place upgrade to .NET 4.0](http://www.hanselman.com/blog/NETVersioningAndMultiTargetingNET45IsAnInplaceUpgradeToNET40.aspx)
@@ -206,4 +205,3 @@ To realize the benefits of an asynchronous web application, you might need to ma
 - [Tom Dykstra](https://www.bing.com/search?q=site%3Aasp.net+%22Tom+Dykstra%22+-forums.asp.net&amp;qs=n&amp;form=QBRE&amp;pq=site%3Aasp.net+%22tom+dykstra%22+-forums.asp.net&amp;sc=8-42&amp;sp=-1&amp;sk=)
 - [Brad Wilson](https://bradwilson.typepad.com/)
 - [HongMei Ge](/archive/blogs/hongmeig/)
-

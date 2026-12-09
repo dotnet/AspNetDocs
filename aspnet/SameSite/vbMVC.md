@@ -2,7 +2,6 @@
 title: SameSite cookie sample for ASP.NET 4.7.2 VB MVC
 author: blowdart
 description: SameSite cookie sample for ASP.NET 4.7.2 VB MVC
-ms.author: tdykstra
 ms.date: 2/15/2019
 uid: samesite/vbMVC
 ---
@@ -49,18 +48,18 @@ The default sameSite attribute for session state is set in the 'cookieSameSite' 
 
 ```xml
 <system.web>
-  <sessionState cookieSameSite="None">     
+  <sessionState cookieSameSite="None">
   </sessionState>
 </system.web>
 ```
 
 ## MVC Authentication
 
-OWIN MVC cookie based authentication uses a cookie manager to enable the changing of cookie attributes. 
+OWIN MVC cookie based authentication uses a cookie manager to enable the changing of cookie attributes.
 The [SameSiteCookieManager.vb](https://github.com/blowdart/AspNetSameSiteSamples/blob/master/AspNet472VisualBasicMVC5/SameSiteCookieManager.vb) is an implementation of such a class which you can copy into your
-own projects. 
+own projects.
 
-You must ensure your Microsoft.Owin components are all upgraded to version 4.1.0 or greater. Check your `packages.config` 
+You must ensure your Microsoft.Owin components are all upgraded to version 4.1.0 or greater. Check your `packages.config`
 file to ensure all the version numbers match, for example.
 
 ```xml
@@ -91,8 +90,8 @@ End Sub
 A cookie manager must be set on *each* component that supports it, this includes CookieAuthentication and
 OpenIdConnectAuthentication.
 
-The SystemWebCookieManager is used to avoid 
-[known issues](https://github.com/aspnet/AspNetKatana/wiki/System.Web-response-cookie-integration-issues) 
+The SystemWebCookieManager is used to avoid
+[known issues](https://github.com/aspnet/AspNetKatana/wiki/System.Web-response-cookie-integration-issues)
 with response cookie integration.
 
 ### Running the sample
@@ -167,7 +166,7 @@ End Sub
 ```
 
 ## More Information
- 
+
 [Chrome Updates](https://www.chromium.org/updates/same-site)
 
 [OWIN SameSite Documentation](/aspnet/samesite/owin-samesite)

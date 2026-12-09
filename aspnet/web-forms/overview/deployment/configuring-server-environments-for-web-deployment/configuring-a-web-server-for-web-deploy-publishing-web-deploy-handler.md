@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/configuring-server-environments-for-web-deplo
 title: Configuring a Web Server for Web Deploy Publishing (Web Deploy Handler)
 author: jrjlee
 description: "This topic describes how to configure an Internet Information Services (IIS) web server to support web publishing and deployment using the IIS Web Deploy Han..."
-ms.author: wpickett
 ms.date: 01/29/2017
 ms.assetid: 90ebf911-1c46-4470-b876-1335bd0f590f
 msc.legacyurl: /web-forms/overview/deployment/configuring-server-environments-for-web-deployment/configuring-a-web-server-for-web-deploy-publishing-web-deploy-handler
@@ -13,13 +12,13 @@ ms.custom: sfi-image-nochange
 # Configuring a Web Server for Web Deploy Publishing (Web Deploy Handler)
 
 > This topic describes how to configure an Internet Information Services (IIS) web server to support web publishing and deployment using the IIS Web Deploy Handler.
-> 
+>
 > When you work with Web Deploy 2.0 or later, there are three main approaches you can use to get your applications or sites onto a web server. You can:
-> 
+>
 > - Use the *Web Deploy Remote Agent Service*. This approach requires less configuration of the web server, but you need to provide the credentials of a local server administrator in order to deploy anything to the server.
 > - Use the *Web Deploy Handler*. This approach is a lot more complex and requires more initial effort to set up the web server. However, when you use this approach, you can configure IIS to allow non-administrator users to perform the deployment. The Web Deploy Handler is only available in IIS version 7 or later.
 > - Use *offline deployment*. This approach requires the least configuration of the web server, but a server administrator must manually copy the web package onto the server and import it through IIS Manager.
-> 
+>
 > For more information on the key features, advantages, and disadvantages of these approaches, see [Choosing the Right Approach to Web Deployment](choosing-the-right-approach-to-web-deployment.md).
 
 Yes, if you want to allow non-administrator users to deploy content to specific IIS websites. This approach is often desirable in these types of scenarios:
@@ -292,4 +291,3 @@ For guidance on how to configure custom Microsoft Build Engine (MSBuild) project
 > [!div class="step-by-step"]
 > [Previous](configuring-a-web-server-for-web-deploy-publishing-remote-agent.md)
 > [Next](configuring-a-web-server-for-web-deploy-publishing-offline-deployment.md)
-

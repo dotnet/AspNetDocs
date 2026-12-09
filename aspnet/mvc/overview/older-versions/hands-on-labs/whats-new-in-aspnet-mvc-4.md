@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/hands-on-labs/whats-new-in-aspnet-mvc-4
 title: "What's New in ASP.NET MVC 4 | Microsoft Docs"
 author: rick-anderson
 description: "ASP.NET MVC 4 is a framework for building scalable, standards-based web applications using well-established design patterns and the power of the ASP.NET and..."
-ms.author: tdykstra
 ms.date: 02/18/2013
 ms.assetid: 48f7feb3-872f-485d-b96f-e30011ff8c4a
 msc.legacyurl: /mvc/overview/older-versions/hands-on-labs/whats-new-in-aspnet-mvc-4
@@ -244,9 +243,9 @@ By using the adaptive rendering technique, your site will be **displayed properl
 Examples of media queries: &gt;**@media all and (max-width: 1000px) and (min-width: 700px) {}:** For all the resolutions between 700px and 1000px.
 
 > **@media screen and (min-width: 400px) and (max-width: 700px) { ... }:** Only for screens. The resolution must be between 400 and 700px.
-> 
+>
 > **@media handheld and (min-width: 20em), screen and (min-width: 20em) { ... }:** For handhelds(mobile and devices) and screens. The minimum width must be greater than 20em.
-> 
+>
 > You can find more information about this on the [W3C site](http://www.w3.org/TR/css3-mediaqueries/).
 
 You will now explore how the adaptive rendering works, improving the readability of the ASP.NET MVC 4 default website template.
@@ -391,7 +390,7 @@ One of the key updates in ASP.NET MVC 4 is the support for mobile development. I
     This command installs jQuery Mobile and some helper files, including the following:
 
     - **Views/Shared/\_Layout.Mobile.cshtml**: is a jQuery Mobile-based layout optimized for a smaller screen. When the website receives a request from a mobile browser, it will replace the original layout (\_Layout.cshtml) with this one.
-    - A view-switcher component: consists of the **Views/Shared/\_ViewSwitcher.cshtml** partial view and the **ViewSwitcherController.cs** controller. This component will show a link on mobile browsers to enable users to switch to the desktop version of the page.  
+    - A view-switcher component: consists of the **Views/Shared/\_ViewSwitcher.cshtml** partial view and the **ViewSwitcherController.cs** controller. This component will show a link on mobile browsers to enable users to switch to the desktop version of the page.
         ![Photo Gallery project with mobile support](whats-new-in-aspnet-mvc-4/_static/image23.png "Photo Gallery project with mobile support")
 
         *Photo Gallery project with mobile support*
@@ -426,16 +425,16 @@ In this task, you will create a mobile version of the index view with content ad
 
     [!code-html[Main](whats-new-in-aspnet-mvc-4/samples/sample11.html)]
 
-    > [!NOTE] 
-    > 
+    > [!NOTE]
+    >
     > Notice that:
-    > 
+    >
     > - The **data-role** attribute set to **listview** will render the list using the listview styles.
-    > 
+    >
     > - The **data-inset** attribute set to true will show the list with rounded border and margin.
-    > 
+    >
     > - The **data-filter** attribute set to **true** will generate a search box.
-    > 
+    >
     > You can learn more about jQuery Mobile conventions in the project documentation: [[https://demos.jquerymobile.com/1.1.1/](https://demos.jquerymobile.com/1.1.1/)](https://demos.jquerymobile.com/1.1.1/)
 3. Press **CTRL + S** to save the changes.
 4. Switch to the **Windows Phone Emulator** and refresh the site. Notice the new look and feel of the gallery list, as well as the new search box located on the top. Then, type a word in the search box (for instance, **Tulips**) to start a search in the photo gallery.
@@ -510,8 +509,8 @@ In this task, you will explore the sample implementation of a view-switcher adde
 4. Open the **ViewSwitcherController.cs** class located in the **Controllers** folder. Check out that SwitchView action is called by the link in the ViewSwitcher component, and notice the new HttpContext methods.
 
     - The **HttpContext.ClearOverriddenBrowser()** method removes any overridden user agent for the current request.
-    - The **HttpContext.SetOverriddenBrowser()** method overrides the request's actual user agent value using the specified user agent.  
-        ![ViewSwitcher Controller](whats-new-in-aspnet-mvc-4/_static/image31.png "ViewSwitcher Controller")  
+    - The **HttpContext.SetOverriddenBrowser()** method overrides the request's actual user agent value using the specified user agent.
+        ![ViewSwitcher Controller](whats-new-in-aspnet-mvc-4/_static/image31.png "ViewSwitcher Controller")
 *ViewSwitcher Controller*
 
         Browser Overriding is a core feature of ASP.NET MVC 4, which is also available even if you do not install the jQuery.Mobile.MVC package. However, this feature affects only view, layout, and partial-view, and it does not affect any of the features that depend on the Request.Browser object.
@@ -629,7 +628,7 @@ This exercise explains the basics of asynchronous operation in ASP.NET MVC 4. If
 
     > [!NOTE]
     > In the previous version, you were using the **Result** property from the **Task** object to block the thread until the result is returned (sync version).
-    > 
+    >
     > Adding the **await** keyword tells the compiler to asynchronously wait for the task returned from the method call. This means that the rest of the code will be executed as a callback only after the awaited method completes. Another thing to notice is that you do not need to change your try-catch block in order to make this work: the exceptions that happen in background or in foreground will still be caught without any extra work using a handler provided by the framework.
 7. Change the code to continue with the asynchronous implementation by replacing the lines with the new code as shown below
 
@@ -1020,4 +1019,3 @@ If your application makes use of SQL Server databases you will need to create a 
     ![Application published to Windows Azure](whats-new-in-aspnet-mvc-4/_static/image81.png "Application published to Windows Azure")
 
     *Application published to Windows Azure*
-

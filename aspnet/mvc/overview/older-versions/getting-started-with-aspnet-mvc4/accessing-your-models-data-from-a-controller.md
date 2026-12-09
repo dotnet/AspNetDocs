@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/getting-started-with-aspnet-mvc4/accessing-your
 title: "Accessing Your Model's Data from a Controller Using a View Template | Microsoft Docs"
 author: Rick-Anderson
 description: "In this section, you'll create a new MoviesController class and write code that retrieves the movie data and displays it in the browser using a view template."
-ms.author: tdykstra
 ms.date: 08/28/2012
 ms.assetid: 61e0206d-7f32-4018-992d-0a51b48b37dc
 msc.legacyurl: /mvc/overview/older-versions/getting-started-with-aspnet-mvc4/accessing-your-models-data-from-a-controller
@@ -115,11 +114,11 @@ Double-click *Movies.mdf* to open **DATABASE EXPLORER**, then expand the **Table
 
 > [!NOTE]
 > If you are using VWD or Visual Studio 2010 and get an error similar to any of the following following:
-> 
+>
 > - The database 'C:\Webs\MVC4\MVCMOVIE\MVCMOVIE\APP\_DATA\MOVIES.MDF' cannot be opened because it is version 706. This server supports version 655 and earlier. A downgrade path is not supported.
 > - &quot;InvalidOperation Exception was unhandled by user code&quot; The supplied SqlConnection does not specify an initial catalog.
-> 
-> You need to install the [SQL Server Data Tools](/archive/blogs/rickandy/installing-and-using-sql-server-data-tools-ssdt-on-visual-studio-2010-and-vwd) and [LocalDB](/sql/database-engine/configure-windows/sql-server-express-localdb?view=sql-server-ver16#install-localdb). Verify the `MovieDBContext` connection string specified on the previous page.
+>
+> You need to install the [SQL Server Data Tools](/archive/blogs/rickandy/installing-and-using-sql-server-data-tools-ssdt-on-visual-studio-2010-and-vwd) and [LocalDB](/sql/database-engine/configure-windows/sql-server-express-localdb#install-localdb). Verify the `MovieDBContext` connection string specified on the previous page.
 
 Right-click the `Movies` table and select **Show Table Data** to see the data you created.
 
@@ -142,4 +141,3 @@ You now have the database and a simple listing page to display content from it. 
 > [!div class="step-by-step"]
 > [Previous](adding-a-model.md)
 > [Next](examining-the-edit-methods-and-edit-view.md)
-

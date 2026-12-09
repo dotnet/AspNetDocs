@@ -1,9 +1,7 @@
 ---
 uid: web-forms/overview/deployment/visual-studio-web-deployment/web-config-transformations
 title: "ASP.NET Web Deployment using Visual Studio: Web.config File Transformations | Microsoft Docs"
-author: tdykstra
 description: "This tutorial series shows you how to deploy (publish) an ASP.NET web application to Azure App Service Web Apps or to a third-party hosting provider, by usin..."
-ms.author: wpickett
 ms.date: 02/15/2013
 ms.assetid: 5a2a927b-14cb-40bc-867a-f0680f9febd7
 msc.legacyurl: /web-forms/overview/deployment/visual-studio-web-deployment/web-config-transformations
@@ -96,8 +94,8 @@ A page opens that shows you the development *Web.config* file on the left and wh
 
 When you test the site after deployment, you'll also test to verify that the authorization rule is effective.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > **Security Note** Never display error details to the public in a production application, or store that information in a public location. Attackers can use error information to discover vulnerabilities in a site. If you use ELMAH in your own application, configure ELMAH to minimize security risks. The ELMAH example in this tutorial should not be considered a recommended configuration. It is an example that was chosen in order to illustrate how to handle a folder that the application must be able to create files in. For more information, see [securing the ELMAH endpoint](https://code.google.com/p/elmah/wiki/SecuringErrorLogPages).
 
 ## A setting that you'll handle in publish profile transformation files
@@ -144,4 +142,3 @@ For more information about topics covered by this tutorial, see [Using Web.confi
 > [!div class="step-by-step"]
 > [Previous](preparing-databases.md)
 > [Next](project-properties.md)
-

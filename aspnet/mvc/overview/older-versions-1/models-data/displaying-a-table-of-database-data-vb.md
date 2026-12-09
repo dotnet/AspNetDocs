@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/models-data/displaying-a-table-of-database-da
 title: "Displaying a Table of Database Data (VB) | Microsoft Docs"
 author: rick-anderson
 description: "In this tutorial, I demonstrate two methods of displaying a set of database records. I show two methods of formatting a set of database records in an HTML ta... (VB)"
-ms.author: tdykstra
 ms.date: 10/07/2008
 ms.assetid: 5bb4587f-5bcd-44f5-b368-3c1709162b35
 msc.legacyurl: /mvc/overview/older-versions-1/models-data/displaying-a-table-of-database-data-vb
@@ -34,8 +33,8 @@ We are going to display the set of records from the Movies database table. The M
 
 In order to represent the Movies table in our ASP.NET MVC application, we need to create a model class. In this tutorial, we use the Microsoft Entity Framework to create our model classes.
 
-> [!NOTE] 
-> 
+> [!NOTE]
+>
 > In this tutorial, we use the Microsoft Entity Framework. However, it is important to understand that you can use a variety of different technologies to interact with a database from an ASP.NET MVC application including LINQ to SQL, NHibernate, or ADO.NET.
 
 Follow these steps to launch the Entity Data Model Wizard:
@@ -159,4 +158,3 @@ The goal of this tutorial was to explain how you can display a set of database r
 > [!div class="step-by-step"]
 > [Previous](creating-model-classes-with-linq-to-sql-vb.md)
 > [Next](performing-simple-validation-vb.md)
-

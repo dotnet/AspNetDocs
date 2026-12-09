@@ -3,7 +3,6 @@ uid: web-forms/videos/aspnet-web-forms-vnext/getting-started-with-the-next-versi
 title: "Getting Started with the Next Version of ASP.NET | Microsoft Docs"
 author: shanselman
 description: "Scott Hanselman introduces you to the upcoming features in the next version of ASP.NET."
-ms.author: wpickett
 ms.date: 11/18/2011
 ms.assetid: ebe337ae-9646-49f4-bb38-e6d3138b39fd
 msc.legacyurl: /web-forms/videos/aspnet-web-forms-vnext/getting-started-with-the-next-version-of-aspnet
@@ -20,4 +19,3 @@ Scott Hanselman introduces you to the upcoming features in the next version of A
 > [!div class="step-by-step"]
 > [Previous](aspnet-vnext-videos-bundling-and-minification.md)
 > [Next](aspnet-and-web-tools-20122.md)
-

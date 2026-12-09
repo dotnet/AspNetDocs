@@ -3,7 +3,6 @@ uid: web-forms/overview/older-versions-getting-started/master-pages/creating-a-s
 title: "Creating a Site-Wide Layout Using Master Pages (VB) | Microsoft Docs"
 author: rick-anderson
 description: "This tutorial will show master page basics. Namely, what are master pages, how does one create a master page, what are content place holders, how does one cr... (VB)"
-ms.author: wpickett
 ms.date: 05/21/2008
 ms.assetid: 30945276-8ed9-4b27-8e50-4309244d3559
 msc.legacyurl: /web-forms/overview/older-versions-getting-started/master-pages/creating-a-site-wide-layout-using-master-pages-vb
@@ -250,4 +249,3 @@ Interested in reviewing my upcoming MSDN articles? If so, drop me a line at [mit
 > [!div class="step-by-step"]
 > [Previous](nested-master-pages-cs.md)
 > [Next](multiple-contentplaceholders-and-default-content-vb.md)
-

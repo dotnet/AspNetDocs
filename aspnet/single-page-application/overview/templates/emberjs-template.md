@@ -3,7 +3,6 @@ uid: single-page-application/overview/templates/emberjs-template
 title: "EmberJS template | Microsoft Docs"
 author: xqiu
 description: "EmberJS template"
-ms.author: tdykstra
 ms.date: 01/30/2013
 ms.assetid: 04d5f142-5f62-494a-b5ea-4f3d068d34cb
 msc.legacyurl: /single-page-application/overview/templates/emberjs-template
@@ -14,7 +13,7 @@ msc.type: authoredcontent
 by [Xinyang Qiu](https://github.com/xqiu)
 
 > The EmberJS MVC Template is written by Nathan Totten, Thiago Santos, and Xinyang Qiu.
-> 
+>
 > [Download the EmberJS MVC Template](https://go.microsoft.com/fwlink/?LinkId=282647)
 
 The EmberJS SPA template is designed to get you started quickly building interactive client-side web apps using EmberJS.
@@ -151,4 +150,3 @@ Called with no arguments, the function renders all of the template files in the 
 When **debug** is **false** in Web.config, the application includes the bundle item "~/bundles/templates". This bundle item is added in BundleConfig.cs, using the Handlebars compiler library:
 
 [!code-csharp[Main](emberjs-template/samples/sample14.cs)]
-

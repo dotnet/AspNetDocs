@@ -3,7 +3,6 @@ uid: web-pages/overview/getting-started/introducing-razor-syntax-vb
 title: "Introduction to ASP.NET Web Programming Using the Razor Syntax (Visual Basic) | Microsoft Docs"
 author: Rick-Anderson
 description: "This appendix gives you an overview of programming with ASP.NET Web pages in Visual Basic, using the Razor syntax."
-ms.author: wpickett
 ms.date: 02/07/2014
 ms.assetid: 5da59646-e973-41cd-88a9-c6b2c0594027
 msc.legacyurl: /web-pages/overview/getting-started/introducing-razor-syntax-vb
@@ -14,20 +13,20 @@ msc.type: authoredcontent
 by [Tom FitzMacken](https://github.com/tfitzmac)
 
 > This article gives you an overview of programming with ASP.NET Web Pages using the Razor syntax and Visual Basic. ASP.NET is Microsoft's technology for running dynamic web pages on web servers.
-> 
+>
 > **What you'll learn**:
-> 
+>
 > - The top 8 programming tips for getting started with programming ASP.NET Web Pages using Razor syntax.
 > - Basic programming concepts you'll need.
 > - What ASP.NET server code and the Razor syntax is all about.
->   
-> 
+>
+>
 > ## Software versions
-> 
-> 
+>
+>
 > - ASP.NET Web Pages (Razor) 3
->   
-> 
+>
+>
 > This tutorial also works with ASP.NET Web Pages 2.
 
 Most examples of using ASP.NET Web Pages with Razor syntax use C#. But the Razor syntax also supports Visual Basic. To program an ASP.NET web page in Visual Basic, you create a web page with a *.vbhtml* filename extension, and then add Visual Basic code. This article gives you an overview of working with the Visual Basic language and syntax to create ASP.NET Webpages.
@@ -49,14 +48,14 @@ The result displayed in a browser:
 
 ![Razor-Img1](introducing-razor-syntax-vb/_static/image1.jpg)
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **HTML Encoding**
-> 
+>
 > When you display content in a page using the `@` character, as in the preceding examples, ASP.NET HTML-encodes the output. This replaces reserved HTML characters (such as `<` and `>` and `&`) with codes that enable the characters to be displayed as characters in a web page instead of being interpreted as HTML tags or entities. Without HTML encoding, the output from your server code might not display correctly, and could expose a page to security risks.
-> 
+>
 > If your goal is to output HTML markup that renders tags as markup (for example `<p></p>` for a paragraph or `<em></em>` to emphasize text), see the section [Combining Text, Markup, and Code in Code Blocks](#BM_CombiningTextMarkupAndCode) later in this article.
-> 
+>
 > You can read more about HTML encoding in [Working with HTML Forms in ASP.NET Web Pages Sites](https://go.microsoft.com/fwlink/?LinkId=202892).
 
 ### 2. You enclose code blocks with Code...End Code
@@ -135,12 +134,12 @@ The result displayed in a browser (after clicking **Submit**):
 
 ![Razor-Img6](introducing-razor-syntax-vb/_static/image7.jpg)
 
-> [!TIP] 
-> 
+> [!TIP]
+>
 > **HTTP GET and POST Methods and the IsPost Property**
-> 
+>
 > The protocol used for web pages (HTTP) supports a very limited number of methods (&quot;verbs&quot;) that are used to make requests to the server. The two most common ones are GET, which is used to read a page, and POST, which is used to submit a page. In general, the first time a user requests a page, the page is requested using GET. If the user fills in a form and then clicks **Submit**, the browser makes a POST request to the server.
-> 
+>
 > In web programming, it's often useful to know whether a page is being requested as a GET or as a POST so that you know how to process the page. In ASP.NET Web Pages, you can use the `IsPost` property to see whether a request is a GET or a POST. If the request is a POST, the `IsPost` property will return true, and you can do things like read the values of text boxes on a form. Many examples you'll see show you how to process the page differently depending on the value of `IsPost`.
 
 ## A Simple Code Example
@@ -732,4 +731,3 @@ If your code didn't handle the exception, you would see an error page like the p
 
 - [ASP.NET](https://msdn.microsoft.com/library/ee532866.aspx)
 - [Visual Basic Language](https://msdn.microsoft.com/library/2x7h1hfk.aspx)
-

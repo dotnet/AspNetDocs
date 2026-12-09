@@ -3,7 +3,6 @@ uid: web-forms/overview/deployment/configuring-server-environments-for-web-deplo
 title: "Configuring a Database Server for Web Deploy Publishing | Microsoft Docs"
 author: jrjlee
 description: "This topic describes how to configure a SQL Server 2008 R2 database server to support web deployment and publishing. The tasks described in this topic are co..."
-ms.author: wpickett
 ms.date: 05/04/2012
 ms.assetid: e7c447f9-eddf-4bbe-9f18-3326d965d093
 msc.legacyurl: /web-forms/overview/deployment/configuring-server-environments-for-web-deployment/configuring-a-database-server-for-web-deploy-publishing
@@ -14,7 +13,7 @@ msc.type: authoredcontent
 by [Jason Lee](https://github.com/jrjlee)
 
 > This topic describes how to configure a SQL Server 2008 R2 database server to support web deployment and publishing.
-> 
+>
 > The tasks described in this topic are common to every deployment scenario&#x2014;it doesn't matter whether your web servers are configured to use the IIS Web Deployment Tool (Web Deploy) Remote Agent Service, the Web Deploy Handler, or offline deployment or your application is running on a single web server or a server farm. The way you deploy the database may change according to security requirements and other considerations. For example, you might deploy the database with or without sample data, and you might deploy user role mappings or configure them manually after deployment. However, the way you configure the database server remains the same.
 
 You don't have to install any additional products or tools to configuring a database server to support web deployment. Assuming that your database server and your web server run on different machines, you simply need to:
@@ -216,4 +215,3 @@ For guidance on deploying database projects, see [Deploying Database Projects](.
 > [!div class="step-by-step"]
 > [Previous](configuring-a-web-server-for-web-deploy-publishing-offline-deployment.md)
 > [Next](creating-a-server-farm-with-the-web-farm-framework.md)
-

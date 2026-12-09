@@ -3,7 +3,6 @@ uid: web-forms/overview/data-access/editing-inserting-and-deleting-data/examinin
 title: "Examining the Events Associated with Inserting, Updating, and Deleting (VB) | Microsoft Docs"
 author: rick-anderson
 description: "In this tutorial we'll examine using the events that occur before, during, and after an insert, update, or delete operation of an ASP.NET data Web control. W... (VB)"
-ms.author: wpickett
 ms.date: 07/17/2006
 ms.assetid: c9bd10a7-eff8-4d8c-bec9-963c2aef2d6e
 msc.legacyurl: /web-forms/overview/data-access/editing-inserting-and-deleting-data/examining-the-events-associated-with-inserting-updating-and-deleting-vb
@@ -97,7 +96,7 @@ Our GridView, along with the `UpdateProduct` overload, allows a user to edit jus
 **Figure 6**: The Interface Allows Editing Just the Product's Name and Price ([Click to view full-size image](examining-the-events-associated-with-inserting-updating-and-deleting-vb/_static/image18.png))
 
 > [!NOTE]
-> As discussed in the previous tutorial, it is vitally important that the GridView s view state be enabled (the default behavior). If you set the GridView s `EnableViewState` property to `false`, you run the risk of having concurrent users unintentionally deleting or editing records. 
+> As discussed in the previous tutorial, it is vitally important that the GridView s view state be enabled (the default behavior). If you set the GridView s `EnableViewState` property to `false`, you run the risk of having concurrent users unintentionally deleting or editing records.
 
 ## Improving the`UnitPrice`Formatting
 
@@ -275,4 +274,3 @@ This tutorial series was reviewed by many helpful reviewers. Lead reviewers for 
 > [!div class="step-by-step"]
 > [Previous](an-overview-of-inserting-updating-and-deleting-data-vb.md)
 > [Next](handling-bll-and-dal-level-exceptions-in-an-asp-net-page-vb.md)
-

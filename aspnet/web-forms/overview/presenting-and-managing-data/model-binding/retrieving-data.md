@@ -3,7 +3,6 @@ uid: web-forms/overview/presenting-and-managing-data/model-binding/retrieving-da
 title: "Retrieving and displaying data with model binding and web forms | Microsoft Docs"
 author: Rick-Anderson
 description: "This series of tutorials demonstrates basic aspects of using model binding with an ASP.NET Web Forms project. Model binding makes data interaction more straight-forward."
-ms.author: wpickett
 ms.date: 02/27/2014
 ms.assetid: 9f24fb82-c7ac-48da-b8e2-51b3da17e365
 msc.legacyurl: /web-forms/overview/presenting-and-managing-data/model-binding/retrieving-data
@@ -12,20 +11,20 @@ msc.type: authoredcontent
 # Retrieving and displaying data with model binding and web forms
 
 > This tutorial series demonstrates basic aspects of using model binding with an ASP.NET Web Forms project. Model binding makes data interaction more straight-forward than dealing with data source objects (such as ObjectDataSource or SqlDataSource). This series starts with introductory material and moves to more advanced concepts in later tutorials.
-> 
-> The model binding pattern works with any data access technology. In this tutorial, you will use Entity Framework, but you could use the data access technology that is most familiar to you. From a data-bound server control, such as a GridView, ListView, DetailsView, or FormView control, you specify the names of the methods to use for selecting, updating, deleting, and creating data. In this tutorial, you will specify a value for the SelectMethod. 
-> 
+>
+> The model binding pattern works with any data access technology. In this tutorial, you will use Entity Framework, but you could use the data access technology that is most familiar to you. From a data-bound server control, such as a GridView, ListView, DetailsView, or FormView control, you specify the names of the methods to use for selecting, updating, deleting, and creating data. In this tutorial, you will specify a value for the SelectMethod.
+>
 > Within that method, you provide the logic for retrieving the data. In the next tutorial, you will set values for UpdateMethod, DeleteMethod and InsertMethod.
 >
 > You can [download](https://go.microsoft.com/fwlink/?LinkId=286116) the complete project in C# or Visual Basic. The downloadable code works with Visual Studio 2012 and later. It uses the Visual Studio 2012 template, which is slightly different than the Visual Studio 2017 template shown in this tutorial.
-> 
-> In the tutorial you run the application in Visual Studio. You can also deploy the application to a hosting provider and make it available over the internet. Microsoft offers free web hosting for up to 10 web sites in a  
+>
+> In the tutorial you run the application in Visual Studio. You can also deploy the application to a hosting provider and make it available over the internet. Microsoft offers free web hosting for up to 10 web sites in a
 > [free Azure trial account](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn). For information about how to deploy a Visual Studio web project to Azure App Service Web Apps, see the [ASP.NET Web Deployment using Visual Studio](../../deployment/visual-studio-web-deployment/introduction.md) series. That tutorial also shows how to use Entity Framework Code First Migrations to deploy your SQL Server database to Azure SQL Database.
-> 
+>
 > ## Software versions used in the tutorial
-> 
+>
 > - Microsoft Visual Studio 2017 or Microsoft Visual Studio Community 2017
->   
+>
 > This tutorial also works with Visual Studio 2012 and Visual Studio 2013, but there are some differences in the user interface and project template.
 
 ## What you'll build
@@ -47,18 +46,18 @@ In this tutorial, you'll:
 
    ![select web forms](retrieving-data/_static/image3.png)
 
-3. Select the **Web Forms** template. 
+3. Select the **Web Forms** template.
 
-4. If necessary, change the authentication to **Individual User Accounts**. 
+4. If necessary, change the authentication to **Individual User Accounts**.
 
 5. Select **OK** to create the project.
 
 ## Modify site appearance
 
-   Make a few changes to customize site appearance. 
-   
+   Make a few changes to customize site appearance.
+
    1. Open the Site.Master file.
-   
+
    2. Change the title to display **Contoso University** and not **My ASP.NET Application**.
 
       [!code-aspx-csharp[Main](retrieving-data/samples/sample1.aspx?highlight=1)]
@@ -67,8 +66,8 @@ In this tutorial, you'll:
 
       [!code-aspx-csharp[Main](retrieving-data/samples/sample2.aspx?highlight=7)]
 
-   4. Change the navigation header links to site appropriate ones. 
-   
+   4. Change the navigation header links to site appropriate ones.
+
       Remove the links for **About** and **Contact** and, instead, link to a **Students** page, which you will create.
 
       [!code-aspx-csharp[Main](retrieving-data/samples/sample3.aspx)]
@@ -77,16 +76,16 @@ In this tutorial, you'll:
 
 ## Add a web form to display student data
 
-   1. In **Solution Explorer**, right-click your project, select **Add** and then **New Item**. 
-   
+   1. In **Solution Explorer**, right-click your project, select **Add** and then **New Item**.
+
    2. In the **Add New Item** dialog box, select the **Web Form with Master Page** template and name it **Students.aspx**.
 
       ![create page](retrieving-data/_static/image5.png)
 
    3. Select **Add**.
-   
+
    4. For the web form's master page, select **Site.Master**.
-   
+
    5. Select **OK**.
 
 ## Add the data model
@@ -117,7 +116,7 @@ This tutorial uses [Code First Migrations](/ef/ef6/modeling/code-first/migration
 
    1. Select **Tools** > **NuGet Package Manager** > **Package Manager Console**.
 
-   2. In **Package Manager Console**, run this command:  
+   2. In **Package Manager Console**, run this command:
       `enable-migrations -ContextTypeName ContosoUniversityModelBinding.Models.SchoolContext`
 
       If the command completes successfully, a message stating migrations have been enabled appears.
@@ -129,7 +128,7 @@ This tutorial uses [Code First Migrations](/ef/ef6/modeling/code-first/migration
 ## Pre-populate the database
 
    1. Open Configuration.cs.
-   
+
    2. Add the following code to the `Seed` method. Also, add a `using` statement for the `ContosoUniversityModelBinding. Models` namespace.
 
       [!code-csharp[Main](retrieving-data/samples/sample5.cs)]
@@ -144,7 +143,7 @@ This tutorial uses [Code First Migrations](/ef/ef6/modeling/code-first/migration
 
 ## Add a GridView control
 
-With populated database data, you're now ready to retrieve that data and display it. 
+With populated database data, you're now ready to retrieve that data and display it.
 
 1. Open Students.aspx.
 
@@ -153,18 +152,18 @@ With populated database data, you're now ready to retrieve that data and display
    [!code-aspx-csharp[Main](retrieving-data/samples/sample6.aspx)]
 
    Things to note:
-   * Notice the value set for the `SelectMethod` property in the GridView element. This value specifies the method used to retrieve GridView data, which you create in the next step. 
-   
+   * Notice the value set for the `SelectMethod` property in the GridView element. This value specifies the method used to retrieve GridView data, which you create in the next step.
+
    * The `ItemType` property is set to the `Student` class created earlier. This setting allows you to reference class properties in the markup. For example, the `Student` class has a collection named `Enrollments`. You can use `Item.Enrollments` to retrieve that collection and then use [LINQ syntax](/dotnet/csharp/programming-guide/concepts/linq/query-syntax-and-method-syntax-in-linq) to retrieve each student's enrolled credits sum.
-   
+
 3. Save Students.aspx.
 
 ## Add code to retrieve data
 
-   In the Students.aspx code-behind file, add the method specified for the `SelectMethod` value. 
-   
+   In the Students.aspx code-behind file, add the method specified for the `SelectMethod` value.
+
    1. Open Students.aspx.cs.
-   
+
    2. Add `using` statements for the `ContosoUniversityModelBinding. Models` and `System.Data.Entity` namespaces.
 
       [!code-csharp[Main](retrieving-data/samples/sample7.cs)]
@@ -178,10 +177,10 @@ With populated database data, you're now ready to retrieve that data and display
       For more information about performance considerations when loading related data, see the **Lazy, Eager, and Explicit Loading of Related Data** section in the [Reading Related Data with the Entity Framework in an ASP.NET MVC Application](../../../../mvc/overview/getting-started/getting-started-with-ef-using-mvc/reading-related-data-with-the-entity-framework-in-an-asp-net-mvc-application.md) article.
 
       By default, the data is sorted by the values of the property marked as the key. You can add an `OrderBy` clause to specify a different sort value. In this example, the default `StudentID` property is used for sorting. In the [Sorting, Paging, and Filtering Data](sorting-paging-and-filtering-data.md) article, the user is enabled to select a column for sorting.
- 
+
    4. Save Students.aspx.cs.
 
-## Run your application 
+## Run your application
 
 Run your web application (**F5**) and navigate to the **Students** page, which displays the following:
 
@@ -189,7 +188,7 @@ Run your web application (**F5**) and navigate to the **Students** page, which d
 
 ## Automatic generation of model binding methods
 
-When working through this tutorial series, you can simply copy the code from the tutorial to your project. However, one disadvantage of this approach is that you may not become aware of the feature provided by Visual Studio to automatically generate code for model binding methods. When working on your own projects, automatic code generation can save you time and help you gain a sense of how to implement an operation. This section describes the automatic code generation feature. This section is only informational and does not contain any code you need to implement in your project. 
+When working through this tutorial series, you can simply copy the code from the tutorial to your project. However, one disadvantage of this approach is that you may not become aware of the feature provided by Visual Studio to automatically generate code for model binding methods. When working on your own projects, automatic code generation can save you time and help you gain a sense of how to implement an operation. This section describes the automatic code generation feature. This section is only informational and does not contain any code you need to implement in your project.
 
 When setting a value for the `SelectMethod`, `UpdateMethod`, `InsertMethod`, or `DeleteMethod` properties in the markup code, you can select the **Create New Method** option.
 
@@ -209,4 +208,3 @@ In the next [tutorial](updating-deleting-and-creating-data.md) in this series, y
 
 > [!div class="step-by-step"]
 > [Next](updating-deleting-and-creating-data.md)
-

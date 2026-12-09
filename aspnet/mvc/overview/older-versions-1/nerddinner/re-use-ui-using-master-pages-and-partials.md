@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions-1/nerddinner/re-use-ui-using-master-pages-and-p
 title: "Re-use UI Using Master Pages and Partials | Microsoft Docs"
 author: rick-anderson
 description: "Step 7 looks at ways we can apply the 'DRY Principle' within our view templates to eliminate code duplication, using partial view templates and master pages."
-ms.author: tdykstra
 ms.date: 07/27/2010
 ms.assetid: d4243a4a-e91c-4116-9ae0-5c08e5285677
 msc.legacyurl: /mvc/overview/older-versions-1/nerddinner/re-use-ui-using-master-pages-and-partials
@@ -16,9 +15,9 @@ by [Microsoft](https://github.com/microsoft)
 [Download PDF](http://aspnetmvcbook.s3.amazonaws.com/aspnetmvc-nerdinner_v1.pdf)
 
 > This is step 7 of a free ["NerdDinner" application tutorial](introducing-the-nerddinner-tutorial.md) that walks-through how to build a small, but complete, web application using ASP.NET MVC 1.
-> 
+>
 > Step 7 looks at ways we can apply the "DRY Principle" within our view templates to eliminate code duplication, using partial view templates and master pages.
-> 
+>
 > If you are using ASP.NET MVC 3, we recommend you follow the [Getting Started With MVC 3](../../older-versions/getting-started-with-aspnet-mvc3/cs/intro-to-aspnet-mvc-3.md) or [MVC Music Store](../../older-versions/mvc-music-store/mvc-music-store-part-1.md) tutorials.
 
 ## NerdDinner Step 7: Partials and Master Pages
@@ -130,4 +129,3 @@ Let's now revisit the listing scenario we built earlier and enable scalable pagi
 > [!div class="step-by-step"]
 > [Previous](use-viewdata-and-implement-viewmodel-classes.md)
 > [Next](implement-efficient-data-paging.md)
-

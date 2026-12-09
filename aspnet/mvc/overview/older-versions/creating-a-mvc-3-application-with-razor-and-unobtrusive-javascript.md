@@ -3,7 +3,6 @@ uid: mvc/overview/older-versions/creating-a-mvc-3-application-with-razor-and-uno
 title: "Creating a MVC 3 Application with Razor and Unobtrusive JavaScript | Microsoft Docs"
 author: rick-anderson
 description: "The User List sample web application demonstrates how simple it is to create ASP.NET MVC 3 applications using the Razor view engine. The sample application s..."
-ms.author: tdykstra
 ms.date: 11/01/2010
 ms.assetid: 658b149b-d770-46bf-8b4b-4e47cca242f3
 msc.legacyurl: /mvc/overview/older-versions/creating-a-mvc-3-application-with-razor-and-unobtrusive-javascript
@@ -15,7 +14,7 @@ ms.custom: sfi-image-nochange
 by [Microsoft](https://github.com/microsoft)
 
 > The User List sample web application demonstrates how simple it is to create ASP.NET MVC 3 applications using the Razor view engine. The sample application shows how to use the new Razor view engine with ASP.NET MVC version 3 and Visual Studio 2010 to create a fictional User List website that includes functionality such as creating, displaying, editing, and deleting users.
-> 
+>
 > This tutorial describes the steps that were taken in order to build the User List sample ASP.NET MVC 3 application. A Visual Studio project with C# and VB source code is available to accompany this topic: [Download](https://code.msdn.microsoft.com/aspnetmvcsamples/Release/ProjectReleases.aspx?ReleaseId=5114). If you have questions about this tutorial, please post them to the [MVC forum](https://forums.asp.net/1146.aspx).
 
 ## Overview
@@ -203,4 +202,3 @@ Add a `Delete` view as in the previous steps, setting **View content** to **Dele
 ![Delete View](creating-a-mvc-3-application-with-razor-and-unobtrusive-javascript/_static/image16.png)
 
 You now have a simple but fully functional ASP.NET MVC 3 application with validation.
-

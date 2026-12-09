@@ -3,7 +3,6 @@ uid: visual-studio/overview/2013/using-browser-link
 title: Using Browser Link in Visual Studio 2013 | Microsoft Docs
 author: Rick-Anderson
 description: Browser Link is a feature in Visual Studio 2013 that creates a communication channel between the development environment and one or more web browsers.
-ms.author: tdykstra
 ms.date: 10/04/2013
 ms.assetid: 46cbfe20-b4dc-449b-9016-80657dd44fbe
 msc.legacyurl: /visual-studio/overview/2013/using-browser-link
@@ -91,13 +90,13 @@ For performance reasons, remove this setting when you publish your project.
 
 Browser Link is enabled by default. There are several ways to disable it:
 
-- In the Browser Link dropdown menu, uncheck **Enable Browser Link**. 
+- In the Browser Link dropdown menu, uncheck **Enable Browser Link**.
 
     ![Screenshot of Visual Studio, with Enable Browser Link displayed and unchecked in Browser Link dropdown menu.](using-browser-link/_static/image12.png)
-- In the Web.config file, add a key named "vs:EnableBrowserLink" with the value "false" in the appSettings section. 
+- In the Web.config file, add a key named "vs:EnableBrowserLink" with the value "false" in the appSettings section.
 
     [!code-xml[Main](using-browser-link/samples/sample2.xml)]
-- In the Web.config file, set debug to false. 
+- In the Web.config file, set debug to false.
 
     [!code-xml[Main](using-browser-link/samples/sample3.xml)]
 
@@ -111,4 +110,3 @@ Browser Link uses [SignalR](../../../signalr/index.md) to create a communication
 Your source files are not modified. The HTTP module injects the script references dynamically.
 
 Because the browser-side code is all JavaScript, it works on all browsers that [SignalR supports](../../../signalr/overview/getting-started/supported-platforms.md), without requiring any browser plug-in.
-

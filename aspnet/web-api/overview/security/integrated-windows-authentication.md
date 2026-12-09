@@ -3,7 +3,6 @@ uid: web-api/overview/security/integrated-windows-authentication
 title: "Integrated Windows Authentication | Microsoft Docs"
 author: Rick-Anderson
 description: "Describes using Integrated Windows Authentication in ASP.NET Web API."
-ms.author: tdykstra
 ms.date: 12/18/2012
 ms.assetid: 71ee4c78-c500-4d1c-b761-b4e161a291b5
 msc.legacyurl: /web-api/overview/security/integrated-windows-authentication
@@ -17,7 +16,7 @@ Integrated Windows authentication enables users to log in with their Windows cre
 
 | Advantages | Disadvantages |
 | --- | --- |
-| Built into IIS. | Not recommended for Internet applications. | 
+| Built into IIS. | Not recommended for Internet applications. |
 | Does not send the user credentials in the request. | Requires Kerberos or NTLM support in the client. |
 | If the client computer belongs to the domain (for example, intranet application), the user does not need to enter credentials. | Client must be in the Active Directory domain. |
 
@@ -33,4 +32,3 @@ On the client side, Integrated Windows authentication works with any browser tha
 [!code-csharp[Main](integrated-windows-authentication/samples/sample2.cs)]
 
 Windows authentication is vulnerable to cross-site request forgery (CSRF) attacks. See [Preventing Cross-Site Request Forgery (CSRF) Attacks](preventing-cross-site-request-forgery-csrf-attacks.md).
-
