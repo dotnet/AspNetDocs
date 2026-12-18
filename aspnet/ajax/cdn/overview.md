@@ -12,14 +12,11 @@ msc.type: content
 # Microsoft Ajax Content Delivery Network Assets
 
 > [!WARNING]
+> The Microsoft Ajax CDN is no longer being actively updated and will be fully deactivated on **February 1st 2027**.  Consumers should transition to a resource with updated assets immediately.  Use [this GitHub issue](https://github.com/dotnet/AspNetCore.Docs/issues/34049) to report a concern
+>
 > Production applications should not take a hard dependency on CDN assets. Applications should test for the CDN asset referenced, and use a fallback asset when the CDN is not available.
 >
 > The Microsoft Ajax CDN has no SLA above and beyond using an Azure CDN.
->
-> Use [this GitHub issue](https://github.com/dotnet/AspNetCore.Docs/issues/34049) to report problems with the Microsoft Ajax CDN.
-
-> [!WARNING]
-> The Microsoft Ajax CDN is no longer being actively updated.  Consumers should transition to a resource with updated assets at their first opportunity.  The CDN itself will be decommissioned in the future with notifications posted here as appropriate.
 
 ## Table of Contents
 
