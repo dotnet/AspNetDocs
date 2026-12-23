@@ -125,6 +125,15 @@ The `Bin` folders in **Figures 3** and **5** differ more substantially. In addit
 
 Precompiling a site with a non-updatable UI is useful in situations where you do not want the ASP.NET pages' contents to be modified by the person or company who installs or manages the website in the production environment. If you build an ASP.NET web application that you sell to customers to install on their own web servers, you may want to ensure that they do not modify the look and feel of your site by directly editing the `.aspx` pages you ship them. By precompiling your website with a non-updatable UI, you ship the placeholder `.aspx` pages as part of the installation, thereby preventing your customers from examining or modifying their content.
 
+#### Security considerations
+
+ASP.NET doesn't compile pages at run time for a site precompiled with a non-updatable UI. If a request resolves to a page that wasn't part of the precompiled site, including a page file added later, ASP.NET returns an error such as "The file '/page.aspx' has not been pre-compiled, and cannot be requested." This reduces exposure to attacks that depend on the server compiling a new page while it handles a request.
+
+A site precompiled with an updatable UI doesn't have this protection. Its markup is compiled on the server, and a page file added later is compiled and served.
+
+> [!IMPORTANT]
+> Precompilation is an additional layer of protection. It doesn't replace installing .NET Framework and Windows security updates, and it doesn't stop code that is already running in the application.
+
 ### Precompiling from the Command Line
 
 Behind the scenes, Visual Studio's Publish Web Site dialog box invokes the ASP.NET compilation tool (`aspnet_compiler.exe`) to precompile the website. Alternatively, you can invoke this tool from the command line. In fact, if you use Visual Web Developer then you will need to run the compiler tool from the command line, as Visual Web Developer's Build menu does not include the Publish Web Site option.
